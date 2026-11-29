@@ -1,8 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "lastCheckedAt": "2026-11-29T03:24:41.405Z",
-  "lastCheckedCanonicalUrl": "https://brunch.co.kr/@heoboram/232",
+  "lastCheckedAt": "2026-11-29T23:00:34.061Z",
+  "lastCheckedCanonicalUrl": "https://brunch.co.kr/@heoboram/233",
   "reviewSuccessCount": 1,
   "mode": "review",
   "articles": {
@@ -1331,6 +1331,38 @@
       },
       "approvedAt": "2026-11-23T04:50:04.730Z",
       "scheduledAt": "2026-12-07T22:30:00.000Z",
+      "completedAt": null
+    },
+    "233": {
+      "id": "233",
+      "canonicalUrl": "https://brunch.co.kr/@heoboram/233",
+      "title": "2026년, 가장 인상 깊었던 캠페인은?",
+      "publishedAt": "2026-11-29T12:00:09.000Z",
+      "bodyHash": "0999dad85d56f0289cefcc22d1a3879a0c03acb5bd0844047c490497a7d255e6",
+      "batchId": "46320832568",
+      "homepage": {
+        "status": "published",
+        "updatedAt": "2026-11-29T23:00:34.061Z"
+      },
+      "package": {
+        "status": "awaiting_review",
+        "manifestPath": "content/233/manifest.json",
+        "generatedAt": null
+      },
+      "linkedin": {
+        "status": "manual_pending",
+        "id": null,
+        "lastAttemptAt": null,
+        "error": null
+      },
+      "instagram": {
+        "status": "manual_pending",
+        "id": null,
+        "lastAttemptAt": null,
+        "error": null
+      },
+      "approvedAt": null,
+      "scheduledAt": null,
       "completedAt": null
     }
   }
