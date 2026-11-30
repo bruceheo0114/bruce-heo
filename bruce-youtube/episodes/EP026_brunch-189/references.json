@@ -1,0 +1,23 @@
+{
+  "brunch": true,
+  "items": [
+    {
+      "id": "A001",
+      "kind": "article",
+      "url": "https://www.hankyung.com/article/202601225583g",
+      "source": "한국경제 (2026-01-22)",
+      "scenes": [
+        "S004"
+      ]
+    },
+    {
+      "id": "A002",
+      "kind": "article",
+      "url": "https://www.news1.kr/industry/distribution/6047069",
+      "source": "뉴스1 (2026-01-22)",
+      "scenes": [
+        "S027"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "episode": "EP026",
+  "folder": "EP026_brunch-189",
+  "article": {
+    "id": "189",
+    "url": "https://brunch.co.kr/@heoboram/189",
+    "title": "롯데리아는 어떻게 침착맨 조롱밈을 활용했나?",
+    "published_at": "2026-01-28T03:00:00.000Z",
+    "source_file": "source/brunch/189.md",
+    "body_hash": "cab8d1fe5d07026b9b41636d48a40a302eb05fb504d758b2c414146dc602ec41"
+  },
+  "status": "APPROVED",
+  "format": "v2",
+  "higgsfield_generation": true,
+  "recommendation": "MAKE_VIDEO",
+  "video_potential": {
+    "NARRATIVE": 8,
+    "CASE STUDY": 9,
+    "VISUAL MATERIAL": 6,
+    "TIMELINESS": 7,
+    "ORIGINAL POV": 7,
+    "30MIN POTENTIAL": 7,
+    "TOTAL": 44,
+    "MAX": 60
+  },
+  "approved_scenes": [
+    "S008",
+    "S010",
+    "S019",
+    "S021",
+    "S031"
+  ],
+  "generated": {},
+  "plan": {
+    "runtime_seconds": 300,
+    "runtime": "5:00",
+    "total_scenes": 40,
+    "scenes_by_type": {
+      "REAL": 2,
+      "TYPE": 24,
+      "GRAPHIC": 9,
+      "AI": 5
+    },
+    "seconds_by_type": {
+      "REAL": 13,
+      "TYPE": 181,
+      "GRAPHIC": 68,
+      "AI": 38
+    },
+    "ai_share": 0.127,
+    "ai_scenes": [
+      "S008",
+      "S010",
+      "S019",
+      "S021",
+      "S031"
+    ],
+    "estimated_generations": 7,
+    "estimated_credits": 7,
+    "reusable_assets": [],
+    "cost_saving": [
+      "기준 이미지를 먼저 만들고 image-to-video로 움직임만 추가한다.",
+      "같은 장소·분위기 Scene은 같은 reference asset을 재사용한다.",
+      "REAL 자료가 확보되면 해당 AI Scene은 생성하지 않는다.",
+      "승인된 Scene만 생성하고, 결과가 나쁘면 프롬프트를 고친 뒤 한 번만 다시 생성한다."
+    ]
+  },
+  "update": null,
+  "created_at": "2026-11-30T12:14:15.935Z",
+  "updated_at": "2026-11-30T12:16:08.906Z",
+  "history": [
+    {
+      "at": "2026-11-30T12:14:15.935Z",
+      "from": null,
+      "to": "PACKAGE_PENDING",
+      "note": "새 브런치 글"
+    },
+    {
+      "at": "2026-11-30T12:16:04.467Z",
+      "from": "PACKAGE_PENDING",
+      "to": "WAITING_APPROVAL",
+      "note": "영상화 평가 44/60 · MAKE_VIDEO"
+    },
+    {
+      "at": "2026-11-30T12:16:08.906Z",
+      "from": "WAITING_APPROVAL",
+      "to": "APPROVED",
+      "note": "Higgsfield 승인: S008, S010, S019, S021, S031"
+    }
+  ],
+  "approved_at": "2026-11-30T12:16:08.906Z"
+}

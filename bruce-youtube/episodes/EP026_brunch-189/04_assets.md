@@ -1,0 +1,21 @@
+# 04 Assets — EP026
+
+```text
+ASSET ID: A001
+SCENE: S004
+NEEDED MATERIAL: 롯데리아 신제품 2주 100만 개 판매 기사
+BRAND: 롯데리아
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 침착맨 효과 롯데리아 신제품 2주만에 100만개
+EXPECTED SOURCE: 한국경제
+PRIORITY: HIGH
+
+ASSET ID: A002
+SCENE: S027
+NEEDED MATERIAL: 통다리살 크리스피치킨버거 100만 개 기사
+BRAND: 롯데리아
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 침착맨 효과 롯데리아 통다리살 크리스피치킨버거 100만개
+EXPECTED SOURCE: 뉴스1
+PRIORITY: MEDIUM
+```
