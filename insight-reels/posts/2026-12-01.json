@@ -80,7 +80,7 @@
     "tags": "롯데리아,롯데리아 광고,침착맨,침착맨 롯데리아,롯스럽다,통다리 크리스피치킨버거,조롱밈,밈 마케팅,버거 광고,2026 캠페인,마케팅 인사이트,브루스 인사이트",
     "altered": true
   },
-  "status": "scheduled",
+  "status": "publishing",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 536
@@ -90,5 +90,7 @@
   "cover_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/b33261dc-3bdb-495d-91d1-dc0549f8404b.jpg",
   "qa_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/36bf9b20-d7a4-45da-8f08-10b51d8b0ecf.jpg",
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-01.mp4",
-  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-01.jpg"
+  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-01.jpg",
+  "claimed_by": "46522531725",
+  "claimed_at": "2026-11-30T22:00:27.982240Z"
 }
