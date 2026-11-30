@@ -154,8 +154,8 @@
       ]
     },
     "2026-11": {
-      "higgsfield_spent": 98.7,
-      "elevenlabs_spent": 8090,
+      "higgsfield_spent": 104.7,
+      "elevenlabs_spent": 8626,
       "entries": [
         {
           "date": "2026-11-03",
@@ -314,6 +314,12 @@
           "what": "월요일 이슈 카드뉴스 11/30 표지 이미지 1장(표지·마무리 재사용)",
           "higgsfield": 0.25,
           "elevenlabs": 0
+        },
+        {
+          "date": "2026-11-30",
+          "what": "릴스 233(12/01 게시분)",
+          "higgsfield": 6.0,
+          "elevenlabs": 536
         }
       ]
     }
