@@ -154,7 +154,7 @@
       ]
     },
     "2026-11": {
-      "higgsfield_spent": 104.7,
+      "higgsfield_spent": 104.95,
       "elevenlabs_spent": 8626,
       "entries": [
         {
@@ -320,6 +320,11 @@
           "what": "릴스 233(12/01 게시분)",
           "higgsfield": 6.0,
           "elevenlabs": 536
+        },
+        {
+          "date": "2026-12-01",
+          "what": "수요일 카드뉴스(12/02 검색량 리포트) 표지 이미지 1장",
+          "higgsfield": 0.25
         }
       ]
     }
