@@ -1,0 +1,1976 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T10:53:59.960Z",
+  "window": {
+    "since": "2026-11-21",
+    "until": "2026-12-01"
+  },
+  "source": "네이버 검색 API(뉴스·블로그) + 데이터랩 검색어 트렌드 · API HUB",
+  "note": "국내 사례 후보일 뿐이다. 채택 전에 원문을 열어 날짜·주체·숫자를 확인한다(content/routine_trend_newsletter_prompt.md).",
+  "stats": {
+    "api_calls": 68,
+    "articles": 1540,
+    "candidates": 40
+  },
+  "candidates": [
+    {
+      "keyword": "CJ온스타일",
+      "title": "CJ온스타일, 모바일 앱서 연말 쇼핑 행사 개최",
+      "description": "행사에는 CJ온스타일 크리에이터 커머스 플랫폼 ‘온트너(ONTNER)’의 대표 크리에이터 25명이 참여한다. 앱 내 행사 코너에서 크리에이터가 직접 고른 상품과 추천 콘텐츠를 함께 살펴볼 수 있다. 행사 기간에는 공동구매...",
+      "field": "커머스",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "g-enews.com",
+        "handmk.com",
+        "econovill.com",
+        "m-i.kr",
+        "econonews.co.kr",
+        "yna.co.kr",
+        "etnews.com",
+        "sisaon.co.kr",
+        "ziksir.com",
+        "thepowernews.co.kr",
+        "popcornnews.net",
+        "pinpointnews.co.kr",
+        "datanews.co.kr",
+        "s-journal.co.kr",
+        "thebigdata.co.kr"
+      ],
+      "signals": [
+        "돌파",
+        "급증",
+        "25명",
+        "57%",
+        "7배",
+        "35배"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "g-enews.com",
+          "date": "2026-12-01",
+          "url": "https://www.g-enews.com/view.php?ud=202612011636564070056c162803_1"
+        },
+        {
+          "outlet": "handmk.com",
+          "date": "2026-12-01",
+          "url": "https://www.handmk.com/news/articleView.html?idxno=45612"
+        },
+        {
+          "outlet": "econovill.com",
+          "date": "2026-11-30",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=758937"
+        },
+        {
+          "outlet": "m-i.kr",
+          "date": "2026-11-30",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2025188"
+        },
+        {
+          "outlet": "econonews.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.econonews.co.kr/news/articleView.html?idxno=447922"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.9,
+      "score": 23.5
+    },
+    {
+      "keyword": "알싹킹",
+      "title": "bhc '알싹킹', 출시 한 달 만에 50만개 판매…전체 메뉴 판매 4위",
+      "description": "다이닝브랜즈그룹의 치킨 브랜드 bhc는 신메뉴 '알싹킹'이 출시 한 달 만에 누적 판매량 50만개를 돌파했다... 알싹킹 캠페인 영상의 최근 유튜브 조회수 총합은 400만회에 육박한다. bhc는 TV 광고로 신메뉴의 맛과...",
+      "field": "브랜드 캠페인",
+      "published": "2026-11-26",
+      "within7": true,
+      "outlets": [
+        "newsworks.co.kr",
+        "koreareport.co.kr",
+        "insight.co.kr",
+        "financialpost.co.kr",
+        "etnews.com",
+        "finomy.com",
+        "popcornnews.net",
+        "slist.kr",
+        "dailysmart.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "흥행",
+        "50만개",
+        "400만회",
+        "50만 개",
+        "400만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newsworks.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904626"
+        },
+        {
+          "outlet": "koreareport.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55208"
+        },
+        {
+          "outlet": "insight.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.insight.co.kr/news/583747"
+        },
+        {
+          "outlet": "financialpost.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=303433"
+        },
+        {
+          "outlet": "etnews.com",
+          "date": "2026-11-26",
+          "url": "https://www.etnews.com/20261126000250"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.99,
+      "score": 23.3
+    },
+    {
+      "keyword": "핫딜",
+      "title": "SK브로드밴드 'B tv 핫딜' 1년 판매액 150억원 달성",
+      "description": "사진=SK브로드밴드 SK브로드밴드가 TV 숏폼 커머스 서비스 'B tv 핫딜'이 출시 1년 만에 누적 판매액 150억원을 달성했다고 1일 밝혔다. 1분 안팎의 짧은 영상으로 홈쇼핑 초특가 상품을 소개하고 TV를 보던 고객이...",
+      "field": "커머스",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "pointdaily.co.kr",
+        "financialpost.co.kr",
+        "worktoday.co.kr",
+        "dailian.co.kr",
+        "ziksir.com",
+        "inthenews.co.kr",
+        "mt.co.kr",
+        "hansbiz.co.kr",
+        "munhwa.com",
+        "ddaily.co.kr",
+        "ajunews.com",
+        "paxetv.com",
+        "lcnews.co.kr",
+        "digitaltoday.co.kr",
+        "eroun.net"
+      ],
+      "signals": [
+        "돌파",
+        "150억원",
+        "70만 건",
+        "150억 원",
+        "20배"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "pointdaily.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328234"
+        },
+        {
+          "outlet": "financialpost.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304371"
+        },
+        {
+          "outlet": "worktoday.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=92964"
+        },
+        {
+          "outlet": "dailian.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.dailian.co.kr/news/view/1722036/?sc=Naver"
+        },
+        {
+          "outlet": "ziksir.com",
+          "date": "2026-12-01",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=155303"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.94,
+      "score": 22.5
+    },
+    {
+      "keyword": "B tv 핫딜",
+      "title": "'B tv 핫딜' 판매액 20배 껑충",
+      "description": "SK브로드밴드의 TV 숏폼 커머스 서비스 'B tv 핫딜'이 출시 1년 만에 누적 판매액 150억원을 기록했다. 송출수수료를 둘러싸고 갈등을 빚어온 유료방송과 홈쇼핑 업계의 새로운 협력 모델로 자리 잡을지 주목된다....",
+      "field": "커머스",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "fnnews.com",
+        "betanews.net",
+        "techholic.co.kr",
+        "m-i.kr",
+        "newsinside.kr",
+        "biz.heraldcorp.com",
+        "yna.co.kr",
+        "itdaily.kr",
+        "e-science.co.kr",
+        "thefirstmedia.net",
+        "viva100.com",
+        "daily.hankooki.com",
+        "news.mtn.co.kr",
+        "zdnet.co.kr",
+        "kpenews.com"
+      ],
+      "signals": [
+        "돌파",
+        "20배",
+        "150억원",
+        "150억 원",
+        "87%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-12-01",
+          "url": "https://www.fnnews.com/news/202612011839101132"
+        },
+        {
+          "outlet": "betanews.net",
+          "date": "2026-12-01",
+          "url": "https://www.betanews.net/article/view/beta202612010076"
+        },
+        {
+          "outlet": "techholic.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.techholic.co.kr/news/articleView.html?idxno=223889"
+        },
+        {
+          "outlet": "m-i.kr",
+          "date": "2026-12-01",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2025594"
+        },
+        {
+          "outlet": "newsinside.kr",
+          "date": "2026-12-01",
+          "url": "https://www.newsinside.kr/news/articleView.html?idxno=5061048"
+        }
+      ],
+      "blog7": 8,
+      "searchRise": null,
+      "score": 21.9
+    },
+    {
+      "keyword": "GS샵",
+      "title": "GS샵, 모바일·PC 쇼핑 환경 통합…고객 경험 개선",
+      "description": "모바일 앱에 적용했던 AI 기반 상품 추천 서비스도 PC 온라인몰로 확대했다. 화면 크기에 따른 기기별... 가격과 브랜드 등 검색 조건을 설정하는 필터를 화면에 상시 노출하고 카테고리 메뉴를 왼쪽에 고정해 상품...",
+      "field": "AI 검색",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "daily.hankooki.com",
+        "thefirstmedia.net",
+        "ziksir.com",
+        "newsis.com",
+        "newsdream.kr",
+        "slist.kr",
+        "popcornnews.net",
+        "ajunews.com",
+        "widedaily.com",
+        "viva100.com"
+      ],
+      "signals": [
+        "94개",
+        "88%",
+        "178명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "daily.hankooki.com",
+          "date": "2026-12-01",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430727"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-01",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215173"
+        },
+        {
+          "outlet": "ziksir.com",
+          "date": "2026-12-01",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=155262"
+        },
+        {
+          "outlet": "newsis.com",
+          "date": "2026-12-01",
+          "url": "https://www.newsis.com/view/NISX20261201_0003889926"
+        },
+        {
+          "outlet": "newsdream.kr",
+          "date": "2026-12-01",
+          "url": "http://www.newsdream.kr/news/articleView.html?idxno=123340"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.02,
+      "score": 21.5
+    },
+    {
+      "keyword": "쿠팡",
+      "title": "[유통레이더] 쿠팡, 11번가, 세라젬, 롯데하이마트, 배달의민족, 매일유...",
+      "description": "사진= 쿠팡 제공 ◇쿠팡, 연말 결산 '메가뷰티쇼'…71개 브랜드 참여 쿠팡이 오는 20일까지 연말 최대 규모의... 오늘의집에서 '선물' 관련 키워드의 월평균 검색 건수는 약 3만건으로 집계됐다. 세부 검색어 가운데...",
+      "field": "AI 검색",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "daily.hankooki.com",
+        "whitepaper.co.kr",
+        "fnnews.com",
+        "srtimes.kr",
+        "socialvalue.kr",
+        "newsis.com",
+        "m-i.kr",
+        "4th.kr",
+        "ekn.kr",
+        "sentv.co.kr",
+        "newspim.com",
+        "etnews.com",
+        "seoulfn.com"
+      ],
+      "signals": [
+        "71개",
+        "3만건",
+        "25회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "daily.hankooki.com",
+          "date": "2026-12-01",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430696"
+        },
+        {
+          "outlet": "whitepaper.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269322"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-11-30",
+          "url": "https://www.fnnews.com/news/202611301643174900"
+        },
+        {
+          "outlet": "srtimes.kr",
+          "date": "2026-11-30",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=219039"
+        },
+        {
+          "outlet": "socialvalue.kr",
+          "date": "2026-11-30",
+          "url": "https://www.socialvalue.kr/news/view/1065598192247803"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.95,
+      "score": 21.5
+    },
+    {
+      "keyword": "스초생",
+      "title": "투썸플레이스, 아일릿 원희와 ‘스초생’ 광고 공개…광고비 본사 전액...",
+      "description": "투썸플레이스가 크리스마스 케이크 성수기를 앞두고 걸그룹 아일릿 멤버 원희를 앞세운 광고 캠페인을... 앞서 지난 13일 공개한 신제품 ‘크림탑 스초생(크초생)’ 광고는 유튜브 등 주요 온라인 채널에서 누적 조회수...",
+      "field": "브랜드 캠페인",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "zdnet.co.kr",
+        "sports.khan.co.kr",
+        "beyondpost.co.kr",
+        "slist.kr",
+        "apnews.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "화제",
+        "3500만 회",
+        "3500만회",
+        "3,500만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "zdnet.co.kr",
+          "date": "2026-11-30",
+          "url": "https://zdnet.co.kr/view/?no=20261130103043"
+        },
+        {
+          "outlet": "sports.khan.co.kr",
+          "date": "2026-11-30",
+          "url": "https://sports.khan.co.kr/article/202611301547003?pt=nv"
+        },
+        {
+          "outlet": "beyondpost.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.beyondpost.co.kr/view.php?ud=20261130095051274946a9e4dd7f_30"
+        },
+        {
+          "outlet": "slist.kr",
+          "date": "2026-11-30",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=785780"
+        },
+        {
+          "outlet": "apnews.kr",
+          "date": "2026-11-28",
+          "url": "https://www.apnews.kr/news/articleView.html?idxno=3053637"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.15,
+      "score": 18.5
+    },
+    {
+      "keyword": "팸피언을 찾아라",
+      "title": "한국P&G 팸퍼스, 첫 팝업스토어 '팸피언을 찾아라' 성료",
+      "description": "있어 방문객들의 큰 호응을 얻었다. 팸퍼스 관계자는 \"신제품 엔젤브리즈 팬티 출시를 맞아 아이들의 성장과 도전을 응원하고, 소중한 첫 완주의 순간을 축하하고자 이번 행사를 기획했다\"며 \"팸퍼스의 첫 팝업스토어에...",
+      "field": "소비자",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "babytimes.co.kr",
+        "thebigdata.co.kr",
+        "thepowernews.co.kr",
+        "gokorea.kr",
+        "sentv.co.kr",
+        "ksilbo.co.kr",
+        "ezyeconomy.com"
+      ],
+      "signals": [
+        "8천 명",
+        "8,000명",
+        "8천명",
+        "8000명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "babytimes.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=74818"
+        },
+        {
+          "outlet": "thebigdata.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202611301703036339aeda69934_23"
+        },
+        {
+          "outlet": "thepowernews.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.thepowernews.co.kr/view.php?ud=2026113017030118059aeda69934_7"
+        },
+        {
+          "outlet": "gokorea.kr",
+          "date": "2026-11-30",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=887709"
+        },
+        {
+          "outlet": "sentv.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.sentv.co.kr/article/view/sentv202611300219"
+        }
+      ],
+      "blog7": 19,
+      "searchRise": 1.55,
+      "score": 17.4
+    },
+    {
+      "keyword": "AI 개인화 서비스 확대",
+      "title": "GS샵, PC 온라인몰 개편…AI 개인화 추천 서비스 확대",
+      "description": "GS샵이 PC 온라인몰을 개편하고 모바일 앱에서 제공하던 인공지능(AI) 기반 개인화 쇼핑 서비스를 PC로... 상품 검색 화면에는 가격과 브랜드 등 조건을 설정하는 필터를 상시 표시하고, 카테고리 메뉴는 화면 왼쪽에...",
+      "field": "AI 검색",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "byline.network",
+        "breaknews.com",
+        "weekly.hankooki.com",
+        "businesspost.co.kr",
+        "m-i.kr",
+        "financialpost.co.kr",
+        "biz.chosun.com",
+        "yna.co.kr",
+        "biz.heraldcorp.com"
+      ],
+      "signals": [
+        "5개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "byline.network",
+          "date": "2026-12-01",
+          "url": "https://byline.network/?p=9004111222629868"
+        },
+        {
+          "outlet": "breaknews.com",
+          "date": "2026-12-01",
+          "url": "http://www.breaknews.com/1255610"
+        },
+        {
+          "outlet": "weekly.hankooki.com",
+          "date": "2026-12-01",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7196565"
+        },
+        {
+          "outlet": "businesspost.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453332"
+        },
+        {
+          "outlet": "m-i.kr",
+          "date": "2026-12-01",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2025522"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0,
+      "score": 17.3
+    },
+    {
+      "keyword": "제일기획",
+      "title": "제일기획, AI·디지털 인재 전면에···미래 광고시장 선점 나선다",
+      "description": "국내외 광고사업 경험을 두루 갖춘 광고·마케팅 전문가다. 주요 고객사의 신제품 출시 캠페인을... 생성형 AI의 확산으로 광고 콘텐츠 제작은 물론 소비자 데이터 분석과 광고 집행, 성과 측정에 이르기까지 광고산업...",
+      "field": "AI 검색",
+      "published": "2026-11-27",
+      "within7": true,
+      "outlets": [
+        "seoulfn.com",
+        "mk.co.kr",
+        "dt.co.kr",
+        "peoplewatch.co.kr",
+        "view.asiae.co.kr",
+        "biz.chosun.com",
+        "inews24.com",
+        "news1.kr",
+        "magazine.hankyung.com"
+      ],
+      "signals": [
+        "6명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "seoulfn.com",
+          "date": "2026-11-27",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=644135"
+        },
+        {
+          "outlet": "mk.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.mk.co.kr/article/12219525"
+        },
+        {
+          "outlet": "dt.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.dt.co.kr/article/12097476?ref=naver"
+        },
+        {
+          "outlet": "peoplewatch.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.peoplewatch.co.kr/article/view/ppw202611260014"
+        },
+        {
+          "outlet": "view.asiae.co.kr",
+          "date": "2026-11-26",
+          "url": "https://view.asiae.co.kr/article/2026112614292799900"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.15,
+      "score": 17.3
+    },
+    {
+      "keyword": "젠틀몬스터",
+      "title": "젠틀몬스터, 인텔리전트 아이웨어 체험 예약 오픈",
+      "description": "담은 팝업을 운영할 계획이라고 밝혔다. 잠실 롯데월드타워, 여의도 더현대 서울, 부산 신세계 센텀시티에서는 태블릿을 활용한 디지털 제품 시연을 진행한다. 방문객은 인텔리전트 아이웨어를 착용하고 태블릿에...",
+      "field": "소비자",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "hansbiz.co.kr",
+        "ajunews.com",
+        "autodaily.co.kr",
+        "datanet.co.kr",
+        "apparelnews.co.kr",
+        "newsworks.co.kr"
+      ],
+      "signals": [
+        "품절",
+        "화제",
+        "5개",
+        "3개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889181"
+        },
+        {
+          "outlet": "ajunews.com",
+          "date": "2026-12-01",
+          "url": "https://www.ajunews.com/view/20261201154044532"
+        },
+        {
+          "outlet": "autodaily.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602619"
+        },
+        {
+          "outlet": "datanet.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300737"
+        },
+        {
+          "outlet": "apparelnews.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229317"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.21,
+      "score": 17.2
+    },
+    {
+      "keyword": "AI 전환",
+      "title": "제일기획, 부사장 2명·상무 4명 승진…'AI 전환' 이끈 인재 중용",
+      "description": "경험한 광고·마케팅 전문가다. 주요 고객사의 신제품 론칭 캠페인을 성공적으로 수행하고 신규 비즈니스를 확대해 회사 성장에 기여했다. 홍상우 부사장은 디지털·데이터·플랫폼 전반에 전문성을 갖춘 AI·테크...",
+      "field": "AI 검색",
+      "published": "2026-11-26",
+      "within7": true,
+      "outlets": [
+        "hankyung.com",
+        "sedaily.com",
+        "ajunews.com",
+        "jasm.co.kr",
+        "yna.co.kr",
+        "etoday.co.kr"
+      ],
+      "signals": [
+        "2명",
+        "4명",
+        "6명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "hankyung.com",
+          "date": "2026-11-26",
+          "url": "https://www.hankyung.com/article/202611262877i"
+        },
+        {
+          "outlet": "sedaily.com",
+          "date": "2026-11-26",
+          "url": "https://www.sedaily.com/article/20119421?ref=naver"
+        },
+        {
+          "outlet": "ajunews.com",
+          "date": "2026-11-26",
+          "url": "https://www.ajunews.com/view/20261126140602405"
+        },
+        {
+          "outlet": "jasm.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.jasm.co.kr/news/view/326573/?sc=Naver"
+        },
+        {
+          "outlet": "yna.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.yna.co.kr/view/AKR20261126085600003?input=1195m"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.83,
+      "score": 16.7
+    },
+    {
+      "keyword": "마리떼 키즈",
+      "title": "마리떼 키즈, 잠실 롯데월드몰 홀리데이 팝업 성료",
+      "description": "홀리데이 팝업스토어를 마무리했다. 팝업은 11월 18일부터 30일까지 13일간 열렸다. 크리스마스를 기다리는... 어린이와 가족 단위 방문객을 위해 키캡 만들기, 산타에게 크리스마스 소원을 적어 보내는 '산타 레터' 등...",
+      "field": "소비자",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "ktnews.com",
+        "swtvnews.com",
+        "apparelnews.co.kr",
+        "siminilbo.co.kr",
+        "ksilbo.co.kr",
+        "sisunnews.co.kr",
+        "stardailynews.co.kr",
+        "gokorea.kr"
+      ],
+      "signals": [
+        "200개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "ktnews.com",
+          "date": "2026-12-01",
+          "url": "http://www.ktnews.com/news/articleView.html?idxno=150560"
+        },
+        {
+          "outlet": "swtvnews.com",
+          "date": "2026-12-01",
+          "url": "https://swtvnews.com/news/newsview.php?ncode=1065573272185359"
+        },
+        {
+          "outlet": "apparelnews.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229345"
+        },
+        {
+          "outlet": "siminilbo.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160276236087845"
+        },
+        {
+          "outlet": "ksilbo.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074031"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.67,
+      "score": 16.1
+    },
+    {
+      "keyword": "호프만에이전시코리아",
+      "title": "호프만에이전시코리아, AOY 4관왕",
+      "description": "생성형 AI 엔진에서 기업과 브랜드의 가시성과 인식을 교차 분석하는 자체 개발 생성형 엔진 최적화(GEO, Generative Engine Optimization) 솔루션 'GEDI™'를 국내에 공식 론칭했다. 캠페인 아시아퍼시픽 AOY는 30년...",
+      "field": "AI 검색",
+      "published": "2026-11-26",
+      "within7": true,
+      "outlets": [
+        "hansbiz.co.kr",
+        "biz.chosun.com",
+        "venturesquare.net",
+        "ditoday.com",
+        "epnc.co.kr"
+      ],
+      "signals": [
+        "최다",
+        "4개",
+        "3배",
+        "12개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-11-26",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887557"
+        },
+        {
+          "outlet": "biz.chosun.com",
+          "date": "2026-11-26",
+          "url": "https://biz.chosun.com/industry/business_info/2026/11/26/FQTJLFUVPJGQXNM3TC3WJD7E5A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+        },
+        {
+          "outlet": "venturesquare.net",
+          "date": "2026-11-26",
+          "url": "https://www.venturesquare.net/1131740/"
+        },
+        {
+          "outlet": "ditoday.com",
+          "date": "2026-11-26",
+          "url": "https://ditoday.com/%ed%98%b8%ed%94%84%eb%a7%8c%ec%97%90%ec%9d%b4%ec%a0%84%ec%8b%9c%ec%bd%94%eb%a6%ac%ec%95%84-2026-%ed%95%9c%c2%b7%ec%9d%bc-aoy-4%ea%b4%80%ec%99%95/"
+        },
+        {
+          "outlet": "epnc.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410328"
+        }
+      ],
+      "blog7": 2,
+      "searchRise": null,
+      "score": 15.6
+    },
+    {
+      "keyword": "할리스",
+      "title": "할리스, 리센느 한정판 MD 3종 출시⋯8000원 이상 구매 시 5000원 할인",
+      "description": "할리스는 30일 브랜드 모델 리센느의 정체성을 반영한 사쉐 세트와 필름 키링, 머그 등 한정판 MD 3종을... 할리스는 리센느를 창립 이후 첫 브랜드 모델로 발탁하고 광고 영상 공개, 신메뉴 출시 등 협업 활동을...",
+      "field": "브랜드 캠페인",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "autodaily.co.kr",
+        "news.bbsi.co.kr",
+        "betanews.net",
+        "wikitree.co.kr",
+        "beyondpost.co.kr"
+      ],
+      "signals": [
+        "8000원",
+        "5000원",
+        "8천 원",
+        "5천 원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "autodaily.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602563"
+        },
+        {
+          "outlet": "news.bbsi.co.kr",
+          "date": "2026-11-30",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121790"
+        },
+        {
+          "outlet": "betanews.net",
+          "date": "2026-11-30",
+          "url": "https://www.betanews.net/article/view/beta202611300072"
+        },
+        {
+          "outlet": "wikitree.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.wikitree.co.kr/articles/1178956"
+        },
+        {
+          "outlet": "beyondpost.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.beyondpost.co.kr/view.php?ud=20261130082141360046a9e4dd7f_30"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.32,
+      "score": 15.5
+    },
+    {
+      "keyword": "피클",
+      "title": "네이버, 12월 통합 AI 에이전트 출시…자체 플랫폼 앞세워 '피클'에 도전...",
+      "description": "지난 3월 선보인 네이버 쇼핑 AI 에이전트의 9월 이용자 수는 출시 초기의 약 5배, 관련 거래액은 약 4배로 늘었다. 네이버는 지난 9월 장소 검색과 추천, 예약 등을 지원하는 '플레이스 에이전트'를 출시하는 등 주요...",
+      "field": "AI 검색",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "pinpointnews.co.kr",
+        "weekly.donga.com",
+        "fnnews.com",
+        "mydaily.co.kr",
+        "etoday.co.kr"
+      ],
+      "signals": [
+        "5배",
+        "4배",
+        "26건",
+        "10개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "pinpointnews.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509596"
+        },
+        {
+          "outlet": "weekly.donga.com",
+          "date": "2026-12-01",
+          "url": "https://weekly.donga.com/3/all/11/6484042/1"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-11-30",
+          "url": "https://www.fnnews.com/news/202611301511004070"
+        },
+        {
+          "outlet": "mydaily.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.mydaily.co.kr/page/view/2026113017225575486"
+        },
+        {
+          "outlet": "etoday.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.etoday.co.kr/news/view/2654280"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.31,
+      "score": 15.5
+    },
+    {
+      "keyword": "킹 시리즈",
+      "title": "bhc, 알싹킹 한 달 만에 50만개 판매…'킹 시리즈' 흥행 잇는다",
+      "description": "50만개를 돌파했다. 뿌링클과 콰삭킹 등 기존 인기 메뉴에 이어 판매 상위권에 진입하면서 bhc의 대표 메뉴... 관련 캠페인 영상의 유튜브 조회수 합계는 400만회에 육박했다. bhc는 TV 광고와 함께 이달 말까지 SNS 참여형...",
+      "field": "브랜드 캠페인",
+      "published": "2026-11-26",
+      "within7": true,
+      "outlets": [
+        "thefirstmedia.net",
+        "mhj21.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "흥행",
+        "50만개",
+        "400만회",
+        "50만 개",
+        "400만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-11-26",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=214818"
+        },
+        {
+          "outlet": "mhj21.com",
+          "date": "2026-11-26",
+          "url": "https://www.mhj21.com/news/articleView.html?idxno=255036"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0,
+      "score": 14.9
+    },
+    {
+      "keyword": "노마디안",
+      "title": "한컴, AI 워크포스 플랫폼 ‘노마디안’ 미국 사업화 추진",
+      "description": "노마디안은 AI 에이전트로 업무 조직을 구성하고 운영하는 워크포스 플랫폼이다. 사용자는 3차원 가상... 역할별 AI 팀원에게 업무를 지시할 수 있다. AI 팀장은 시장·경쟁사 조사와 마케팅 콘텐츠 제작, 영업 제안서 작성...",
+      "field": "일하는 법",
+      "published": "2026-11-24",
+      "within7": false,
+      "outlets": [
+        "lawissue.co.kr",
+        "worktoday.co.kr",
+        "hellot.net",
+        "sisaon.co.kr",
+        "updownnews.co.kr",
+        "mediapen.com",
+        "ceoscoredaily.com",
+        "epnc.co.kr"
+      ],
+      "signals": [
+        "5개",
+        "11명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "lawissue.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202611241850356719204ead0791_12"
+        },
+        {
+          "outlet": "worktoday.co.kr",
+          "date": "2026-11-23",
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=92528"
+        },
+        {
+          "outlet": "hellot.net",
+          "date": "2026-11-23",
+          "url": "https://www.hellot.net/news/article.html?no=116525"
+        },
+        {
+          "outlet": "sisaon.co.kr",
+          "date": "2026-11-23",
+          "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206320"
+        },
+        {
+          "outlet": "updownnews.co.kr",
+          "date": "2026-11-23",
+          "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=319711"
+        }
+      ],
+      "blog7": 39,
+      "searchRise": 0.66,
+      "score": 14.6
+    },
+    {
+      "keyword": "와이즈버즈",
+      "title": "와이즈버즈, 전환사채 잔여분 전액 조기 취득...자회사 별도 상장 미추...",
+      "description": "해당 전환사채는 2024년 2월 광고대행사 애드이피션시를 인수하는 과정에서 발행됐다. 와이즈버즈는 올해... AI 광고 플랫폼 부문은 같은 기간 누적 매출이 지난해 연간 매출을 웃돌았으며, 2개 분기 연속 흑자를...",
+      "field": "일하는 법",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "magazine.hankyung.com",
+        "seoul.co.kr",
+        "donga.com",
+        "digitalchosun.dizzo.com",
+        "dt.co.kr"
+      ],
+      "signals": [
+        "2개",
+        "335억 원",
+        "18개",
+        "9개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "magazine.hankyung.com",
+          "date": "2026-12-01",
+          "url": "https://magazine.hankyung.com/money/article/202612011324c"
+        },
+        {
+          "outlet": "seoul.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130500287?wlog_tag3=naver"
+        },
+        {
+          "outlet": "donga.com",
+          "date": "2026-12-01",
+          "url": "https://www.donga.com/news/Economy/article/all/20261130/135116452/1"
+        },
+        {
+          "outlet": "digitalchosun.dizzo.com",
+          "date": "2026-12-01",
+          "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/11/30/2026113080156.html"
+        },
+        {
+          "outlet": "dt.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.dt.co.kr/article/12098115?ref=naver"
+        }
+      ],
+      "blog7": 34,
+      "searchRise": 1.37,
+      "score": 14.2
+    },
+    {
+      "keyword": "플래티어",
+      "title": "플래티어, 에이전틱 커머스 조사 발간",
+      "description": "이상훈 플래티어 대표는 \"커머스는 온라인과 모바일을 거쳐, 고객을 대신해 쇼핑하는 AI 에이전트가 새로운 구매자가 되는 세 번째 전환을 맞고 있다\"며 \"플래티어는 온라인과 모바일, 두 번의 전환을 설계하고...",
+      "field": "AI 검색",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "hansbiz.co.kr",
+        "apparelnews.co.kr",
+        "sentv.co.kr",
+        "paxetv.com",
+        "etnews.com",
+        "cstimes.com",
+        "view.asiae.co.kr"
+      ],
+      "signals": [
+        "12개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888920"
+        },
+        {
+          "outlet": "apparelnews.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229343"
+        },
+        {
+          "outlet": "sentv.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612010072"
+        },
+        {
+          "outlet": "paxetv.com",
+          "date": "2026-12-01",
+          "url": "http://www.paxetv.com/news/articleView.html?idxno=288330"
+        },
+        {
+          "outlet": "etnews.com",
+          "date": "2026-12-01",
+          "url": "https://www.etnews.com/20261201000036"
+        }
+      ],
+      "blog7": 14,
+      "searchRise": 0.98,
+      "score": 12.6
+    },
+    {
+      "keyword": "5년 내 구매 의향",
+      "title": "전기차 미보유자 절반 \"5년 내 구매\"…소비자 관심 1년 새 2배↑",
+      "description": "조사' 결과를 발표했다. 이번 조사는 지난 8월 17일부터 9월 10일까지 전국 운전면허 보유 성인을 대상으로 진행됐다. 일반 소비자 2025명과 전기차 구매 의향자 1518명, 전기차 보유자 1808명이 참여했으며 중복을...",
+      "field": "리포트",
+      "published": "2026-11-24",
+      "within7": false,
+      "outlets": [
+        "m-i.kr",
+        "biz.newdaily.co.kr",
+        "fnnews.com",
+        "pointdaily.co.kr",
+        "etoday.co.kr",
+        "edaily.co.kr"
+      ],
+      "signals": [
+        "2배",
+        "2025명",
+        "1518명",
+        "1808명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "m-i.kr",
+          "date": "2026-11-24",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2022849"
+        },
+        {
+          "outlet": "biz.newdaily.co.kr",
+          "date": "2026-11-24",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/24/2026112450114.html"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-11-24",
+          "url": "https://www.fnnews.com/news/202611240938571053"
+        },
+        {
+          "outlet": "pointdaily.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327132"
+        },
+        {
+          "outlet": "etoday.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.etoday.co.kr/news/view/2652064"
+        }
+      ],
+      "score": 11.7
+    },
+    {
+      "keyword": "LF몰",
+      "title": "크리에이터 효과 본 LF몰…블랙프라이데이 신규 가입자 13배 늘어",
+      "description": "LF몰이 크리에이터를 활용한 제휴 마케팅으로 신규 고객을 확보하고 있다. 사회관계망서비스(SNS)에서... 라이브커머스 실적도 개선됐다. 행사 기간 중 사흘간 진행한 ‘블랙 라이브 데이’의 최대 동시 접속자 수는...",
+      "field": "커머스",
+      "published": "2026-11-26",
+      "within7": true,
+      "outlets": [
+        "economist.co.kr",
+        "news1.kr",
+        "metroseoul.co.kr",
+        "popcornnews.net",
+        "pinpointnews.co.kr"
+      ],
+      "signals": [
+        "흥행",
+        "급증",
+        "13배"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "economist.co.kr",
+          "date": "2026-11-26",
+          "url": "https://economist.co.kr/article/view/ecn202611260018"
+        },
+        {
+          "outlet": "news1.kr",
+          "date": "2026-11-26",
+          "url": "https://www.news1.kr/industry/distribution/6366511"
+        },
+        {
+          "outlet": "metroseoul.co.kr",
+          "date": "2026-11-26",
+          "url": "http://www.metroseoul.co.kr/article/20261126500056"
+        },
+        {
+          "outlet": "popcornnews.net",
+          "date": "2026-11-26",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=141574"
+        },
+        {
+          "outlet": "pinpointnews.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508200"
+        }
+      ],
+      "score": 11.5
+    },
+    {
+      "keyword": "AI 소비자 역량",
+      "title": "'AI 소비자 역량' 62.8점…70%가 문제 경험",
+      "description": "[기자] 한 쇼핑 플랫폼의 AI 에이전트에게 수면잠옷을 검색해달라고 요청하자, 여러 상품을 추려 추천합니다. 이처럼 AI가 소비자의 구매 선택에도 영향을 미치고 있지만, 이를 제대로 판단하고 활용하는 역량은 아직...",
+      "field": "AI 검색",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "yonhapnewstv.co.kr",
+        "pointe.co.kr",
+        "aitimes.com",
+        "cstimes.com"
+      ],
+      "signals": [
+        "70%",
+        "10명",
+        "7명",
+        "2000명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "yonhapnewstv.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.yonhapnewstv.co.kr/news/MYH20261130202145nZx"
+        },
+        {
+          "outlet": "pointe.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88656"
+        },
+        {
+          "outlet": "aitimes.com",
+          "date": "2026-11-30",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217948"
+        },
+        {
+          "outlet": "cstimes.com",
+          "date": "2026-11-30",
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=729949"
+        },
+        {
+          "outlet": "yonhapnewstv.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.yonhapnewstv.co.kr/news/AKR20261130090435SXC"
+        }
+      ],
+      "score": 11.3
+    },
+    {
+      "keyword": "양반 100밥",
+      "title": "동원F&B ‘양반 100밥’, 국내 즉석밥 최초 유럽 클린라벨 인증",
+      "description": "내건 브랜드 캠페인도 진행하고 있다. 메이킹 필름과 사회관계망서비스(SNS) 숏츠 등 후속 콘텐츠도 순차적으로 공개하고 있다. 동원F&B 관계자는 “균형 잡힌 소식을 통해 건강한 식습관을 추구하는 소비자를 위해...",
+      "field": "브랜드 캠페인",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "segye.com",
+        "hansbiz.co.kr",
+        "m-i.kr",
+        "ftoday.co.kr",
+        "etnews.com",
+        "woman.donga.com",
+        "consumuch.com",
+        "fetv.co.kr",
+        "topdaily.kr",
+        "wikitree.co.kr",
+        "gukjenews.com"
+      ],
+      "signals": [],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "segye.com",
+          "date": "2026-11-30",
+          "url": "https://www.segye.com/newsView/20261130509970?OutUrl=naver"
+        },
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-11-27",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887925"
+        },
+        {
+          "outlet": "m-i.kr",
+          "date": "2026-11-27",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2024205"
+        },
+        {
+          "outlet": "ftoday.co.kr",
+          "date": "2026-11-26",
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370644"
+        },
+        {
+          "outlet": "etnews.com",
+          "date": "2026-11-26",
+          "url": "https://www.etnews.com/20261126000332"
+        }
+      ],
+      "score": 11
+    },
+    {
+      "keyword": "GS샵",
+      "title": "GS샵, PC 온라인몰 개편…PC로 AI 맞춤 추천 확대",
+      "description": "GS샵이 지난 11월 23일 PC 온라인몰을 개편해 모바일 앱에서 제공하던 인공지능(AI) 맞춤 추천을 PC로... PC 검색 화면에는 가격·브랜드 필터를 상시 표시하고, 화면 왼쪽에 카테고리 메뉴를 고정해 다른 카테고리로...",
+      "field": "AI 검색",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "newsinside.kr",
+        "sedaily.com",
+        "mydaily.co.kr",
+        "lcnews.co.kr",
+        "lawissue.co.kr",
+        "4th.kr",
+        "greened.kr",
+        "e-science.co.kr",
+        "viva100.com",
+        "view.asiae.co.kr"
+      ],
+      "signals": [],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newsinside.kr",
+          "date": "2026-12-01",
+          "url": "https://www.newsinside.kr/news/articleView.html?idxno=5061056"
+        },
+        {
+          "outlet": "sedaily.com",
+          "date": "2026-12-01",
+          "url": "https://www.sedaily.com/article/20121208?ref=naver"
+        },
+        {
+          "outlet": "mydaily.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.mydaily.co.kr/page/view/2026120113035043366"
+        },
+        {
+          "outlet": "lcnews.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212343"
+        },
+        {
+          "outlet": "lawissue.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612011251471588204ead0791_12"
+        }
+      ],
+      "score": 11
+    },
+    {
+      "keyword": "라이브 쇼핑",
+      "title": "티빙 ‘라이브 쇼핑’·유튜브는 G마켓 제휴…영상 플랫폼, 유통전쟁 가...",
+      "description": "판매 수익은 크리에이터가 더 많은 팬을 끌어들이기 위해 시청자의 몰입도를 높이는 콘텐츠를 제작할 유인이 되기 때문이다. 커머스 분석업체 라방바 데이터랩에 따르면 국내 라이브커머스 시장 규모는 2023년 약 3조...",
+      "field": "커머스",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "sedaily.com",
+        "techm.kr",
+        "insight.co.kr",
+        "ddaily.co.kr",
+        "nocutnews.co.kr",
+        "businesspost.co.kr",
+        "megaeconomy.co.kr",
+        "newsworks.co.kr",
+        "slist.kr",
+        "ftoday.co.kr"
+      ],
+      "signals": [],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "sedaily.com",
+          "date": "2026-11-30",
+          "url": "https://www.sedaily.com/article/20120892?ref=naver"
+        },
+        {
+          "outlet": "techm.kr",
+          "date": "2026-11-30",
+          "url": "https://www.techm.kr/news/articleView.html?idxno=157920"
+        },
+        {
+          "outlet": "insight.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.insight.co.kr/news/584139"
+        },
+        {
+          "outlet": "ddaily.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.ddaily.co.kr/page/view/2026113011143697764"
+        },
+        {
+          "outlet": "nocutnews.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.nocutnews.co.kr/news/6614546?utm_source=naver&utm_medium=article&utm_campaign=20261130135314"
+        }
+      ],
+      "score": 11
+    },
+    {
+      "keyword": "B:NEXT 2026",
+      "title": "배민, 'B:NEXT 2026' 개최…AI 광고 관리 서비스 공개",
+      "description": "행사에는 입점 유통사와 프랜차이즈, 광고대행사 등의 마케팅 담당자가 참석했다. 25일 배민에 따르면... 음식 주문과 장보기 등 고객의 일상에서 브랜드가 고객과 만날 기회를 넓히고, 데이터와 인공지능(AI)을 활용해...",
+      "field": "일하는 법",
+      "published": "2026-11-25",
+      "within7": true,
+      "outlets": [
+        "newsian.co.kr",
+        "job-post.co.kr",
+        "newstopkorea.com",
+        "lawissue.co.kr",
+        "newsmap.co.kr",
+        "tournews21.com",
+        "biztribune.co.kr",
+        "cbci.co.kr",
+        "seoultimes.news",
+        "pointe.co.kr",
+        "news.tf.co.kr",
+        "etoday.co.kr",
+        "globalepic.co.kr",
+        "theviewers.co.kr",
+        "inthenews.co.kr",
+        "financialpost.co.kr",
+        "cnbizm.com",
+        "view.asiae.co.kr"
+      ],
+      "signals": [],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newsian.co.kr",
+          "date": "2026-11-25",
+          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=101973"
+        },
+        {
+          "outlet": "job-post.co.kr",
+          "date": "2026-11-25",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=240677"
+        },
+        {
+          "outlet": "newstopkorea.com",
+          "date": "2026-11-24",
+          "url": "https://www.newstopkorea.com/ko-kr/articles/49282"
+        },
+        {
+          "outlet": "lawissue.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.lawissue.co.kr/view.php?ud=20261124172511608204ead0791_12"
+        },
+        {
+          "outlet": "newsmap.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5726"
+        }
+      ],
+      "score": 11
+    },
+    {
+      "keyword": "이마트",
+      "title": "[위클리오늘] 이마트, GS샵(12.01)",
+      "description": "모바일 앱에서 제공하던 AI 기반 개인화 추천 서비스도 PC로 확대했다. 고객의 검색·구매·장바구니... PC에서는 랭킹 상품을 한 화면에 최대 5개까지 보여주고, 가격·브랜드 검색 필터를 상시 노출한다. 카테고리...",
+      "field": "AI 검색",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "weeklytoday.com",
+        "ekn.kr",
+        "webeconomy.co.kr",
+        "daily.hankooki.com"
+      ],
+      "signals": [
+        "화제",
+        "5개",
+        "30%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "weeklytoday.com",
+          "date": "2026-12-01",
+          "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804085"
+        },
+        {
+          "outlet": "ekn.kr",
+          "date": "2026-11-29",
+          "url": "https://www.ekn.kr/web/view.php?key=20261129027566158"
+        },
+        {
+          "outlet": "webeconomy.co.kr",
+          "date": "2026-11-29",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2394261"
+        },
+        {
+          "outlet": "daily.hankooki.com",
+          "date": "2026-11-26",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429276"
+        }
+      ],
+      "score": 10.8
+    },
+    {
+      "keyword": "CJ제일제당",
+      "title": "CJ제일제당, PHA 첫 팝업스토어 오픈…첫날에만 1000명 몰렸다",
+      "description": "'PHA Planet: Back to Nature'를 콘셉트로 꾸민 팝업스토어는 방문객이 가상의 행성인 'PHA 플래닛'을 탐험하는 방식으로 구성됐다. 미생물 발효를 통해 PHA가 생산되는 과정부터 빨대와 용기 등 일상용품으로 가공된 뒤...",
+      "field": "소비자",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "apnews.kr",
+        "newspim.com",
+        "metroseoul.co.kr",
+        "edaily.co.kr",
+        "ziksir.com",
+        "biz.newdaily.co.kr"
+      ],
+      "signals": [
+        "1000명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "apnews.kr",
+          "date": "2026-11-30",
+          "url": "https://www.apnews.kr/news/articleView.html?idxno=3053692"
+        },
+        {
+          "outlet": "newspim.com",
+          "date": "2026-11-29",
+          "url": "https://www.newspim.com/news/view/20261129000113"
+        },
+        {
+          "outlet": "metroseoul.co.kr",
+          "date": "2026-11-29",
+          "url": "http://www.metroseoul.co.kr/article/20261129500044"
+        },
+        {
+          "outlet": "edaily.co.kr",
+          "date": "2026-11-29",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01364486645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "outlet": "ziksir.com",
+          "date": "2026-11-29",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=155040"
+        }
+      ],
+      "score": 10.7
+    },
+    {
+      "keyword": "온스타일 메리마켓",
+      "title": "CJ온스타일, 25일까지 연말 쇼핑 행사 '온스타일 메리마켓' 개최",
+      "description": "행사에는 CJ온스타일의 크리에이터 커머스 플랫폼 '온트너(ONTNER)' 소속 크리에이터 25명이 참여한다. 고객은 모바일 앱 내 행사 코너에서 크리에이터가 선정한 상품과 추천 콘텐츠를 확인할 수 있다. 행사 기간 약 50건의...",
+      "field": "커머스",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "econonews.co.kr",
+        "newsmap.co.kr",
+        "newsdream.kr"
+      ],
+      "signals": [
+        "25명",
+        "50건",
+        "20만 원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "econonews.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448009"
+        },
+        {
+          "outlet": "newsmap.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6100"
+        },
+        {
+          "outlet": "newsdream.kr",
+          "date": "2026-12-01",
+          "url": "http://www.newsdream.kr/news/articleView.html?idxno=123423"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "keyword": "W컨셉",
+      "title": "W컨셉, 더블유위크서 단독 상품 통했다…매출 250% 증가",
+      "description": "브랜드별 할인 행사와 라이브커머스에서도 매출이 늘어난 가운데 신규 가입자까지 증가하자 후속 할인 행사에 나섰다. W컨셉은 지난 9일부터 25일까지 진행한 더블유위크를 마무리하고 오는 29일까지 '어게인 세일'을...",
+      "field": "커머스",
+      "published": "2026-11-27",
+      "within7": true,
+      "outlets": [
+        "thefirstmedia.net",
+        "inews24.com",
+        "newsis.com"
+      ],
+      "signals": [
+        "250%",
+        "76%",
+        "154%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-11-27",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=214911"
+        },
+        {
+          "outlet": "inews24.com",
+          "date": "2026-11-27",
+          "url": "http://www.inews24.com/view/2031230"
+        },
+        {
+          "outlet": "newsis.com",
+          "date": "2026-11-27",
+          "url": "https://www.newsis.com/view/NISX20261127_0003885505"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "keyword": "아센디오",
+      "title": "아센디오, 中 도우인 플래그십 스토어 직접 운영",
+      "description": "도우인은 숏폼 영상과 라이브 커머스를 기반으로 소비자와 브랜드를 연결하는 중국의 대표적인 콘텐츠... 공시된 단일판매·공급계약 4건의 합산 금액은 약 40억원으로 지난해 연결 기준 매출액인 59억2193만원의 약 67.6...",
+      "field": "커머스",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "newspim.com",
+        "mt.co.kr",
+        "sentv.co.kr"
+      ],
+      "signals": [
+        "4건",
+        "40억원",
+        "2193만원",
+        "67.6%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newspim.com",
+          "date": "2026-12-01",
+          "url": "https://www.newspim.com/news/view/20261201001021"
+        },
+        {
+          "outlet": "mt.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.mt.co.kr/stock/2026/12/01/2026120115043030386"
+        },
+        {
+          "outlet": "sentv.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612010167"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "keyword": "약국에서 화장품 사봤다",
+      "title": "소비자 4명 중 3명 “약국에서 화장품 사봤다”…만족도는 84%",
+      "description": "이렇게 발표했다. 조사 결과 약국에서 화장품을 구매한 적이 있고 응답한 사람은 조사 대상의 76.0%로 나타났다. / 연합뉴스 소비자 4명 가운데 3명은 약국에서 더마 코스메틱(기능성 화장품)을 구매한 경험이 있는...",
+      "field": "리포트",
+      "published": "2026-11-28",
+      "within7": true,
+      "outlets": [
+        "wikitree.co.kr",
+        "jnilbo.com",
+        "yna.co.kr"
+      ],
+      "signals": [
+        "4명",
+        "3명",
+        "84%",
+        "76.0%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "wikitree.co.kr",
+          "date": "2026-11-28",
+          "url": "https://www.wikitree.co.kr/articles/1177575"
+        },
+        {
+          "outlet": "jnilbo.com",
+          "date": "2026-11-24",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000086002"
+        },
+        {
+          "outlet": "yna.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.yna.co.kr/view/AKR20261124046400017?input=1195m"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "keyword": "더블유위크",
+      "title": "W컨셉, '더블유위크' 브랜드 세일 매출 85% 증가···후속 할인 행사 진...",
+      "description": "W컨셉 단독 기획 상품 매출은 전년 대비 250% 증가했으며 구스다운·울코트 등 아우터와 어그 부츠, 목도리 등 방한 상품 매출도 76% 늘었다. 라이브 커머스 'W라이브'를 통해 소개한 ▲닐바이피 ▲모한 ▲무니드...",
+      "field": "커머스",
+      "published": "2026-11-27",
+      "within7": true,
+      "outlets": [
+        "ziksir.com",
+        "news1.kr"
+      ],
+      "signals": [
+        "흥행",
+        "85%",
+        "250%",
+        "76%",
+        "12%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "ziksir.com",
+          "date": "2026-11-27",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=154904"
+        },
+        {
+          "outlet": "news1.kr",
+          "date": "2026-11-27",
+          "url": "https://www.news1.kr/industry/distribution/6367845"
+        }
+      ],
+      "score": 9.9
+    },
+    {
+      "keyword": "인텔리전트 아이웨어",
+      "title": "젠틀몬스터, '인텔리전트 아이웨어' 국내 5개 매장서 체험",
+      "description": "온라인 스토어에서 받는다. 1차 사전 주문 물량이 모두 판매된 데 이어 11월 27일부터 2차 사전 주문을... 방문객은 제품을 착용한 상태에서 태블릿에 구현된 일상 상황을 바탕으로 실시간 번역, 음성 명령을 통한...",
+      "field": "소비자",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "ktnews.com",
+        "newsworks.co.kr",
+        "viva100.com",
+        "thepublic.kr"
+      ],
+      "signals": [
+        "5개",
+        "3개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "ktnews.com",
+          "date": "2026-12-01",
+          "url": "http://www.ktnews.com/news/articleView.html?idxno=150572"
+        },
+        {
+          "outlet": "newsworks.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905182"
+        },
+        {
+          "outlet": "viva100.com",
+          "date": "2026-12-01",
+          "url": "https://www.viva100.com/article/20261201501179"
+        },
+        {
+          "outlet": "thepublic.kr",
+          "date": "2026-12-01",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=329330"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "keyword": "휴리",
+      "title": "서치라이트AI, 맞춤형 인재 찾는 AI '휴리' 출시…100개 기업 채용 지원",
+      "description": "서치라이트AI, 후보자 검색 AI 휴리 출시./사진=서치라이트 단순한 직무나 경력 조건을 넘어 후보자의 실제... 주요 고객사로는 GS그룹의 오픈 이노베이션 브랜드 'GS 52g'를 비롯해 미용의료 플랫폼 강남언니·바비톡, AI...",
+      "field": "AI 검색",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "financialreview.co.kr",
+        "dt.co.kr",
+        "edaily.co.kr",
+        "platum.kr"
+      ],
+      "signals": [
+        "100개",
+        "9000원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "financialreview.co.kr",
+          "date": "2026-11-30",
+          "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=46718"
+        },
+        {
+          "outlet": "dt.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.dt.co.kr/article/12098035?ref=naver"
+        },
+        {
+          "outlet": "edaily.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "outlet": "platum.kr",
+          "date": "2026-11-30",
+          "url": "https://platum.kr/archives/299701"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "keyword": "메리마켓",
+      "title": "크리스마스 선물부터 홈파티까지···CJ온스타일, 첫 '메리마켓' 개최",
+      "description": "CJ온스타일의 이번 메리마켓에는 크리에이터 커머스 플랫폼 '온트너(ONTNER)'의 대표 크리에이터 25명이 참여한다. 모바일 앱에서 크리에이터가 직접 고른 상품과 추천 콘텐츠를 확인할 수 있으며 행사 기간 약 50건의...",
+      "field": "커머스",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "smartbizn.com",
+        "ftoday.co.kr",
+        "thefirstmedia.net",
+        "popcornnews.net"
+      ],
+      "signals": [
+        "25명",
+        "50건"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "smartbizn.com",
+          "date": "2026-12-01",
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=161211"
+        },
+        {
+          "outlet": "ftoday.co.kr",
+          "date": "2026-12-01",
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371035"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-01",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215262"
+        },
+        {
+          "outlet": "popcornnews.net",
+          "date": "2026-12-01",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=142337"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "keyword": "유튜브 쇼핑",
+      "title": "유튜브 쇼핑, G마켓 연동…크리에이터 수수료 최대 45%",
+      "description": "유튜브는 기존 이커머스·버티컬 커머스·홈쇼핑 중심의 제휴 범위를 오픈마켓으로 넓혀 크리에이터가 콘텐츠에 활용할 수 있는 상품군을 확대한다. G마켓 입점 브랜드와 판매자는 각자의 마케팅 전략에 따라...",
+      "field": "커머스",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "itdaily.kr",
+        "widedaily.com",
+        "daily.hankooki.com",
+        "news1.kr"
+      ],
+      "signals": [
+        "45%",
+        "9%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "itdaily.kr",
+          "date": "2026-11-30",
+          "url": "https://www.itdaily.kr/news/articleView.html?idxno=243301"
+        },
+        {
+          "outlet": "widedaily.com",
+          "date": "2026-11-30",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305090"
+        },
+        {
+          "outlet": "daily.hankooki.com",
+          "date": "2026-11-30",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430197"
+        },
+        {
+          "outlet": "news1.kr",
+          "date": "2026-11-30",
+          "url": "https://www.news1.kr/industry/distribution/6369813"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "keyword": "알싸한 맛으로 취향 저격",
+      "title": "\"알싸한 맛으로 취향 저격\" bhc '알싹킹', 한 달 만에 50만개 판매",
+      "description": "200만개를 돌파했다. 신제품 출시를 기념한 이벤트에도 소비자들의 참여가 이어졌다. 지난달 22일부터 31일까지 진행된 이벤트에는 약 1700명이 참여했으며 알싹킹 캠페인 영상의 유튜브 조회수 총합은 400만회에...",
+      "field": "브랜드 캠페인",
+      "published": "2026-11-26",
+      "within7": true,
+      "outlets": [
+        "newsis.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "50만개",
+        "200만개",
+        "1700명",
+        "400만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newsis.com",
+          "date": "2026-11-26",
+          "url": "https://www.newsis.com/view/NISX20261126_0003884130"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "G마켓",
+      "title": "G마켓, 유튜브와 손잡고 셀러 판로 확대…콘텐츠 커머스 시장 공략",
+      "description": "▲ [사진=G마켓] 이번 협력은 유튜브 쇼핑의 제휴 범위가 기존 이커머스와 전문몰, 홈쇼핑 중심에서 오픈마켓으로 확대됐다는 점에서 의미가 있다. 다수의 브랜드와 판매자가 입점한 오픈마켓의 상품 구성과 크리에이터의...",
+      "field": "커머스",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "megaeconomy.co.kr",
+        "4th.kr",
+        "seoulfn.com",
+        "socialvalue.kr",
+        "etnews.com"
+      ],
+      "signals": [
+        "78%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "megaeconomy.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599598257794"
+        },
+        {
+          "outlet": "4th.kr",
+          "date": "2026-11-30",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2122963"
+        },
+        {
+          "outlet": "seoulfn.com",
+          "date": "2026-11-30",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=644296"
+        },
+        {
+          "outlet": "socialvalue.kr",
+          "date": "2026-11-30",
+          "url": "https://www.socialvalue.kr/news/view/1065569468099886"
+        },
+        {
+          "outlet": "etnews.com",
+          "date": "2026-11-27",
+          "url": "https://www.etnews.com/20261127000063"
+        }
+      ],
+      "score": 9.5
+    }
+  ]
+}
