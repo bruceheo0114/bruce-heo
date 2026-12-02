@@ -1,8 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "lastCheckedAt": "2026-12-02T17:57:13.135Z",
-  "lastCheckedCanonicalUrl": "https://brunch.co.kr/@heoboram/233",
+  "lastCheckedAt": "2026-12-02T23:00:31.252Z",
+  "lastCheckedCanonicalUrl": "https://brunch.co.kr/@heoboram/220",
   "reviewSuccessCount": 1,
   "mode": "review",
   "articles": {
@@ -919,6 +919,38 @@
       "scheduledAt": "2026-10-19T22:30:00.000Z",
       "completedAt": null,
       "cardOnly": true
+    },
+    "220": {
+      "id": "220",
+      "canonicalUrl": "https://brunch.co.kr/@heoboram/220",
+      "title": "좋은 아이디어를 모으면, 좋은 캠페인이 될까요?",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "bodyHash": "506bf2ffcec151e450d2249c36a0bf1b39d3d3883ebe4000aea0fd92e9c81f52",
+      "batchId": "46990450433",
+      "homepage": {
+        "status": "published",
+        "updatedAt": "2026-12-02T23:00:31.252Z"
+      },
+      "package": {
+        "status": "awaiting_review",
+        "manifestPath": "content/220/manifest.json",
+        "generatedAt": null
+      },
+      "linkedin": {
+        "status": "manual_pending",
+        "id": null,
+        "lastAttemptAt": null,
+        "error": null
+      },
+      "instagram": {
+        "status": "manual_pending",
+        "id": null,
+        "lastAttemptAt": null,
+        "error": null
+      },
+      "approvedAt": null,
+      "scheduledAt": null,
+      "completedAt": null
     },
     "221": {
       "id": "221",
