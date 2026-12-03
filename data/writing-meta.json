@@ -410,6 +410,10 @@
       "category": "judgment",
       "insight": "마케터가 지겨워진 시점에 소비자는 이제 막 알아보기 시작한다. 핵심 약속은 반복하고 그 약속이 나타나는 장면을 넓힐 때 브랜드 자산이 쌓인다."
     },
+    "220": {
+      "category": "judgment",
+      "auto": true
+    },
     "221": {
       "category": "culture"
     },
