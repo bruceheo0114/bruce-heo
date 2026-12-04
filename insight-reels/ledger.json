@@ -329,8 +329,8 @@
       ]
     },
     "2026-12": {
-      "higgsfield_spent": 6.25,
-      "elevenlabs_spent": 506,
+      "higgsfield_spent": 12.25,
+      "elevenlabs_spent": 1002,
       "entries": [
         {
           "date": "2026-12-03",
@@ -342,6 +342,12 @@
           "what": "릴스 170(12/04 게시분)",
           "higgsfield": 6.0,
           "elevenlabs": 506
+        },
+        {
+          "date": "2026-12-04",
+          "what": "릴스 126(12/05 게시분)",
+          "higgsfield": 6.0,
+          "elevenlabs": 496
         }
       ]
     }

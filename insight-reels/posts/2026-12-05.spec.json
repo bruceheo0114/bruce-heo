@@ -1,0 +1,228 @@
+{
+ "audio": "R.mp3",
+ "series": "브루스 인사이트  |  맥락을 설계하는 일",
+ "title": "조정석은 왜\n아이유에게 전화했을까",
+ "card": {
+  "line1": "원문은 브런치 「브루스」",
+  "line2": "brunch.co.kr/@heoboram"
+ },
+ "bgm": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/0f3048087a2726c914d76e593aa4ce2fd49e3e72/bruce-youtube/channel/bgm/bgm.mp3",
+ "bgm_start": 300,
+ "sfx_base": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/0f3048087a2726c914d76e593aa4ce2fd49e3e72/bruce-youtube/channel/sfx/",
+ "visuals": [
+  {
+   "kind": "image",
+   "src": "i0.png",
+   "start": 0,
+   "end": 3.05,
+   "focus_y": 0.55,
+   "zoom": "in",
+   "xfade": "slideleft",
+   "punch": [
+    {
+     "at": 0.8,
+     "x": 0.42,
+     "y": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "아이유한테 전화?",
+     "x": 0.42,
+     "y": 0.55,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "start": 3.05,
+   "end": 6.25,
+   "head": [
+    "배우 조정석",
+    "신인가수 조정석"
+   ],
+   "rows": [],
+   "xfade": "fade"
+  },
+  {
+   "kind": "image",
+   "src": "i2.png",
+   "start": 6.25,
+   "end": 8.65,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "slideup",
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "넷플릭스 '신인가수 조정석'",
+     "x": 0.5,
+     "y": 0.45,
+     "dy": -0.28
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "start": 8.65,
+   "end": 12.05,
+   "to": "100",
+   "suffix": "일",
+   "text": "정규앨범 8곡을 만들기까지",
+   "xfade": "fadeblack"
+  },
+  {
+   "kind": "clip",
+   "src": "clip.mp4",
+   "start": 12.05,
+   "end": 17.05,
+   "focus_y": 0.5,
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 1.2,
+     "text": "혼자서는 한계",
+     "x": 0.5,
+     "y": 0.5,
+     "dy": -0.28
+    },
+    {
+     "at": 3.9,
+     "text": "아이유 · 박효신 · 김이나",
+     "x": 0.5,
+     "y": 0.5,
+     "dy": 0.25,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "i2.png",
+   "start": 17.05,
+   "end": 24.62,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "fade",
+   "labels": [
+    {
+     "at": 1.2,
+     "text": "곡을 들려주고 의견을 구했다",
+     "x": 0.5,
+     "y": 0.5,
+     "dy": -0.28
+    },
+    {
+     "at": 4.6,
+     "text": "100일, 8곡 + 뮤직비디오",
+     "x": 0.5,
+     "y": 0.5,
+     "dy": 0.25,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "quote",
+   "start": 24.62,
+   "end": 28.78,
+   "text": "부탁하는 것은 패배가 아니다",
+   "xfade": "fadeblack"
+  },
+  {
+   "kind": "image",
+   "src": "i3.png",
+   "start": 28.78,
+   "end": 34.3,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "fadeblack",
+   "spot": {
+    "at": 1.2,
+    "x": 0.6,
+    "y": 0.4,
+    "r": 0.22
+   },
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "마지막 부탁은 언제?",
+     "x": 0.6,
+     "y": 0.4,
+     "dy": -0.28,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "start": 34.3,
+   "end": 36.3
+  }
+ ],
+ "captions": [
+  {
+   "start": 0,
+   "end": 3.05,
+   "text": "조정석이 아이유한테 전화를 걸었어요"
+  },
+  {
+   "start": 3.05,
+   "end": 6.2,
+   "text": "배우가 왜 가수한테 도움을 청했을까요?"
+  },
+  {
+   "start": 6.25,
+   "end": 8.6,
+   "text": "넷플릭스 '신인가수 조정석'"
+  },
+  {
+   "start": 8.65,
+   "end": 12.0,
+   "text": "100일 안에 정규앨범 8곡을 만들어야 했죠"
+  },
+  {
+   "start": 12.05,
+   "end": 15.08,
+   "text": "혼자 곡을 쓰다 금방 한계에 부딪혔어요"
+  },
+  {
+   "start": 15.1,
+   "end": 18.1,
+   "text": "그래서 아이유, 박효신, 김이나에게"
+  },
+  {
+   "start": 18.1,
+   "end": 20.55,
+   "text": "곡을 들려주고 의견을 구했어요"
+  },
+  {
+   "start": 20.6,
+   "end": 24.6,
+   "text": "결국 100일 만에 8곡과 뮤직비디오까지 완성했죠"
+  },
+  {
+   "start": 24.62,
+   "end": 26.7,
+   "text": "부탁은 패배가 아니에요"
+  },
+  {
+   "start": 26.75,
+   "end": 28.76,
+   "text": "일을 끝내는 방법이에요"
+  },
+  {
+   "start": 28.78,
+   "end": 31.75,
+   "text": "여러분은 마지막으로 언제 부탁해 봤나요?"
+  },
+  {
+   "start": 31.8,
+   "end": 34.3,
+   "text": "혼자 다 떠안은 동료에게 보내 주세요"
+  }
+ ]
+}
