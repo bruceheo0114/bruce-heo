@@ -329,13 +329,19 @@
       ]
     },
     "2026-12": {
-      "higgsfield_spent": 0.25,
-      "elevenlabs_spent": 0,
+      "higgsfield_spent": 6.25,
+      "elevenlabs_spent": 506,
       "entries": [
         {
           "date": "2026-12-03",
           "what": "금요일 카드뉴스(12/04 레퍼런스 모음) 표지 이미지 1장",
           "higgsfield": 0.25
+        },
+        {
+          "date": "2026-12-04",
+          "what": "릴스 170(12/04 게시분)",
+          "higgsfield": 6.0,
+          "elevenlabs": 506
         }
       ]
     }

@@ -1,0 +1,545 @@
+{
+ "audio": "R.mp3",
+ "series": "브루스 인사이트  |  맥락을 설계하는 일",
+ "title": "추성훈 유튜브는 왜\n연출이 없을까",
+ "card": {
+  "line1": "원문은 브런치 「브루스」",
+  "line2": "brunch.co.kr/@heoboram"
+ },
+ "bgm": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/6da3684eaec3635a3f36507b767a28a5e6ddc921/bruce-youtube/channel/bgm/bgm.mp3",
+ "bgm_start": 240,
+ "sfx_base": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/6da3684eaec3635a3f36507b767a28a5e6ddc921/bruce-youtube/channel/sfx/",
+ "visuals": [
+  {
+   "kind": "image",
+   "src": "i1.png",
+   "start": 0,
+   "end": 2.9,
+   "focus_y": 0.55,
+   "zoom": "in",
+   "xfade": "slideup",
+   "punch": [
+    {
+     "at": 0.2,
+     "x": 0.37,
+     "y": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.5,
+     "text": "5달 만에 160만?",
+     "x": 0.37,
+     "y": 0.5,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "start": 2.9,
+   "end": 5.95,
+   "to": "1,600,000",
+   "suffix": "명",
+   "text": "첫 영상 5개월 만에 구독자",
+   "xfade": "fade"
+  },
+  {
+   "kind": "image",
+   "src": "i0.png",
+   "start": 5.95,
+   "end": 11.05,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 1.3,
+     "text": "청소 안 한 집",
+     "x": 0.6,
+     "y": 0.45,
+     "dy": -0.27
+    },
+    {
+     "at": 3.3,
+     "text": "편의점 간식",
+     "x": 0.33,
+     "y": 0.45,
+     "dy": 0.25,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "clip",
+   "src": "clip.mp4",
+   "start": 11.05,
+   "end": 16.05,
+   "focus_y": 0.45,
+   "xfade": "fadeblack",
+   "labels": [
+    {
+     "at": 2.3,
+     "text": "입구는 클라이밍",
+     "x": 0.38,
+     "y": 0.45,
+     "dy": -0.27
+    },
+    {
+     "at": 3.7,
+     "text": "식당은 봉을 타고",
+     "x": 0.6,
+     "y": 0.6,
+     "dy": 0.22,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "start": 16.05,
+   "end": 19.65,
+   "head": [
+    "설정된 상황",
+    "날것의 성격"
+   ],
+   "rows": [],
+   "xfade": "slideleft"
+  },
+  {
+   "kind": "image",
+   "src": "i1.png",
+   "start": 19.65,
+   "end": 22.85,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "fade",
+   "labels": [
+    {
+     "at": 1.0,
+     "text": "예측 못 한 자극 = 도파민",
+     "x": 0.5,
+     "y": 0.5,
+     "dy": -0.28,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "i3.png",
+   "start": 22.85,
+   "end": 29.65,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "slideup",
+   "spot": {
+    "at": 2.5,
+    "x": 0.55,
+    "y": 0.5,
+    "r": 0.22
+   },
+   "labels": [
+    {
+     "at": 0.4,
+     "text": "캐릭터가 없다면?",
+     "x": 0.55,
+     "y": 0.5,
+     "dy": -0.3
+    },
+    {
+     "at": 2.6,
+     "text": "상황을 설계",
+     "x": 0.55,
+     "y": 0.5,
+     "dy": 0.25,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "i0.png",
+   "start": 29.65,
+   "end": 32.6,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "fadeblack"
+  },
+  {
+   "kind": "card",
+   "start": 32.6,
+   "end": 34.6
+  }
+ ],
+ "captions": [
+  {
+   "start": 0,
+   "end": 3.8,
+   "text": "추성훈 유튜브, 5달 만에 구독자 160만"
+  },
+  {
+   "start": 3.84,
+   "end": 5.95,
+   "text": "비결이 화려한 연출일까요?"
+  },
+  {
+   "start": 6.0,
+   "end": 7.2,
+   "text": "아니에요"
+  },
+  {
+   "start": 7.28,
+   "end": 9.2,
+   "text": "청소 안 한 집을 그대로 보여 주고"
+  },
+  {
+   "start": 9.28,
+   "end": 11.05,
+   "text": "편의점 간식을 사 먹어요"
+  },
+  {
+   "start": 11.12,
+   "end": 12.85,
+   "text": "넷플릭스 기안장도 그래요"
+  },
+  {
+   "start": 12.88,
+   "end": 16.05,
+   "text": "입구는 클라이밍, 식당은 봉을 타고 들어가죠"
+  },
+  {
+   "start": 16.08,
+   "end": 19.65,
+   "text": "공통점은 다음 장면을 예측할 수 없다는 거예요"
+  },
+  {
+   "start": 19.68,
+   "end": 22.85,
+   "text": "뇌는 그런 자극에 도파민을 가장 많이 낸대요"
+  },
+  {
+   "start": 22.88,
+   "end": 24.85,
+   "text": "그런 캐릭터가 없다면요?"
+  },
+  {
+   "start": 24.88,
+   "end": 26.5,
+   "text": "상황을 설계하면 돼요"
+  },
+  {
+   "start": 26.56,
+   "end": 29.65,
+   "text": "여러분 콘텐츠, 다음 장면이 보이나요?"
+  },
+  {
+   "start": 29.68,
+   "end": 32.5,
+   "text": "다음 기획 회의 전에 꺼내 보게 저장해 두세요"
+  }
+ ],
+ "words": [
+  {
+   "word": "추성훈",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": "유튜브",
+   "start": 0.4,
+   "end": 0.84
+  },
+  {
+   "word": "5달",
+   "start": 0.84,
+   "end": 1.66
+  },
+  {
+   "word": "만에",
+   "start": 1.66,
+   "end": 2.0
+  },
+  {
+   "word": "구독자",
+   "start": 2.0,
+   "end": 2.5
+  },
+  {
+   "word": "160만",
+   "start": 2.5,
+   "end": 3.26
+  },
+  {
+   "word": "비결이",
+   "start": 3.76,
+   "end": 4.28
+  },
+  {
+   "word": "화려한",
+   "start": 4.28,
+   "end": 4.82
+  },
+  {
+   "word": "연출일까요?",
+   "start": 4.82,
+   "end": 5.36
+  },
+  {
+   "word": "아니에요",
+   "start": 5.92,
+   "end": 6.32
+  },
+  {
+   "word": "청소",
+   "start": 6.91,
+   "end": 7.4
+  },
+  {
+   "word": "안",
+   "start": 7.4,
+   "end": 7.6
+  },
+  {
+   "word": "한",
+   "start": 7.6,
+   "end": 7.68
+  },
+  {
+   "word": "집을",
+   "start": 7.68,
+   "end": 7.96
+  },
+  {
+   "word": "그대로",
+   "start": 7.96,
+   "end": 8.26
+  },
+  {
+   "word": "보여주고",
+   "start": 8.26,
+   "end": 8.84
+  },
+  {
+   "word": "편의점",
+   "start": 8.84,
+   "end": 9.54
+  },
+  {
+   "word": "간식을",
+   "start": 9.54,
+   "end": 10.0
+  },
+  {
+   "word": "사넣어요",
+   "start": 10.0,
+   "end": 10.54
+  },
+  {
+   "word": "넷플릭스",
+   "start": 10.54,
+   "end": 11.5
+  },
+  {
+   "word": "기한장도",
+   "start": 11.5,
+   "end": 12.06
+  },
+  {
+   "word": "그래요",
+   "start": 12.06,
+   "end": 12.26
+  },
+  {
+   "word": "입구는",
+   "start": 12.73,
+   "end": 13.22
+  },
+  {
+   "word": "클라이밍,",
+   "start": 13.22,
+   "end": 13.76
+  },
+  {
+   "word": "식당은",
+   "start": 14.06,
+   "end": 14.52
+  },
+  {
+   "word": "봉을",
+   "start": 14.52,
+   "end": 14.88
+  },
+  {
+   "word": "타고",
+   "start": 14.88,
+   "end": 15.1
+  },
+  {
+   "word": "들어가죠",
+   "start": 15.1,
+   "end": 15.54
+  },
+  {
+   "word": "공통점은",
+   "start": 15.54,
+   "end": 16.7
+  },
+  {
+   "word": "다음",
+   "start": 16.7,
+   "end": 17.2
+  },
+  {
+   "word": "장면을",
+   "start": 17.2,
+   "end": 17.72
+  },
+  {
+   "word": "예측할",
+   "start": 17.72,
+   "end": 18.24
+  },
+  {
+   "word": "수",
+   "start": 18.24,
+   "end": 18.34
+  },
+  {
+   "word": "없다는",
+   "start": 18.34,
+   "end": 18.72
+  },
+  {
+   "word": "거예요",
+   "start": 18.72,
+   "end": 18.96
+  },
+  {
+   "word": "뇌는",
+   "start": 19.49,
+   "end": 19.98
+  },
+  {
+   "word": "그런",
+   "start": 19.98,
+   "end": 20.24
+  },
+  {
+   "word": "자극의",
+   "start": 20.24,
+   "end": 20.76
+  },
+  {
+   "word": "도파민을",
+   "start": 20.76,
+   "end": 21.32
+  },
+  {
+   "word": "가장",
+   "start": 21.32,
+   "end": 21.6
+  },
+  {
+   "word": "많이",
+   "start": 21.6,
+   "end": 21.88
+  },
+  {
+   "word": "낸",
+   "start": 21.88,
+   "end": 22.04
+  },
+  {
+   "word": "데요",
+   "start": 22.04,
+   "end": 22.5
+  },
+  {
+   "word": "그런",
+   "start": 22.5,
+   "end": 22.96
+  },
+  {
+   "word": "캐릭터가",
+   "start": 22.96,
+   "end": 23.54
+  },
+  {
+   "word": "없다면요",
+   "start": 23.54,
+   "end": 24.3
+  },
+  {
+   "word": "상황을",
+   "start": 24.3,
+   "end": 25.22
+  },
+  {
+   "word": "설계하면",
+   "start": 25.22,
+   "end": 25.72
+  },
+  {
+   "word": "돼요",
+   "start": 25.72,
+   "end": 25.92
+  },
+  {
+   "word": "여러분,",
+   "start": 26.27,
+   "end": 26.76
+  },
+  {
+   "word": "콘텐츠",
+   "start": 27.16,
+   "end": 27.64
+  },
+  {
+   "word": "다음",
+   "start": 27.64,
+   "end": 28.26
+  },
+  {
+   "word": "장면이",
+   "start": 28.26,
+   "end": 28.72
+  },
+  {
+   "word": "보이나요?",
+   "start": 28.72,
+   "end": 29.24
+  },
+  {
+   "word": "다음",
+   "start": 29.24,
+   "end": 29.82
+  },
+  {
+   "word": "기획",
+   "start": 29.82,
+   "end": 30.18
+  },
+  {
+   "word": "회의전에",
+   "start": 30.18,
+   "end": 30.6
+  },
+  {
+   "word": "꺼내보게",
+   "start": 30.6,
+   "end": 31.36
+  },
+  {
+   "word": "저장해",
+   "start": 31.36,
+   "end": 31.74
+  },
+  {
+   "word": "주세요",
+   "start": 31.74,
+   "end": 31.86
+  }
+ ]
+}
