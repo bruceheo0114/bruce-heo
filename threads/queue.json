@@ -697,49 +697,62 @@
    "date": "2024-07-23",
    "title": "컬리는 왜 덱스의 냉터뷰를 만들까?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-05"
+   ]
   },
   {
    "no": 184,
    "date": "2025-12-04",
    "title": "베타라이프 시대를 맞이하는 자세",
    "magazine": "브루스의 서재",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-06"
+   ]
   },
   {
    "no": 112,
    "date": "2024-07-19",
    "title": "어반자카파 조현아의 ‘줄게’는 왜 놀림거리가 됐나?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "특정 가수 비판 중심·시의성"
   },
   {
    "no": 183,
    "date": "2025-10-14",
    "title": "AI의 직관 vs 마케터의 직관",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-08"
+   ]
   },
   {
    "no": 111,
    "date": "2024-07-17",
    "title": "충주시, 양산시, 코레일은 요즘 왜 뜰까?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "2024년 지자체 채널 화제 시의성"
   },
   {
    "no": 182,
    "date": "2025-08-01",
    "title": "모태솔로지만 연애는 하고 싶어는 왜 인기가 있을까?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "넷플릭스 예능 화제성 시의성"
   },
   {
    "no": 110,
    "date": "2024-07-12",
    "title": "뉴진스 하니의 푸른 산호초는 왜 떴을까?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "하니 뉴스성·친일 논란 언급"
   },
   {
    "no": 181,
@@ -753,49 +766,64 @@
    "date": "2024-07-09",
    "title": "공감 능력은 이제 실력이 됩니다.",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-10"
+   ]
   },
   {
    "no": 180,
    "date": "2025-07-14",
    "title": "AI 시대에는 안전한 선택을 해선 안돼요.",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-07"
+   ]
   },
   {
    "no": 108,
    "date": "2024-04-05",
    "title": "푸바오는 왜 인기가 있을까?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "푸바오 뉴스성"
   },
   {
    "no": 179,
    "date": "2025-06-25",
    "title": "지드래곤, 장원영,원빈, 기업들의 빅모델 활용법",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "6월 캠페인 시의성"
   },
   {
    "no": 107,
    "date": "2024-03-06",
    "title": "아버지를 조금 이해하게 됐다",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "순수 개인 일기"
   },
   {
    "no": 178,
    "date": "2025-06-18",
    "title": "개발이 아니라 경작입니다:진짜 자기개발 이야기",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-11"
+   ]
   },
   {
    "no": 106,
    "date": "2024-02-14",
    "title": "왜 떨어졌을까?",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-09"
+   ]
   },
   {
    "no": 177,
