@@ -1188,7 +1188,7 @@
       "linkedin": {
         "status": "failed",
         "id": null,
-        "lastAttemptAt": "2026-12-03T22:30:38.196Z",
+        "lastAttemptAt": "2026-12-04T22:30:27.205Z",
         "error": "LinkedIn API 오류 (401): {\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
       },
       "instagram": {
