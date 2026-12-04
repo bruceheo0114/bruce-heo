@@ -80,7 +80,7 @@
     "tags": "추성훈,추성훈 유튜브,대환장 기안장,기안84,넷플릭스 예능,콘텐츠 기획,날것 콘텐츠,예측 불가능성,도파민,유튜브 기획,마케팅 인사이트,브루스 인사이트",
     "altered": true
   },
-  "status": "scheduled",
+  "status": "publishing",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 506
@@ -90,5 +90,7 @@
   "cover_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/3fac02f7-7a29-4d70-87a2-00e6a0682e4f.jpg",
   "qa_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/f6b6dd50-87c7-4061-ba0d-afab40c8648e.jpg",
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-04.mp4",
-  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-04.jpg"
+  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-04.jpg",
+  "claimed_by": "47238283075",
+  "claimed_at": "2026-12-04T00:44:34.246712Z"
 }
