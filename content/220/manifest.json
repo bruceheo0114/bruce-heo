@@ -127,8 +127,8 @@
     "collaboratorOrTag": "heo.boram"
   },
   "schedule": {
-    "approvedAt": null,
-    "scheduledAt": null,
+    "approvedAt": "2026-12-04T05:07:10.534Z",
+    "scheduledAt": "2026-12-21T22:30:00.000Z",
     "publishedAt": null
   },
   "publishing": {
