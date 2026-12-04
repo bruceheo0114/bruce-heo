@@ -80,7 +80,7 @@
     "tags": "신인가수 조정석,조정석,아이유,넷플릭스 예능,정규앨범,협업,부탁하는 능력,일하는 법,팀워크,직장인,마케팅 인사이트,브루스 인사이트",
     "altered": true
   },
-  "status": "publishing",
+  "status": "posted",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 496
@@ -92,5 +92,8 @@
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-05.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-05.jpg",
   "claimed_by": "47449007837",
-  "claimed_at": "2026-12-04T23:43:51.006464Z"
+  "claimed_at": "2026-12-04T23:43:51.006464Z",
+  "media_id": "17957116113344950",
+  "permalink": "https://www.instagram.com/reel/Dgi6a76yFss/",
+  "posted_at": "2026-12-04T23:45:07.722121Z"
 }
