@@ -1,0 +1,90 @@
+{
+  "episode": "EP027",
+  "folder": "EP027_brunch-220",
+  "article": {
+    "id": "220",
+    "url": "https://brunch.co.kr/@heoboram/220",
+    "title": "좋은 아이디어를 모으면, 좋은 캠페인이 될까요?",
+    "published_at": "2026-12-03T03:00:00.000Z",
+    "source_file": "source/brunch/220.md",
+    "body_hash": "4b54a4782a51be4c74110483eb01bf20102bd8730eabfb803241ec424ff77da8"
+  },
+  "status": "APPROVED",
+  "format": "v2",
+  "higgsfield_generation": true,
+  "recommendation": "MAKE_VIDEO",
+  "video_potential": {
+    "NARRATIVE": 7,
+    "CASE STUDY": 5,
+    "VISUAL MATERIAL": 5,
+    "TIMELINESS": 7,
+    "ORIGINAL POV": 8,
+    "30MIN POTENTIAL": 7,
+    "TOTAL": 39,
+    "MAX": 60
+  },
+  "approved_scenes": [
+    "S001",
+    "S012",
+    "S021",
+    "S027"
+  ],
+  "generated": {},
+  "plan": {
+    "runtime_seconds": 300,
+    "runtime": "5:00",
+    "total_scenes": 34,
+    "scenes_by_type": {
+      "REAL": 0,
+      "TYPE": 18,
+      "GRAPHIC": 12,
+      "AI": 4
+    },
+    "seconds_by_type": {
+      "REAL": 0,
+      "TYPE": 150,
+      "GRAPHIC": 115,
+      "AI": 35
+    },
+    "ai_share": 0.117,
+    "ai_scenes": [
+      "S001",
+      "S012",
+      "S021",
+      "S027"
+    ],
+    "estimated_generations": 6,
+    "estimated_credits": 7,
+    "reusable_assets": [],
+    "cost_saving": [
+      "기준 이미지를 먼저 만들고 image-to-video로 움직임만 추가한다.",
+      "같은 장소·분위기 Scene은 같은 reference asset을 재사용한다.",
+      "REAL 자료가 확보되면 해당 AI Scene은 생성하지 않는다.",
+      "승인된 Scene만 생성하고, 결과가 나쁘면 프롬프트를 고친 뒤 한 번만 다시 생성한다."
+    ]
+  },
+  "update": null,
+  "created_at": "2026-12-05T12:14:39.519Z",
+  "updated_at": "2026-12-05T12:15:15.328Z",
+  "history": [
+    {
+      "at": "2026-12-05T12:14:39.519Z",
+      "from": null,
+      "to": "PACKAGE_PENDING",
+      "note": "새 브런치 글"
+    },
+    {
+      "at": "2026-12-05T12:15:15.035Z",
+      "from": "PACKAGE_PENDING",
+      "to": "WAITING_APPROVAL",
+      "note": "영상화 평가 39/60 · MAKE_VIDEO"
+    },
+    {
+      "at": "2026-12-05T12:15:15.328Z",
+      "from": "WAITING_APPROVAL",
+      "to": "APPROVED",
+      "note": "Higgsfield 승인: S001, S012, S021, S027"
+    }
+  ],
+  "approved_at": "2026-12-05T12:15:15.328Z"
+}
