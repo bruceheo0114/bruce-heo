@@ -530,6 +530,22 @@
       ],
       "exhausted": true,
       "exhausted_reason": "인스타 릴스 게시(2026-12-05)"
+    },
+    {
+      "no": 109,
+      "title": "공감 능력은 이제 실력이 됩니다.",
+      "axis": "일하는 법",
+      "status": "exhausted",
+      "reason": "carousel_queue 에서 릴스로 제작",
+      "angles": [
+        {
+          "date": "2026-12-06",
+          "angle": "LG유플러스 광고까지 AI가 만드는 시대, 남는 실력은 공감 — AI가 정답을 줘도 결정은 사람이 한다",
+          "hook": "LG유플러스 광고, 누가 만들었을까요?"
+        }
+      ],
+      "exhausted": true,
+      "exhausted_reason": "인스타 릴스 게시(2026-12-06)"
     }
   ],
   "_angles": "angles: [{date, angle(한 줄 핵심 주장), hook(첫 단어·장면)}] — 이미 쓴 각도. 새 릴스는 핵심 주장·첫 사례·첫 단어가 모두 달라야 한다."
