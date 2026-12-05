@@ -391,7 +391,7 @@ VISUAL:
 SOURCE_TYPE: GRAPHIC
 ON_SCREEN_TEXT:
 메시지: 저녁의 쉼
-실행: 발견 → 검색 → 구매 페이지
+실행: 발견 · 검색 · 구매 페이지
 숫자: 첫 구매 건수 · 전환율
 ASSET: -
 HIGGSFIELD_REQUIRED: NO
