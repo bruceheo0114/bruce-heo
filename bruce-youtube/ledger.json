@@ -880,6 +880,35 @@
           "credits": 0.25
         }
       ]
+    },
+    "2026-12": {
+      "spent": 6,
+      "entries": [
+        {
+          "date": "2026-12-05",
+          "episode": "EP027",
+          "scene": "S001",
+          "credits": 5.25
+        },
+        {
+          "date": "2026-12-05",
+          "episode": "EP027",
+          "scene": "S012",
+          "credits": 0.25
+        },
+        {
+          "date": "2026-12-05",
+          "episode": "EP027",
+          "scene": "S021",
+          "credits": 0.25
+        },
+        {
+          "date": "2026-12-05",
+          "episode": "EP027",
+          "scene": "S027",
+          "credits": 0.25
+        }
+      ]
     }
   }
 }

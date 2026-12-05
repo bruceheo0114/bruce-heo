@@ -9,9 +9,9 @@
     "source_file": "source/brunch/220.md",
     "body_hash": "4b54a4782a51be4c74110483eb01bf20102bd8730eabfb803241ec424ff77da8"
   },
-  "status": "APPROVED",
+  "status": "ASSETS_READY",
   "format": "v2",
-  "higgsfield_generation": true,
+  "higgsfield_generation": false,
   "recommendation": "MAKE_VIDEO",
   "video_potential": {
     "NARRATIVE": 7,
@@ -29,7 +29,40 @@
     "S021",
     "S027"
   ],
-  "generated": {},
+  "generated": {
+    "S001": {
+      "job": "94814150-ccfc-41fc-b9c3-ac6302f91ae1,edb6a0f4-a218-4d07-95e6-25299b97ec4d",
+      "files": [
+        "G01.png"
+      ],
+      "credits": 5.25,
+      "at": "2026-12-05T12:16:14.408Z"
+    },
+    "S012": {
+      "job": "9f91aec8-b7d3-4676-8ea5-807851326e4e",
+      "files": [
+        "G02.png"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-05T12:16:14.486Z"
+    },
+    "S021": {
+      "job": "bfd08e79-6c56-4495-ab7f-22fc6130a41a",
+      "files": [
+        "G03.png"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-05T12:16:14.575Z"
+    },
+    "S027": {
+      "job": "dc58a324-3664-4dc5-9a56-084c7b8ac886",
+      "files": [
+        "G04.png"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-05T12:16:14.644Z"
+    }
+  },
   "plan": {
     "runtime_seconds": 300,
     "runtime": "5:00",
@@ -65,7 +98,7 @@
   },
   "update": null,
   "created_at": "2026-12-05T12:14:39.519Z",
-  "updated_at": "2026-12-05T12:15:15.328Z",
+  "updated_at": "2026-12-05T12:16:14.644Z",
   "history": [
     {
       "at": "2026-12-05T12:14:39.519Z",
@@ -84,6 +117,12 @@
       "from": "WAITING_APPROVAL",
       "to": "APPROVED",
       "note": "Higgsfield 승인: S001, S012, S021, S027"
+    },
+    {
+      "at": "2026-12-05T12:16:14.644Z",
+      "from": "APPROVED",
+      "to": "ASSETS_READY",
+      "note": "승인된 AI Scene 생성 완료"
     }
   ],
   "approved_at": "2026-12-05T12:15:15.328Z"
