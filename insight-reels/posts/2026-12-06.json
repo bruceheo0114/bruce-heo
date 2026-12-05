@@ -80,7 +80,7 @@
     "tags": "LG유플러스 광고,LG유플러스광고,AI 광고,AI가 만든 광고,공감 능력,질문하는 힘,AI 시대 인재,광고 대행사,마케터,일잘러,마케팅 인사이트,브루스 인사이트",
     "altered": true
   },
-  "status": "publishing",
+  "status": "posted",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 518
@@ -92,5 +92,8 @@
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-06.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-06.jpg",
   "claimed_by": "47574320598",
-  "claimed_at": "2026-12-05T22:00:34.954283Z"
+  "claimed_at": "2026-12-05T22:00:34.954283Z",
+  "media_id": "18003173796044192",
+  "permalink": "https://www.instagram.com/reel/DglTZNjuS52/",
+  "posted_at": "2026-12-05T22:01:47.703511Z"
 }
