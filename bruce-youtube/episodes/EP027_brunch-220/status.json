@@ -98,7 +98,7 @@
   },
   "update": null,
   "created_at": "2026-12-05T12:14:39.519Z",
-  "updated_at": "2026-12-05T12:16:14.644Z",
+  "updated_at": "2026-12-05T12:17:41.867Z",
   "history": [
     {
       "at": "2026-12-05T12:14:39.519Z",
@@ -125,5 +125,31 @@
       "note": "승인된 AI Scene 생성 완료"
     }
   ],
-  "approved_at": "2026-12-05T12:15:15.328Z"
+  "approved_at": "2026-12-05T12:15:15.328Z",
+  "narration": {
+    "takes": [
+      {
+        "file": "bruce-youtube/output/EP027/narration/EP027_CH01.mp3",
+        "seconds": 51.069388,
+        "added_at": "2026-12-05T12:17:41.867Z"
+      },
+      {
+        "file": "bruce-youtube/output/EP027/narration/EP027_CH02.mp3",
+        "seconds": 62.432653,
+        "added_at": "2026-12-05T12:17:41.867Z"
+      },
+      {
+        "file": "bruce-youtube/output/EP027/narration/EP027_CH03.mp3",
+        "seconds": 93.805714,
+        "added_at": "2026-12-05T12:17:41.867Z"
+      },
+      {
+        "file": "bruce-youtube/output/EP027/narration/EP027_CH04.mp3",
+        "seconds": 101.485714,
+        "added_at": "2026-12-05T12:17:41.867Z"
+      }
+    ],
+    "total_seconds": 308.79346899999996,
+    "updated_at": "2026-12-05T12:17:41.867Z"
+  }
 }
