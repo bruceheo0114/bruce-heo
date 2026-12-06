@@ -1,0 +1,2676 @@
+{
+  "monday": "2026-12-07",
+  "generated_at": "2026-12-06T17:46:19.444Z",
+  "window": {
+    "since": "2026-11-23",
+    "until": "2026-12-07"
+  },
+  "source": "네이버 검색 API(뉴스·블로그) + 데이터랩 검색어 트렌드 · API HUB",
+  "note": "후보일 뿐이다. 채택 전에 원문을 열어 게시일·실행일·숫자를 확인한다(CAROUSEL.md).",
+  "stats": {
+    "api_calls": 92,
+    "articles": 1526,
+    "candidates": 60
+  },
+  "candidates": [
+    {
+      "keyword": "대한민국광고대상",
+      "title": "삼양식품, 올 '대한민국광고대상'서 PR부문 대상 수상",
+      "description": "특히 정승제가 출연한 광고는 유튜브 채널에서 조회수 4300만회를 돌파했다. 오프라인에서는 서울 성수동에서 김이 피어오르는 이색 옥외광고를 선보이면서 '프리미엄 라면 바'를 콘셉트로 한 팝업을 운영해 7일간 1만...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "newsbrite.net",
+        "thebigdata.co.kr",
+        "businesskorea.co.kr",
+        "news2day.co.kr",
+        "bizwnews.com",
+        "enewstoday.co.kr",
+        "swtvnews.com",
+        "metroseoul.co.kr",
+        "breaknews.com",
+        "cstimes.com",
+        "epnc.co.kr",
+        "eroun.net",
+        "news1.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "4300만회",
+        "1만명",
+        "1만 명",
+        "536만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newsbrite.net",
+          "date": "2026-12-06",
+          "url": "http://www.newsbrite.net/news/articleView.html?idxno=201953"
+        },
+        {
+          "outlet": "thebigdata.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612041756385243d0a8833aad_23"
+        },
+        {
+          "outlet": "businesskorea.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282959"
+        },
+        {
+          "outlet": "news2day.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.news2day.co.kr/article/20261204500087"
+        },
+        {
+          "outlet": "bizwnews.com",
+          "date": "2026-12-03",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154077"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 7.92,
+      "score": 27.5
+    },
+    {
+      "keyword": "2026 대한민국광고대상",
+      "title": "아픔을 브랜드 자산으로…삼양식품, '2026 대한민국광고대상' PR 부문 대...",
+      "description": "서울 성수동에 김이 피어오르는 옥외광고를 설치하고 '프리미엄 라면 바'를 콘셉트로 팝업스토어를 운영해 7일간 1만명 이상의 방문객을 모았다. 제품 출시 100일을 맞아 서울 코엑스에서 '백일잔치' 캠페인도...",
+      "field": "유통·공간",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "ngetnews.com",
+        "beyondpost.co.kr",
+        "fnnews.com",
+        "widedaily.com",
+        "thepowernews.co.kr",
+        "ikld.kr",
+        "100ssd.co.kr",
+        "view.asiae.co.kr",
+        "newspost.kr",
+        "gokorea.kr",
+        "bizwnews.com",
+        "pinpointnews.co.kr",
+        "amnews.co.kr",
+        "sisacast.kr",
+        "news.tvchosun.com",
+        "cnbizm.com",
+        "ttlnews.com",
+        "ziksir.com",
+        "weekly.hankooki.com",
+        "nocutnews.co.kr",
+        "etnews.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "역대",
+        "1만명",
+        "2개",
+        "620만 회",
+        "245만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "ngetnews.com",
+          "date": "2026-12-04",
+          "url": "https://www.ngetnews.com/news/articleView.html?idxno=556666"
+        },
+        {
+          "outlet": "beyondpost.co.kr",
+          "date": "2026-12-04",
+          "url": "http://www.beyondpost.co.kr/view.php?ud=20261204152308397346a9e4dd7f_30"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-12-04",
+          "url": "https://www.fnnews.com/news/202612041031378907"
+        },
+        {
+          "outlet": "widedaily.com",
+          "date": "2026-12-04",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305619"
+        },
+        {
+          "outlet": "thepowernews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.thepowernews.co.kr/view.php?ud=2026120410080390619aeda69934_7"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": null,
+      "score": 26.5
+    },
+    {
+      "keyword": "SKT",
+      "title": "SKT, 독립운동가 1만8776명 AI로 재조명…대한민국광고대상 대상",
+      "description": "회사에 따르면 이는 SK텔레콤 유튜브 채널 콘텐츠 가운데 최단기간 조회수 200만회 돌파 기록이다. 대한민국광고대상은 △크리에이티브의 독창성 △소구 방법의 창의성과 조화성 △상품 표현의 적합성 △광고 콘셉트...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "m-i.kr",
+        "theviewers.co.kr",
+        "news2day.co.kr",
+        "kdfnews.com",
+        "economist.co.kr",
+        "news1.kr",
+        "dailian.co.kr",
+        "news.tf.co.kr",
+        "newsis.com",
+        "etoday.co.kr",
+        "press9.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "역대",
+        "8776명",
+        "200만회",
+        "229만회",
+        "200만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "m-i.kr",
+          "date": "2026-12-02",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2026430"
+        },
+        {
+          "outlet": "theviewers.co.kr",
+          "date": "2026-12-02",
+          "url": "https://theviewers.co.kr/View.aspx?No=4339940"
+        },
+        {
+          "outlet": "news2day.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.news2day.co.kr/article/20261202500186"
+        },
+        {
+          "outlet": "kdfnews.com",
+          "date": "2026-12-02",
+          "url": "http://www.kdfnews.com/news/articleView.html?idxno=191708"
+        },
+        {
+          "outlet": "economist.co.kr",
+          "date": "2026-12-02",
+          "url": "https://economist.co.kr/article/view/ecn202612020013"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.07,
+      "score": 24.5
+    },
+    {
+      "keyword": "재혼 황후",
+      "title": "신민아, '재혼 황후' 효과 제대로…광고모델 평판 329% 뛰었다",
+      "description": "이어 미국 시상식 여우주연상 수상자로 선정됐다. 한국기업평판연구소에 따르면 신민아는 11월 영화배우 브랜드평판 1위, 배우 브랜드평판 3위를 기록했다. 12월 광고모델 브랜드평판에서도 2위에 올랐으며, 지수는...",
+      "field": "해외",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "atstar1.com",
+        "news1.kr",
+        "breaknews.com",
+        "bntnews.co.kr",
+        "sports.donga.com",
+        "celuvmedia.com",
+        "maxmovie.com",
+        "sports.khan.co.kr",
+        "xportsnews.com",
+        "topstarnews.net",
+        "srtimes.kr",
+        "joynews24.com"
+      ],
+      "signals": [
+        "흥행",
+        "열풍",
+        "화제",
+        "329%",
+        "329.68%",
+        "2회",
+        "39%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "atstar1.com",
+          "date": "2026-12-04",
+          "url": "http://www.atstar1.com/news/articleView.html?idxno=6041538"
+        },
+        {
+          "outlet": "news1.kr",
+          "date": "2026-12-04",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6376440"
+        },
+        {
+          "outlet": "breaknews.com",
+          "date": "2026-12-04",
+          "url": "http://www.breaknews.com/1256789"
+        },
+        {
+          "outlet": "bntnews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612040192"
+        },
+        {
+          "outlet": "sports.donga.com",
+          "date": "2026-12-04",
+          "url": "https://sports.donga.com/ent/article/all/20261204/135143253/1"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.33,
+      "score": 24.5
+    },
+    {
+      "keyword": "시몬스",
+      "title": "시몬스, 신세계百 강남점에 뷰티레스트 팝업…프리미엄 매트리스 판매 ...",
+      "description": "시몬스는 신세계백화점 강남점 9층 모드관에 '뷰티레스트 팝업스토어'를 열고 오는 17일까지 운영한다고 4일... 시몬스는 팝업스토어 방문객을 대상으로 사진 인화 이벤트인 '스내피 이벤트'와 구매 상담 고객에게 굿즈를...",
+      "field": "패션·뷰티",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "thepublic.kr",
+        "lkp.news",
+        "newslock.co.kr",
+        "shinailbo.co.kr",
+        "industrynews.co.kr",
+        "m-i.kr",
+        "popcornnews.net",
+        "handmk.com",
+        "megaeconomy.co.kr",
+        "newsworks.co.kr",
+        "sentv.co.kr",
+        "weekly.hankooki.com",
+        "ezyeconomy.com",
+        "financialpost.co.kr",
+        "thepowernews.co.kr",
+        "koreaittimes.com",
+        "e-science.co.kr",
+        "delighti.co.kr",
+        "straightnews.co.kr",
+        "thetracker.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "100%",
+        "1억회",
+        "6000만회",
+        "40%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "thepublic.kr",
+          "date": "2026-12-06",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=329978"
+        },
+        {
+          "outlet": "lkp.news",
+          "date": "2026-12-04",
+          "url": "http://www.lkp.news/news/articleView.html?idxno=86823"
+        },
+        {
+          "outlet": "newslock.co.kr",
+          "date": "2026-12-04",
+          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141825"
+        },
+        {
+          "outlet": "shinailbo.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091526"
+        },
+        {
+          "outlet": "industrynews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90833"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.98,
+      "score": 23.5
+    },
+    {
+      "keyword": "CJ제일제당",
+      "title": "[유통 소식] CJ제일제당, 스팸 디자인 30종으로 티셔츠 협업…제너시스...",
+      "description": "스팸 티셔츠 제작·데못죽 포토카드 제공 사진=CJ제일제당 CJ제일제당은 무신사 스탠다드의 티셔츠... 등 한정판 굿즈 4종을 판매한다. 트리 세트는 트리와 화분, 리본, 캐릭터 금속 오너먼트 8종으로 구성됐다. 구내식당...",
+      "field": "금융·생활",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "dailypop.kr",
+        "dealsite.co.kr",
+        "mdtoday.co.kr",
+        "gokorea.kr",
+        "pinpointnews.co.kr",
+        "insight.co.kr",
+        "paxetv.com",
+        "weekly.hankooki.com",
+        "sisafocus.co.kr",
+        "zdnet.co.kr",
+        "thepowernews.co.kr",
+        "seoultimes.news",
+        "thetracker.co.kr",
+        "issuenbiz.com",
+        "popcornnews.net",
+        "apnews.kr",
+        "metroseoul.co.kr",
+        "edaily.co.kr",
+        "ziksir.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1억 회",
+        "2000만 회",
+        "100만 건",
+        "2개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "dailypop.kr",
+          "date": "2026-12-04",
+          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105395"
+        },
+        {
+          "outlet": "dealsite.co.kr",
+          "date": "2026-12-03",
+          "url": "https://dealsite.co.kr/articles/174012"
+        },
+        {
+          "outlet": "mdtoday.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629033"
+        },
+        {
+          "outlet": "gokorea.kr",
+          "date": "2026-12-02",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=887851"
+        },
+        {
+          "outlet": "pinpointnews.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510411"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.94,
+      "score": 23.5
+    },
+    {
+      "keyword": "데못죽",
+      "title": "이디야커피, ‘데못죽’과 두 번째 협업…팬덤 공략에 IP 마케팅 강화",
+      "description": "이번 협업은 크리스마스 시즌을 콘셉트로 신규 캐릭터 일러스트와 포토카드, 한정판 굿즈 등을 선보이는... 당시 협업 세트가 행사 시작 사흘 만에 10만 세트 판매됐고, 온라인 한정 굿즈는 판매 개시 4분 만에 품절됐다....",
+      "field": "금융·생활",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "megaeconomy.co.kr",
+        "thefirstmedia.net",
+        "updownnews.co.kr",
+        "hg-times.com",
+        "pointdaily.co.kr",
+        "wolyo.co.kr",
+        "cstimes.com",
+        "newsdream.kr",
+        "news1.kr",
+        "slist.kr"
+      ],
+      "signals": [
+        "품절",
+        "흥행",
+        "7명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "megaeconomy.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065544490365073"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-03",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215494"
+        },
+        {
+          "outlet": "updownnews.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=319864"
+        },
+        {
+          "outlet": "hg-times.com",
+          "date": "2026-12-03",
+          "url": "https://www.hg-times.com/news/articleView.html?idxno=307582"
+        },
+        {
+          "outlet": "pointdaily.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328588"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 3.02,
+      "score": 23.5
+    },
+    {
+      "keyword": "SK텔레콤",
+      "title": "SK텔레콤, 1만8776명의 독립운동가 기억 담은 캠페인으로 '대한민국광고...",
+      "description": "디지털 캠페인 '18,776명의 독립운동가 기억하길'이 '2026 대한민국광고대상'에서 AI 이노베이션 부문 대상과... AI가 독립운동가를 기억하는 법'이라는 제목의 이 영상은 지난 8월 8일 SK텔레콤 공식 유튜브 채널에 공개된...",
+      "field": "테크·플랫폼",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "bizwnews.com",
+        "sportschosun.com",
+        "thefirstmedia.net",
+        "hansbiz.co.kr",
+        "e-science.co.kr",
+        "fnnews.com",
+        "businesspost.co.kr",
+        "edaily.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "8776명",
+        "18,776명",
+        "200만회",
+        "200만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "bizwnews.com",
+          "date": "2026-12-03",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154140"
+        },
+        {
+          "outlet": "sportschosun.com",
+          "date": "2026-12-02",
+          "url": "https://www.sportschosun.com/life/2026-12-02/202612020100016540000912"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-02",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215369"
+        },
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-12-02",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889417"
+        },
+        {
+          "outlet": "e-science.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141251"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.05,
+      "score": 21.1
+    },
+    {
+      "keyword": "행복의 버거 보급작전",
+      "title": "한국맥도날드, 군 장병 깜짝 재회 '행복의 버거 보급작전' 2026 대한민국...",
+      "description": "수상작 '행복의 버거 보급작전'은 국방부와 약 5개월간의 협의를 거쳐 준비한 캠페인으로, 올해 8월 TV 광고와 유튜브를 통해 공개됐다. 특별한 사연을 가진 이들을 직접 찾아가 감사와 응원의 마음을 전하는 '행복의 버거...",
+      "field": "캠페인",
+      "published": "2026-12-05",
+      "within7": true,
+      "outlets": [
+        "sisacast.kr",
+        "job-post.co.kr",
+        "pinpointnews.co.kr",
+        "breaknews.com",
+        "thefirstmedia.net",
+        "industrynews.co.kr",
+        "ajunews.com",
+        "swtvnews.com"
+      ],
+      "signals": [
+        "조회수",
+        "5개",
+        "536만회",
+        "9000건",
+        "245만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "sisacast.kr",
+          "date": "2026-12-05",
+          "url": "http://www.sisacast.kr/news/articleView.html?idxno=102800"
+        },
+        {
+          "outlet": "job-post.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243232"
+        },
+        {
+          "outlet": "pinpointnews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511315"
+        },
+        {
+          "outlet": "breaknews.com",
+          "date": "2026-12-04",
+          "url": "http://www.breaknews.com/1256867"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-04",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215580"
+        }
+      ],
+      "blog7": 66,
+      "searchRise": 0,
+      "score": 20.1
+    },
+    {
+      "keyword": "오뚜기",
+      "title": "오뚜기, 대한민국광고대상 오디오 부문 은상",
+      "description": "오뚜기는 지난 3월 여름철 면류 시장을 겨냥해 진비빔면과 진밀면의 통합 광고 캠페인을 공개했다. 캠페인 명칭은 두 제품의 공통 브랜드명인 '진(Jin)'과 천재를 의미하는 영어 단어 '지니어스(Genius)'를 결합해 구성했다....",
+      "field": "캠페인",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "kfenews.co.kr",
+        "kdfnews.com",
+        "nbntv.co.kr",
+        "newsdream.kr",
+        "ekoreanews.co.kr",
+        "mdtoday.co.kr",
+        "newsmap.co.kr",
+        "newsinside.kr",
+        "mk.co.kr"
+      ],
+      "signals": [
+        "화제",
+        "1억개",
+        "100만뷰"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "kfenews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669444"
+        },
+        {
+          "outlet": "kdfnews.com",
+          "date": "2026-12-04",
+          "url": "http://www.kdfnews.com/news/articleView.html?idxno=191851"
+        },
+        {
+          "outlet": "nbntv.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028450"
+        },
+        {
+          "outlet": "newsdream.kr",
+          "date": "2026-12-04",
+          "url": "http://www.newsdream.kr/news/articleView.html?idxno=123689"
+        },
+        {
+          "outlet": "ekoreanews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89573"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1,
+      "score": 19.8
+    },
+    {
+      "keyword": "이노션",
+      "title": "이노션, 대한민국광고대상서 '대상' 3개…2년 연속 최다",
+      "description": "TV영상·온라인영상·옥외광고(OOH) 부문 이노션은 ‘2026 대한민국광고대상’에서 대상 3개, 금상 3개... 반복되는 집안일을 누군가의 시간과 정성, 돌봄으로 바라본 캠페인으로 공개 60일 만에 유튜브 누적 조회수...",
+      "field": "테크·플랫폼",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "segye.com",
+        "munhwa.com",
+        "biz.chosun.com",
+        "view.asiae.co.kr",
+        "etoday.co.kr",
+        "news1.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "최다",
+        "3개",
+        "14개",
+        "7000만 회",
+        "7000만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "segye.com",
+          "date": "2026-12-02",
+          "url": "https://www.segye.com/newsView/20261202516258?OutUrl=naver"
+        },
+        {
+          "outlet": "munhwa.com",
+          "date": "2026-12-02",
+          "url": "https://www.munhwa.com/article/11635781?ref=naver"
+        },
+        {
+          "outlet": "biz.chosun.com",
+          "date": "2026-12-02",
+          "url": "https://biz.chosun.com/industry/business-venture/2026/12/02/MH25B72ZO5DPBGLEZHECN4NO6Y/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+        },
+        {
+          "outlet": "view.asiae.co.kr",
+          "date": "2026-12-02",
+          "url": "https://view.asiae.co.kr/article/2026120209102266852"
+        },
+        {
+          "outlet": "etoday.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.etoday.co.kr/news/view/2655622"
+        }
+      ],
+      "blog7": 67,
+      "searchRise": 1.2,
+      "score": 19.7
+    },
+    {
+      "keyword": "2026 대한민국 광고대상",
+      "title": "컴투스엔, '2026 대한민국 광고대상' 대상 1개·은상 2개 수상",
+      "description": "연계 캠페인이 대한민국 광고대상에서 수상작으로 선정됐다. 컴투스엔(Com2uS N)은 '2026 대한민국 광고대상... 채널에 공개된 캠페인 영상의 누적 조회수는 2천500만회를 넘어섰다. 컴투스엔 관계자는 \"앞으로도 기획과...",
+      "field": "캠페인",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "nbntv.co.kr",
+        "gokorea.kr",
+        "jemin.com",
+        "joongang.co.kr",
+        "woodkorea.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1개",
+        "2개",
+        "500만회",
+        "2,500만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "nbntv.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028456"
+        },
+        {
+          "outlet": "gokorea.kr",
+          "date": "2026-12-04",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=888146"
+        },
+        {
+          "outlet": "jemin.com",
+          "date": "2026-12-04",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=849823"
+        },
+        {
+          "outlet": "joongang.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.joongang.co.kr/article/25484596"
+        },
+        {
+          "outlet": "woodkorea.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93002"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": null,
+      "score": 19.5
+    },
+    {
+      "keyword": "세븐일레븐",
+      "title": "세븐일레븐, 연말 맞이 1~2인 가구 프리미엄 케이크 출시",
+      "description": "SNS 화제 브랜드, 특급 호텔 등과 협업한 디저트 5종을 출시한다고 24일 밝혔다. 내달 7일까지 세븐앱에서... 또한 헬로키티하트티라미수 사전예약자를 대상으로 한정판 굿즈인 헬로키티 보냉백(2만개 한정)을 증정한다....",
+      "field": "캠페인",
+      "published": "2026-11-24",
+      "within7": false,
+      "outlets": [
+        "jasm.co.kr",
+        "ngetnews.com",
+        "news.bbsi.co.kr",
+        "etnews.com",
+        "financialpost.co.kr",
+        "finomy.com",
+        "pinpointnews.co.kr",
+        "news1.kr",
+        "slist.kr"
+      ],
+      "signals": [
+        "화제",
+        "2만개",
+        "1만원",
+        "2만 개",
+        "10%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "jasm.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.jasm.co.kr/news/view/326117/?sc=Naver"
+        },
+        {
+          "outlet": "ngetnews.com",
+          "date": "2026-11-23",
+          "url": "https://www.ngetnews.com/news/articleView.html?idxno=556197"
+        },
+        {
+          "outlet": "news.bbsi.co.kr",
+          "date": "2026-11-23",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4120193"
+        },
+        {
+          "outlet": "etnews.com",
+          "date": "2026-11-23",
+          "url": "https://www.etnews.com/20261123000117"
+        },
+        {
+          "outlet": "financialpost.co.kr",
+          "date": "2026-11-23",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=302428"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.24,
+      "score": 19.3
+    },
+    {
+      "keyword": "무신사",
+      "title": "무신사, 공간·글로벌·AI·이종 협업까지 전방위 확장… '라이프스타일...",
+      "description": "해외에서도 지난달 26일 필리핀 마닐라에 연 동남아 첫 매장이 나흘 만에 방문객 1만 명을 넘겼고, 15일 도쿄 시부야에서는 역대 최다 98개 K-패션·뷰티 브랜드 팝업을 연다. 무이자 생산자금 5300억 원 지원 등 상생...",
+      "field": "패션·뷰티",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "nbntv.co.kr",
+        "ngetnews.com",
+        "news2day.co.kr",
+        "donga.com",
+        "newstomato.com",
+        "sentv.co.kr"
+      ],
+      "signals": [
+        "역대",
+        "최다",
+        "1만 명",
+        "98개",
+        "5300억 원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "nbntv.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028378"
+        },
+        {
+          "outlet": "ngetnews.com",
+          "date": "2026-12-02",
+          "url": "https://www.ngetnews.com/news/articleView.html?idxno=556518"
+        },
+        {
+          "outlet": "news2day.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.news2day.co.kr/article/20261202500160"
+        },
+        {
+          "outlet": "donga.com",
+          "date": "2026-12-02",
+          "url": "https://www.donga.com/news/Economy/article/all/20261202/135129505/1"
+        },
+        {
+          "outlet": "newstomato.com",
+          "date": "2026-12-02",
+          "url": "http://www.newstomato.com/ReadNews.aspx?no=1322663&inflow=N"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.69,
+      "score": 18.7
+    },
+    {
+      "keyword": "광복 81주년 캠페인",
+      "title": "SKT, '광복 81주년 캠페인' 대한민국광고대상 수상",
+      "description": "13일 조회수 229만회를 기록했다. SKT 유튜브 채널에 올라온 콘텐츠 가운데 단기간에 200만회를 넘겼다. 대한민국광고대상은 크리에이티브의 독창성, 소구 방법의 창의성과 조화성, 상품 표현의 적합성, 광고 콘셉트...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "ajunews.com",
+        "donga.com",
+        "sentv.co.kr",
+        "cnbizm.com",
+        "newsclaim.co.kr",
+        "metroseoul.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "229만회",
+        "200만회",
+        "18,776명",
+        "229만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "ajunews.com",
+          "date": "2026-12-02",
+          "url": "https://www.ajunews.com/view/20261202132915140"
+        },
+        {
+          "outlet": "donga.com",
+          "date": "2026-12-02",
+          "url": "https://www.donga.com/news/Economy/article/all/20261202/135128292/1"
+        },
+        {
+          "outlet": "sentv.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612020080"
+        },
+        {
+          "outlet": "cnbizm.com",
+          "date": "2026-12-02",
+          "url": "https://www.cnbizm.com/news/articleView.html?idxno=323485"
+        },
+        {
+          "outlet": "newsclaim.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085099"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0,
+      "score": 18.7
+    },
+    {
+      "keyword": "삼계탕라면",
+      "title": "[신상품] 농심 '삼계탕라면' 외",
+      "description": "이디야커피 공식 네이버 스토어에서는 아크릴 세트와 피규어 마그넷, 미니 트리 세트 등 한정판 굿즈 4종도 판매한다. 지난해 첫 협업 당시 세트 10만개가 사흘 만에 판매되고 온라인 굿즈가 4분 만에 품절된 바 있다.",
+      "field": "금융·생활",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "seoulfn.com",
+        "mydaily.co.kr",
+        "ddaily.co.kr"
+      ],
+      "signals": [
+        "완판",
+        "품절",
+        "화제",
+        "10만개",
+        "50만개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "seoulfn.com",
+          "date": "2026-12-03",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=644854"
+        },
+        {
+          "outlet": "mydaily.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.mydaily.co.kr/page/view/2026120314354686025"
+        },
+        {
+          "outlet": "ddaily.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.ddaily.co.kr/page/view/2026120313384937633"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 8.81,
+      "score": 18.6
+    },
+    {
+      "keyword": "닷츠",
+      "title": "검색 대신 대화로 쇼핑…오픈AI '닷츠', 국내 8개사와 맞손",
+      "description": "대표적으로 올리브영에서는 피부 상태나 생활 습관에 맞는 뷰티·웰니스 제품을 추천받을 수 있으며... 체험 팝업스토어 '닷생본부'를 운영한다. 이곳에서 방문객은 자신의 닷츠를 생성하고, 쇼핑을 비롯해 새해 목표를...",
+      "field": "패션·뷰티",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "financialreview.co.kr",
+        "econovill.com",
+        "zdnet.co.kr",
+        "munhwa.com",
+        "fnnews.com",
+        "aitimes.com",
+        "it.chosun.com",
+        "epnc.co.kr"
+      ],
+      "signals": [
+        "8개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "financialreview.co.kr",
+          "date": "2026-12-03",
+          "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=46844"
+        },
+        {
+          "outlet": "econovill.com",
+          "date": "2026-12-03",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=759471"
+        },
+        {
+          "outlet": "zdnet.co.kr",
+          "date": "2026-12-03",
+          "url": "https://zdnet.co.kr/view/?no=20261203153925"
+        },
+        {
+          "outlet": "munhwa.com",
+          "date": "2026-12-03",
+          "url": "https://www.munhwa.com/article/11636061?ref=naver"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-12-03",
+          "url": "https://www.fnnews.com/news/202612031141305725"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 2.23,
+      "score": 18.3
+    },
+    {
+      "keyword": "뷰티레스트",
+      "title": "시몬스, 신세계百 강남점에 ‘뷰티레스트 팝업스토어’ 오픈",
+      "description": "시몬스는 신세계백화점 강남점에 ‘뷰티레스트 팝업스토어’를 오픈했다고 6일 밝혔다. 이곳에서는 최상위 매트리스 컬렉션 ‘뷰티레스트 블랙’ 중에서도 대표 모델인 ‘데보라’, ‘브리짓’, ‘마리옹’ 등을...",
+      "field": "유통·공간",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "dnews.co.kr",
+        "asiatime.co.kr",
+        "nbntv.co.kr",
+        "ngonews.kr",
+        "cbci.co.kr",
+        "pinpointnews.co.kr",
+        "globalepic.co.kr",
+        "newspim.com",
+        "newsdream.kr",
+        "gokorea.kr",
+        "koreaittimes.com",
+        "delighti.co.kr",
+        "ikld.kr"
+      ],
+      "signals": [
+        "돌파"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "dnews.co.kr",
+          "date": "2026-12-06",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041516192800038"
+        },
+        {
+          "outlet": "asiatime.co.kr",
+          "date": "2026-12-05",
+          "url": "https://www.asiatime.co.kr/article/20261204500064"
+        },
+        {
+          "outlet": "nbntv.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028462"
+        },
+        {
+          "outlet": "ngonews.kr",
+          "date": "2026-12-04",
+          "url": "https://www.ngonews.kr/news/articleView.html?idxno=245149"
+        },
+        {
+          "outlet": "cbci.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633355"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1,
+      "score": 18
+    },
+    {
+      "keyword": "셀프뷰티",
+      "title": "에이블리, '셀프뷰티' 트렌드 확산에 홈케어 상품 소비 급증",
+      "description": "키워드 검색량이 전년 동기 대비 약 4배(286%) 증가하고, '홈케어' 관련 상품 거래액 역시 2배 가까이(81... 같은 기간 '마데카소사이드'와 '펩타이드' 관련 상품 거래액은 전년 대비 각각 5배(430%), 4배(319%) 이상 급증했으...",
+      "field": "소비 트렌드",
+      "published": "2026-11-25",
+      "within7": false,
+      "outlets": [
+        "thedailypost.kr",
+        "sedaily.com",
+        "widedaily.com",
+        "etnews.com",
+        "the-biz.co.kr",
+        "daily.hankooki.com",
+        "g-enews.com"
+      ],
+      "signals": [
+        "급증",
+        "열풍",
+        "4배",
+        "286%",
+        "2배",
+        "5배"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "thedailypost.kr",
+          "date": "2026-11-25",
+          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117271"
+        },
+        {
+          "outlet": "sedaily.com",
+          "date": "2026-11-25",
+          "url": "https://www.sedaily.com/article/20118918?ref=naver"
+        },
+        {
+          "outlet": "widedaily.com",
+          "date": "2026-11-25",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=304730"
+        },
+        {
+          "outlet": "etnews.com",
+          "date": "2026-11-25",
+          "url": "https://www.etnews.com/20261125000181"
+        },
+        {
+          "outlet": "the-biz.co.kr",
+          "date": "2026-11-25",
+          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732065"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.65,
+      "score": 17.9
+    },
+    {
+      "keyword": "화해글로벌",
+      "title": "화해글로벌, 성수서 K-뷰티 모은 팝업스토어 연다",
+      "description": "K-뷰티 브랜드 제품을 직접 써 보고 비교할 수 있는 팝업스토어가 다음 달 서울 성수동에서 열린다. 화장품... 이너뷰티 제품까지 한자리에 모였다. 방문객은 브랜드별 부스를 돌며 자신의 피부 고민과 취향에 맞는...",
+      "field": "패션·뷰티",
+      "published": "2026-11-26",
+      "within7": false,
+      "outlets": [
+        "mk.co.kr",
+        "zdnet.co.kr",
+        "ekn.kr",
+        "etnews.com",
+        "wikitree.co.kr"
+      ],
+      "signals": [
+        "급증",
+        "30만원",
+        "286%",
+        "81%",
+        "752%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "mk.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.mk.co.kr/article/12219344"
+        },
+        {
+          "outlet": "zdnet.co.kr",
+          "date": "2026-11-25",
+          "url": "https://zdnet.co.kr/view/?no=20261125160236"
+        },
+        {
+          "outlet": "ekn.kr",
+          "date": "2026-11-25",
+          "url": "https://www.ekn.kr/web/view.php?key=20261125026424417"
+        },
+        {
+          "outlet": "etnews.com",
+          "date": "2026-11-25",
+          "url": "https://www.etnews.com/20261125000171"
+        },
+        {
+          "outlet": "wikitree.co.kr",
+          "date": "2026-11-25",
+          "url": "https://www.wikitree.co.kr/articles/1177571"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 2.17,
+      "score": 16.7
+    },
+    {
+      "keyword": "공부방람회",
+      "title": "일룸, 신학기 앞두고 대규모 학생방 프로모션 ‘공부방람회’ 개최",
+      "description": "매장 방문 고객을 위한 ‘오픈런 챌린지’도 진행한다. 12월 31일까지 네이버 예약을 통해 일룸 매장에 방문한 고객 가운데, 당일 150만원 이상 계약을 완료한 선착순 200명에게 네이버페이 포인트 3만원을 지급한다....",
+      "field": "유통·공간",
+      "published": "2026-11-28",
+      "within7": false,
+      "outlets": [
+        "sports.khan.co.kr",
+        "hansbiz.co.kr",
+        "enewstoday.co.kr",
+        "newspim.com",
+        "bizwnews.com",
+        "slist.kr",
+        "g-enews.com",
+        "view.asiae.co.kr"
+      ],
+      "signals": [
+        "오픈런",
+        "150만원",
+        "200명",
+        "3만원",
+        "150만 원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "sports.khan.co.kr",
+          "date": "2026-11-28",
+          "url": "https://sports.khan.co.kr/article/202611280402003?pt=nv"
+        },
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-11-27",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888057"
+        },
+        {
+          "outlet": "enewstoday.co.kr",
+          "date": "2026-11-27",
+          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497950"
+        },
+        {
+          "outlet": "newspim.com",
+          "date": "2026-11-27",
+          "url": "https://www.newspim.com/news/view/20261127000529"
+        },
+        {
+          "outlet": "bizwnews.com",
+          "date": "2026-11-27",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=153512"
+        }
+      ],
+      "blog7": 29,
+      "searchRise": 0,
+      "score": 16.6
+    },
+    {
+      "keyword": "위대한 집안일",
+      "title": "\"위대한 집안일\"…KCC건설 스위첸, 대한민국광고대상 '3관왕'",
+      "description": "공개 60일 만인 지난 10월에는 누적 조회수 7000만회를 돌파했다. KCC건설은 앞으로도 많은 시청자가 공감할 수 있는 캠페인을 지속할 계획이다. KCC건설 관계자는 \"위대한 집안일 캠페인으로 대한민국광고대상에서...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "shinailbo.co.kr",
+        "economist.co.kr",
+        "insightkorea.co.kr",
+        "viva100.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "7000만회",
+        "33회",
+        "7000만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "shinailbo.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090591"
+        },
+        {
+          "outlet": "economist.co.kr",
+          "date": "2026-12-02",
+          "url": "https://economist.co.kr/article/view/ecn202612020028"
+        },
+        {
+          "outlet": "insightkorea.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260242"
+        },
+        {
+          "outlet": "viva100.com",
+          "date": "2026-12-02",
+          "url": "https://www.viva100.com/article/20261202500171"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0,
+      "score": 16.3
+    },
+    {
+      "keyword": "한국수목원정원관리원",
+      "title": "한국수목원정원관리원, 공공브랜드 대상 수상…기관 인지도 4년 연속 상...",
+      "description": "산림청 산하 한국수목원정원관리원(이사장 심상택)은 4일 한국광고문화회관에서 열린 '제4회 대한민국... ■ 인스타그램 조회수 1000만회 돌파…해외 홍보 강화 한국수목원정원관리원에 따르면 인스타그램 조회수는...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "woodkorea.co.kr",
+        "fnnews.com",
+        "sedaily.com",
+        "news1.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "4회",
+        "1000만회",
+        "1000만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "woodkorea.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93013"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-12-04",
+          "url": "https://www.fnnews.com/news/202612041715494985"
+        },
+        {
+          "outlet": "sedaily.com",
+          "date": "2026-12-04",
+          "url": "https://www.sedaily.com/article/20122922?ref=naver"
+        },
+        {
+          "outlet": "news1.kr",
+          "date": "2026-12-04",
+          "url": "https://www.news1.kr/local/daejeon-chungnam/6376639"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.14,
+      "score": 16.3
+    },
+    {
+      "keyword": "스초생",
+      "title": "투썸플레이스, 아일릿 원희와 ‘스초생’ 광고 공개…광고비 본사 전액...",
+      "description": "앞서 지난 13일 공개한 신제품 ‘크림탑 스초생(크초생)’ 광고는 유튜브 등 주요 온라인 채널에서 누적 조회수 3500만회를 넘어섰다. 크초생은 현재 투썸플레이스 케이크 예약 순위에서도 1위를 기록하고 있다. 아일릿...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-11-30",
+      "within7": true,
+      "outlets": [
+        "zdnet.co.kr",
+        "sports.khan.co.kr",
+        "yna.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "화제",
+        "3500만회",
+        "3500만 회",
+        "500만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "zdnet.co.kr",
+          "date": "2026-11-30",
+          "url": "https://zdnet.co.kr/view/?no=20261130103043"
+        },
+        {
+          "outlet": "sports.khan.co.kr",
+          "date": "2026-11-30",
+          "url": "https://sports.khan.co.kr/article/202611301547003?pt=nv"
+        },
+        {
+          "outlet": "yna.co.kr",
+          "date": "2026-11-30",
+          "url": "https://www.yna.co.kr/view/AKR20261130067500030?input=1195m"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.02,
+      "score": 16.1
+    },
+    {
+      "keyword": "이설",
+      "title": "파리서 K뷰티 팝업 통했다…롯데홈쇼핑 '이설' 참여 브랜드 쁘렝땅百 입...",
+      "description": "롯데홈쇼핑이 자체 기획한 K브랜드 수출 플랫폼 '이설(Eeseol)'을 통해 국내 중소 뷰티 브랜드의 유럽 판로를... 파리 팝업스토어의 누적 방문객도 5만명을 넘어섰다. 롯데홈쇼핑은 내년 이설의 진출 국가를 확대하는 한편...",
+      "field": "패션·뷰티",
+      "published": "2026-11-25",
+      "within7": false,
+      "outlets": [
+        "fnnews.com",
+        "khan.co.kr",
+        "ajunews.com",
+        "asiatoday.co.kr",
+        "sedaily.com",
+        "yna.co.kr",
+        "news1.kr"
+      ],
+      "signals": [
+        "5만명",
+        "3개",
+        "15개",
+        "33개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-11-25",
+          "url": "https://www.fnnews.com/news/202611251526409123"
+        },
+        {
+          "outlet": "khan.co.kr",
+          "date": "2026-11-25",
+          "url": "https://www.khan.co.kr/article/202611251503001"
+        },
+        {
+          "outlet": "ajunews.com",
+          "date": "2026-11-25",
+          "url": "https://www.ajunews.com/view/20261125144842607"
+        },
+        {
+          "outlet": "asiatoday.co.kr",
+          "date": "2026-11-25",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261125010009688"
+        },
+        {
+          "outlet": "sedaily.com",
+          "date": "2026-11-25",
+          "url": "https://www.sedaily.com/article/20118676?ref=naver"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.88,
+      "score": 15.9
+    },
+    {
+      "keyword": "연말 정산소",
+      "title": "미닉스, 직영점 3곳서 '연말 정산소' 운영⋯가전제품 최대 47% 할인",
+      "description": "오는 5일과 12일에는 방문 고객을 위한 오픈런 행사 '라스트 런(LAST RUN)'을 운영한다. 두 날짜 모두 오후 1시30분부터 번호표를 배부하고 오후 2~3시 세 매장에서 동시에 행사를 진행한다. 매장별 하루 선착순 50명씩...",
+      "field": "유통·공간",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "autodaily.co.kr",
+        "m-i.kr",
+        "newspim.com",
+        "mt.co.kr",
+        "cstimes.com"
+      ],
+      "signals": [
+        "오픈런",
+        "47%",
+        "50명",
+        "3개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "autodaily.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602725"
+        },
+        {
+          "outlet": "m-i.kr",
+          "date": "2026-12-03",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2026633"
+        },
+        {
+          "outlet": "newspim.com",
+          "date": "2026-12-03",
+          "url": "https://www.newspim.com/news/view/20261203000420"
+        },
+        {
+          "outlet": "mt.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.mt.co.kr/future/2026/12/03/2026120309572088127"
+        },
+        {
+          "outlet": "cstimes.com",
+          "date": "2026-12-03",
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=730502"
+        }
+      ],
+      "blog7": 45,
+      "searchRise": 0,
+      "score": 15.8
+    },
+    {
+      "keyword": "미닉스",
+      "title": "미닉스, 백화점 직영점 중심 오프라인 고객 접점 확대…연말 마케팅 강...",
+      "description": "12월 5일과 12일에는 기존 오픈런 행사인 '미닉스 런'을 연말 특별판인 '라스트 런'으로 운영한다. 각 행사일 매장별 선착순 50명을 대상으로 추첨을 진행해 음식물처리기와 스킨케어 제품, 커피 교환권 등을 증정한다....",
+      "field": "유통·공간",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "megaeconomy.co.kr",
+        "hansbiz.co.kr",
+        "news1.kr",
+        "greened.kr"
+      ],
+      "signals": [
+        "오픈런",
+        "50명",
+        "47%",
+        "3개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "megaeconomy.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603315808652"
+        },
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-12-03",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890000"
+        },
+        {
+          "outlet": "news1.kr",
+          "date": "2026-12-03",
+          "url": "https://www.news1.kr/industry/general-industry/6374633"
+        },
+        {
+          "outlet": "greened.kr",
+          "date": "2026-12-03",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=356249"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.91,
+      "score": 15.3
+    },
+    {
+      "keyword": "무신사 무진장 버거",
+      "title": "롯데리아, ‘무신사 무진장 버거’ 출시 2주 만에 50만 개 돌파",
+      "description": "롯데리아 ‘무신사 무진장 버거’ 출시 2주 만에 50만 개 돌파…12월 16일까지 20만 개 추가 판매 한정 판매로... 커뮤니티에서 화제가 됐다. 11월 20일 출시 뒤 나흘 만에 20만 개가 팔렸고, 일 평균 판매 목표 대비...",
+      "field": "캠페인",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "globalepic.co.kr",
+        "insight.co.kr",
+        "popcornnews.net"
+      ],
+      "signals": [
+        "돌파",
+        "화제",
+        "50만 개",
+        "20만 개",
+        "50만개",
+        "20만개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "globalepic.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.globalepic.co.kr/view.php?ud=2026120313175967634ee4ea3d05_29"
+        },
+        {
+          "outlet": "insight.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.insight.co.kr/news/584646"
+        },
+        {
+          "outlet": "popcornnews.net",
+          "date": "2026-12-03",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=142556"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.6,
+      "score": 15.1
+    },
+    {
+      "keyword": "세븐나이츠 리버스",
+      "title": "넷마블 '세븐나이츠 리버스', 19일 개최 오프라인 이용자 행사 세부 프로...",
+      "description": "주요 게임 요소를 계승하고 최신 트렌드를 반영해 한층 향상된 재미를 선사한다. 출시 당일 7시간만에 앱스토어 매출 1위, 5일만에 국내 양대 앱마켓 매출 1위를 기록했다. #넷마블 #세븐나이츠 리버스 #세븐나이츠...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "techholic.co.kr",
+        "xportsnews.com",
+        "todayeconomic.com",
+        "gamefocus.co.kr",
+        "nextdaily.co.kr",
+        "mediawatch.kr",
+        "thisisgame.com",
+        "newsdream.kr"
+      ],
+      "signals": [
+        "흥행"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "techholic.co.kr",
+          "date": "2026-12-04",
+          "url": "http://www.techholic.co.kr/news/articleView.html?idxno=223950"
+        },
+        {
+          "outlet": "xportsnews.com",
+          "date": "2026-12-04",
+          "url": "https://www.xportsnews.com/article/2225829"
+        },
+        {
+          "outlet": "todayeconomic.com",
+          "date": "2026-12-04",
+          "url": "https://www.todayeconomic.com/news/article.html?no=33133"
+        },
+        {
+          "outlet": "gamefocus.co.kr",
+          "date": "2026-12-04",
+          "url": "https://gamefocus.co.kr/detail.php?number=181012"
+        },
+        {
+          "outlet": "nextdaily.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255702"
+        }
+      ],
+      "blog7": 39,
+      "searchRise": 0.57,
+      "score": 14.6
+    },
+    {
+      "keyword": "오픈런",
+      "title": "신세계 W컨셉, 日 시부야 팝업 흥행…K패션 88개 브랜드 '오픈런'",
+      "description": "패션을 중심으로 K뷰티·향수, 키즈, 인테리어·잡화 등 현재 서울에서 인기를 끄는 브랜드로 구성했다. 팝업의 특징은 오프라인 체험과 온라인 구매를 결합한 방식이다. 방문객들이 팝업 매장에서 옷을 입어보고...",
+      "field": "패션·뷰티",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "theguru.co.kr",
+        "etoday.co.kr",
+        "ziksir.com",
+        "the-biz.co.kr"
+      ],
+      "signals": [
+        "오픈런",
+        "흥행",
+        "열풍",
+        "88개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "theguru.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.theguru.co.kr/news/article.html?no=110542"
+        },
+        {
+          "outlet": "etoday.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.etoday.co.kr/news/view/2655687"
+        },
+        {
+          "outlet": "ziksir.com",
+          "date": "2026-11-25",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=154632"
+        },
+        {
+          "outlet": "the-biz.co.kr",
+          "date": "2026-11-24",
+          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=731948"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.19,
+      "score": 14.3
+    },
+    {
+      "keyword": "CU",
+      "title": "두쫀쿠·리센느 빵 열풍…CU, 올해 역대 최다 히트상품 기록",
+      "description": "같은 기간 차별화 과자류 매출이 61.6% 급증하고 빵·떡·디저트 매출도 7% 이상 성장했으며, 외국인 고객 매출 역시 전년 동기 대비 66.8% 뛰어올라 전체 점포 매출 증가액의 35.5%를 견인했다. 올해 CU 매대를 점령한...",
+      "field": "식음료",
+      "published": "2026-11-24",
+      "within7": false,
+      "outlets": [
+        "sentv.co.kr",
+        "dnews.co.kr",
+        "news1.kr"
+      ],
+      "signals": [
+        "역대",
+        "최다",
+        "흥행",
+        "급증",
+        "열풍",
+        "61.6%",
+        "7%",
+        "66.8%",
+        "35.5%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "sentv.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.sentv.co.kr/article/view/sentv202611240039"
+        },
+        {
+          "outlet": "dnews.co.kr",
+          "date": "2026-11-24",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611240915183350290"
+        },
+        {
+          "outlet": "news1.kr",
+          "date": "2026-11-24",
+          "url": "https://www.news1.kr/industry/distribution/6363556"
+        }
+      ],
+      "score": 11.1
+    },
+    {
+      "keyword": "스타필드 빌리지 운정",
+      "title": "'스타필드 빌리지 운정' 개장 1년...누적 방문객 800만명 돌파",
+      "description": "신세계프라퍼티는 첫 로컬 리테일 모델 '스타필드 빌리지 운정'이 개장 1년 만에 누적 방문객 800만 명을... 지난 1년간 약 90회의 팝업 스토어를 운영하며 평균 4일에 한 번꼴로 새로운 콘텐츠를 선보였으며 어린이...",
+      "field": "유통·공간",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "newspim.com",
+        "weekly.hankooki.com",
+        "fntimes.com"
+      ],
+      "signals": [
+        "돌파",
+        "800만명",
+        "800만 명",
+        "90회",
+        "54만명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newspim.com",
+          "date": "2026-12-03",
+          "url": "https://www.newspim.com/news/view/20261203001194"
+        },
+        {
+          "outlet": "weekly.hankooki.com",
+          "date": "2026-12-03",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197067"
+        },
+        {
+          "outlet": "fntimes.com",
+          "date": "2026-12-03",
+          "url": "https://www.fntimes.com/html/view.php?ud=202612030839387372b5b890e35c_18"
+        }
+      ],
+      "score": 11.1
+    },
+    {
+      "keyword": "우지 라면 캠페인",
+      "title": "삼양식품 '우지 라면 캠페인' 대한민국광고대상 PR 대상",
+      "description": "오프라인에서는 서울 성수동에서 김이 피어오르는 이색 옥외광고를 선보이고, '프리미엄 라면 바' 콘셉트의 팝업스토어를 운영해 7일간 1만명 이상의 방문객을...",
+      "field": "유통·공간",
+      "published": "2026-12-05",
+      "within7": true,
+      "outlets": [
+        "breaknews.com",
+        "kfenews.co.kr",
+        "eroun.net",
+        "gokorea.kr",
+        "popcornnews.net"
+      ],
+      "signals": [
+        "1만명",
+        "1만 명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "breaknews.com",
+          "date": "2026-12-05",
+          "url": "http://www.breaknews.com/1257047"
+        },
+        {
+          "outlet": "kfenews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669411"
+        },
+        {
+          "outlet": "eroun.net",
+          "date": "2026-12-04",
+          "url": "https://www.eroun.net/news/articleView.html?idxno=97659"
+        },
+        {
+          "outlet": "gokorea.kr",
+          "date": "2026-12-04",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=888160"
+        },
+        {
+          "outlet": "popcornnews.net",
+          "date": "2026-12-04",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=142851"
+        }
+      ],
+      "score": 11
+    },
+    {
+      "keyword": "",
+      "title": "생선구이 광고 1.2억뷰…CJ제일제당, 대한민국광고대상 2관왕",
+      "description": "CJ제일제당은 '2026 대한민국광고대상'에서 비비고 생선구이 '무한생선생활, 생선을 넘다' 캠페인이 온라인... 누적 조회수는 1억2000만회로 CJ제일제당의 주요 캠페인 가운데 가장 빠르게 1억회를 돌파했다. '좋아요'와...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "inews24.com",
+        "businesspost.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1.2억뷰",
+        "2000만회",
+        "1억회",
+        "2개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "inews24.com",
+          "date": "2026-12-02",
+          "url": "http://www.inews24.com/view/2033093"
+        },
+        {
+          "outlet": "businesspost.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453451"
+        }
+      ],
+      "score": 10.9
+    },
+    {
+      "keyword": "호빵유랑단",
+      "title": "삼립호빵 '호빵유랑단' 첫날 1500명 방문…4일 성수서 공명 만난다",
+      "description": "한편 삼립호빵은 올 시즌 제품 출시 후 3주간 편의점 채널 매출이 전년 대비 약 44%, 전체 유통 채널 매출이 약 20% 늘었다고 밝혔다. 공명을 모델로 내세운 광고는 공개 일주일 만에 조회수 200만회를 돌파했다. [뉴스웍스=]",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "newsworks.co.kr",
+        "yna.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1500명",
+        "44%",
+        "20%",
+        "200만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newsworks.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905573"
+        },
+        {
+          "outlet": "yna.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.yna.co.kr/view/AKR20261203050400030?input=1195m"
+        }
+      ],
+      "score": 10.9
+    },
+    {
+      "keyword": "충주맨",
+      "title": "‘충주맨’ 김선태도 제쳤다…올해 유튜브 최고 인기 크리에이터는 ‘...",
+      "description": "‘충주맨’에서 독립한 김선태는 채널 개설 며칠 만에 구독자 100만명을 돌파했으며 광고 콘텐츠를... ◆ 인기곡 10곡 중 9곡 여성 아티스트…인디 음악도 약진 국내 유튜브 조회수를 기준으로 집계한 최고 인기곡...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "ddaily.co.kr",
+        "gamefocus.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "100만명",
+        "8개",
+        "100만 명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "ddaily.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.ddaily.co.kr/page/view/2026120217502748845"
+        },
+        {
+          "outlet": "gamefocus.co.kr",
+          "date": "2026-12-02",
+          "url": "https://gamefocus.co.kr/detail.php?number=180917"
+        }
+      ],
+      "score": 10.9
+    },
+    {
+      "keyword": "아워리",
+      "title": "아워리, 커넥트현대 청주서 첫 팝업",
+      "description": "팝업스토어를 운영한다고 3일 밝혔다. 이번 팝업은 'Happy Cooling Hour'를 콘셉트로 기획됐으며 아워리의 주요 스킨케어 제품과 브랜드 경험을 국내 소비자에게 소개하기 위해 마련됐다. 현장을 찾은 방문객은 제품의...",
+      "field": "유통·공간",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "hansbiz.co.kr",
+        "mt.co.kr",
+        "daily.hankooki.com",
+        "fnnews.com",
+        "etoday.co.kr",
+        "view.asiae.co.kr"
+      ],
+      "signals": [
+        "50%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-12-03",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890067"
+        },
+        {
+          "outlet": "mt.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.mt.co.kr/stock/2026/12/03/2026120313460373428"
+        },
+        {
+          "outlet": "daily.hankooki.com",
+          "date": "2026-12-03",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1431909"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-12-03",
+          "url": "https://www.fnnews.com/news/202612031407047986"
+        },
+        {
+          "outlet": "etoday.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.etoday.co.kr/news/view/2656435"
+        }
+      ],
+      "score": 10.7
+    },
+    {
+      "keyword": "나이트 온라인",
+      "title": "엠게임 '나이트 온라인', 북미·유럽 신규 서버 흥행…\"역대 최고 월매...",
+      "description": "이는 지난해 11월 대비 400.7%(약 5.01배), 전월 대비 932.1%(약 10.32배) 급증한 수치다. 신규 서버 오픈 이후... 시즌 이벤트를 집중 전개하고 있다. 특히 신규 서버 오픈 초기 유입된 핵심 이용자층이 본격적인 길드, 국가...",
+      "field": "테크·플랫폼",
+      "published": "2026-12-01",
+      "within7": true,
+      "outlets": [
+        "megaeconomy.co.kr"
+      ],
+      "signals": [
+        "역대",
+        "흥행",
+        "급증",
+        "400.7%",
+        "5.01배",
+        "932.1%",
+        "10.32배"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "megaeconomy.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589000564921"
+        }
+      ],
+      "score": 10.7
+    },
+    {
+      "keyword": "삼양식품",
+      "title": "삼양식품, 불닭 앞세워 글로벌 확장… 수출·브랜드 두 날개 달았다",
+      "description": "불닭은 현재 100여개국에 수출되고 있으며 지난 5월 누적 판매량 100억개를 돌파했다. 미국과 유럽 등... 해당 광고는 삼양식품 공식 유튜브 채널에서 조회수 4300만회를 넘어섰다. 삼양식품은 해당 캠페인으로 올해 3월...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "newscj.com",
+        "thefirstmedia.net",
+        "cnbnews.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "100억개",
+        "4300만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newscj.com",
+          "date": "2026-12-06",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3455116"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-04",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215613"
+        },
+        {
+          "outlet": "cnbnews.com",
+          "date": "2026-12-04",
+          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026742"
+        }
+      ],
+      "score": 10.6
+    },
+    {
+      "keyword": "피클",
+      "title": "AI 비서 '피클', 다운로드 20배 급증… 클로드 턱밑 추격",
+      "description": "이용자 순위는 22위에서 4위로 올랐다. 11월 28일과 29일에는 구글 플레이 무료 앱 순위 1위를 차지하기도... 코레일은 AI 비서가 암표 거래에 악용될 수 있다는 지적에 접속을 차단했고, 무신사는 AI 비서가 이벤트...",
+      "field": "테크·플랫폼",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "asiatime.co.kr",
+        "it.donga.com",
+        "news.mtn.co.kr"
+      ],
+      "signals": [
+        "급증",
+        "화제",
+        "20배",
+        "22만 명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "asiatime.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.asiatime.co.kr/article/20261203500093"
+        },
+        {
+          "outlet": "it.donga.com",
+          "date": "2026-12-02",
+          "url": "https://it.donga.com/110054/"
+        },
+        {
+          "outlet": "news.mtn.co.kr",
+          "date": "2026-12-02",
+          "url": "https://news.mtn.co.kr/article/2026120216171816327"
+        }
+      ],
+      "score": 10.6
+    },
+    {
+      "keyword": "베리밤",
+      "title": "하루 5만개 팔린 딸기 케이크…파리바게뜨, '베리밤' 흥행 재현 나선다",
+      "description": "2026년 홀리데이 캠페인 'PLAY 윈터팝'의 베리밤 편을 공개하고 TV 광고와 공식 유튜브, 인스타그램 등을 통해 제품 알리기에 나섰다. 파리바게뜨 관계자는 \"지난 홀리데이 시즌 많은 사랑을 받은 베리밤이 올겨울에도 생딸기...",
+      "field": "캠페인",
+      "published": "2026-12-05",
+      "within7": true,
+      "outlets": [
+        "megaeconomy.co.kr",
+        "finomy.com",
+        "ngetnews.com",
+        "job-post.co.kr",
+        "ttlnews.com"
+      ],
+      "signals": [
+        "흥행",
+        "5만개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "megaeconomy.co.kr",
+          "date": "2026-12-05",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065585653721433"
+        },
+        {
+          "outlet": "finomy.com",
+          "date": "2026-12-04",
+          "url": "http://www.finomy.com/news/articleView.html?idxno=269019"
+        },
+        {
+          "outlet": "ngetnews.com",
+          "date": "2026-12-04",
+          "url": "https://www.ngetnews.com/news/articleView.html?idxno=556648"
+        },
+        {
+          "outlet": "job-post.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243016"
+        },
+        {
+          "outlet": "ttlnews.com",
+          "date": "2026-12-04",
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169419"
+        }
+      ],
+      "score": 10.5
+    },
+    {
+      "keyword": "삼계탕사발면",
+      "title": "농심, 한정판 흥행 '삼계탕사발면' 봉지면 정식 출시",
+      "description": "농심이 일본 수출용 용기면으로 출발해 국내 한정판 완판 기록을 세운 '삼계탕사발면'을 봉지면 형태인... 서울 명동, 부산, 제주 등 관광 핵심지의 대형마트·편의점·대형 소매점 등 전국 약 60개 특화 매장에 우선...",
+      "field": "식음료",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "consumuch.com",
+        "amnews.co.kr"
+      ],
+      "signals": [
+        "완판",
+        "흥행",
+        "열풍",
+        "60개",
+        "50만 개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "consumuch.com",
+          "date": "2026-12-03",
+          "url": "https://www.consumuch.com/news/articleView.html?idxno=79741"
+        },
+        {
+          "outlet": "amnews.co.kr",
+          "date": "2026-12-03",
+          "url": "http://www.amnews.co.kr/news/articleView.html?idxno=75949"
+        }
+      ],
+      "score": 10.4
+    },
+    {
+      "keyword": "머랭롤",
+      "title": "'머랭롤', 없어 못팔던 두바이초코릿의 뒤잇나.... 유통가 총력",
+      "description": "한 조각 가격이 1만∼1만3000원 선이지만 오픈런이 벌어질 정도다. 머랭롤은 구운 머랭에 크림과 과일을 얹는... 신세계백화점은 지난달 27일부터 이달 3일까지 본점에서 새들러하우스 팝업을 열었다. 지난 4일부터 오는...",
+      "field": "유통·공간",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "livebiz.today",
+        "munhwa.com",
+        "insight.co.kr",
+        "mhns.co.kr"
+      ],
+      "signals": [
+        "오픈런",
+        "열풍",
+        "3000원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "livebiz.today",
+          "date": "2026-12-06",
+          "url": "https://www.livebiz.today/news/articleView.html?idxno=207295"
+        },
+        {
+          "outlet": "munhwa.com",
+          "date": "2026-12-06",
+          "url": "https://www.munhwa.com/article/11636525?ref=naver"
+        },
+        {
+          "outlet": "insight.co.kr",
+          "date": "2026-11-27",
+          "url": "https://www.insight.co.kr/news/583882"
+        },
+        {
+          "outlet": "mhns.co.kr",
+          "date": "2026-11-26",
+          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=770733"
+        }
+      ],
+      "score": 10.3
+    },
+    {
+      "keyword": "아재 패딩",
+      "title": "‘아재 패딩’ 아니었어? “불곰국에선 이게 짱”…업자들이 동묘 와서...",
+      "description": "러시아·우크라이나 전쟁 이후 달라진 패션 시장도 이러한 소비 흐름에 영향을 미쳤다. 글로벌 패션... 특히 빨간색 바탕에 흰색 앰블럼이 새겨진 옛 블랙야크 로고를 달고 있는 패딩이 인기의 중심에 있다. 과거...",
+      "field": "소비 트렌드",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "sedaily.com",
+        "segye.com",
+        "seoul.co.kr"
+      ],
+      "signals": [
+        "2만원",
+        "40만원",
+        "46만원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "sedaily.com",
+          "date": "2026-12-02",
+          "url": "https://www.sedaily.com/article/20121721?ref=naver"
+        },
+        {
+          "outlet": "segye.com",
+          "date": "2026-12-02",
+          "url": "https://www.segye.com/newsView/20261201517536?OutUrl=naver"
+        },
+        {
+          "outlet": "seoul.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.seoul.co.kr/news/economy/distribution/2026/12/01/20261201500111?wlog_tag3=naver"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "keyword": "더핑크퐁컴퍼니",
+      "title": "더핑크퐁컴퍼니, 삼성 TV 플러스와 파트너십 확대",
+      "description": "확대하고, 광고 기반 주문형 비디오(AVOD) 서비스를 2일 국내 출시한다. 더핑크퐁컴퍼니는 전 세계 30개국에서 서비스되며 월간 활성 이용자 수(MAU) 1억 명을 돌파한 국내 최대 FAST 플랫폼 삼성 TV 플러스와 2021년부터...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "sports.khan.co.kr",
+        "hansbiz.co.kr"
+      ],
+      "signals": [
+        "돌파",
+        "30개",
+        "1억 명",
+        "5000개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "sports.khan.co.kr",
+          "date": "2026-12-02",
+          "url": "https://sports.khan.co.kr/article/202612022154003?pt=nv"
+        },
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-11-27",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888096"
+        }
+      ],
+      "score": 9.9
+    },
+    {
+      "keyword": "백스테이지 인 성수",
+      "title": "글램팜, 성수동서 팝업스토어 '백스테이지 인 성수' 운영",
+      "description": "전문 헤어 디자이너들이 사용해 온 헤어 뷰티 브랜드 글램팜이 첫 브랜드 팝업스토어 '백스테이지 인 성수'를... 방문객은 열판의 넓이와 형태가 다른 고데기와 드라이기를 비교 체험할 수 있습니다. 이와 함께 주말에는...",
+      "field": "패션·뷰티",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "news.jtbc.co.kr",
+        "e2news.com",
+        "enetnews.co.kr",
+        "mydaily.co.kr"
+      ],
+      "signals": [
+        "38%",
+        "15%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "news.jtbc.co.kr",
+          "date": "2026-12-04",
+          "url": "https://news.jtbc.co.kr/article/NB12331385?influxDiv=NAVER"
+        },
+        {
+          "outlet": "e2news.com",
+          "date": "2026-12-04",
+          "url": "http://www.e2news.com/news/articleView.html?idxno=336794"
+        },
+        {
+          "outlet": "enetnews.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57144"
+        },
+        {
+          "outlet": "mydaily.co.kr",
+          "date": "2026-12-01",
+          "url": "https://www.mydaily.co.kr/page/view/2026113014563176859"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "keyword": "파르나스호텔앤리조트",
+      "title": "파르나스호텔앤리조트, 브랜드 앰배서더로 배우 신세경 발탁",
+      "description": "파르나스가 서울에서 제주까지 자사 호텔을 아우르는 브랜드 필름을 제작한 것은 이번이 처음이다. 영화 ‘내 머리 속의 지우개’와 ‘인천상륙작전’을 만든 이재한 감독이 연출을 맡았다. 이날 공개한 15초 분량의 티저...",
+      "field": "캠페인",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "edaily.co.kr",
+        "segye.com",
+        "biztribune.co.kr",
+        "ajunews.com",
+        "inews24.com",
+        "biz.heraldcorp.com",
+        "kor.theasian.asia",
+        "news1.kr",
+        "etoday.co.kr"
+      ],
+      "signals": [],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "edaily.co.kr",
+          "date": "2026-12-06",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01479286645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "outlet": "segye.com",
+          "date": "2026-12-06",
+          "url": "https://www.segye.com/newsView/20261206504849?OutUrl=naver"
+        },
+        {
+          "outlet": "biztribune.co.kr",
+          "date": "2026-12-04",
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=363831"
+        },
+        {
+          "outlet": "ajunews.com",
+          "date": "2026-12-04",
+          "url": "https://www.ajunews.com/view/20261204165233174"
+        },
+        {
+          "outlet": "inews24.com",
+          "date": "2026-12-04",
+          "url": "http://www.inews24.com/view/2034136"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "keyword": "K패션 브랜드 98개 도쿄에 모인다",
+      "title": "“K패션 브랜드 98개 도쿄에 모인다”…무신사, 역대 최대 규모 팝업 개...",
+      "description": "무신사가 일본에서 개최한 팝업 스토어 중 역대 최다인 98개 패션·뷰티 브랜드가 참여하며, 이 중 24개는... 운영한 팝업스토어에는 약 8만명의 방문객이 몰렸다. 전체 방문객 중 18~29세 비중은 70% 이상이었으며 행사...",
+      "field": "패션·뷰티",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "theviewers.co.kr"
+      ],
+      "signals": [
+        "역대",
+        "최다",
+        "98개",
+        "24개",
+        "8만명",
+        "70%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "theviewers.co.kr",
+          "date": "2026-12-02",
+          "url": "https://theviewers.co.kr/View.aspx?No=4339158"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "K-콘텐츠 다음은 K-브랜드",
+      "title": "\"K-콘텐츠 다음은 K-브랜드\"…넷플, 韓기업과 광고 협력 확대",
+      "description": "한국관광공사가 지난해 '오징어 게임' 세계관을 활용해 제작한 한국 관광 홍보 영상은 공개 2개월 만에 조회수 2711만회를 돌파했다. 넷플릭스는 광고 효과도 강조했다. 지난해 자체 조사에서 광고를 본 시청자의 74%는...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "mt.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "2개",
+        "2711만회",
+        "74%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "mt.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.mt.co.kr/tech/2026/12/02/2026120210052374519"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "SK텔레콤",
+      "title": "SK텔레콤, AI로 독립운동가 기억…대한민국광고대상 2관왕",
+      "description": "대한민국광고대상 2관왕에 올랐다. SK텔레콤은 광복 81주년 기념 캠페인 ‘18,776명의 독립운동가... 만에 조회수 229만회를 기록했다. SK텔레콤 공식 유튜브 채널 콘텐츠 가운데 최단기간 200만회를 돌파했다. 이승열...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "mydaily.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "18,776명",
+        "229만회",
+        "200만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "mydaily.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.mydaily.co.kr/page/view/2026120212583205302"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "",
+      "title": "조회수 1억2000만회·소비자 반응 100만건···광고의 새로운 경쟁력",
+      "description": "SKT에 따르면 별도의 유료 광고 없이 자사 유튜브 채널 콘텐츠 가운데 최단기간에 조회수 200만 회를 돌파했다. 광고 메시지를 실제 제품으로 구현한 공익 캠페인도 성과를 거뒀다. 이노션이 BGF리테일 CU·산림청과 함께...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "enetnews.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "2000만회",
+        "100만건",
+        "200만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "enetnews.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57072"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "생선구이로 1억뷰",
+      "title": "생선구이로 1억뷰, 한식 발음 챌린지로 2400만 노출…CJ제일제당 광고상...",
+      "description": "CJ제일제당이 소비자 참여를 이끌어낸 브랜드 캠페인으로 광고 마케팅 경쟁력을 인정받았다. CJ제일제당은... 누적 조회수는 1억2000만 회를 넘어섰다. CJ제일제당 주요 캠페인 가운데 가장 빠르게 1억회를 돌파했다....",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "sportsseoul.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1억뷰",
+        "2000만 회",
+        "1억회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "sportsseoul.com",
+          "date": "2026-12-02",
+          "url": "https://www.sportsseoul.com/news/read/1653888?ref=naver"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "",
+      "title": "[상생경영] 독립운동가 발자취 따라간 SKT, 대한민국광고대상 대상 영예",
+      "description": "SK텔레콤이 광복 81주년 기념 디지털 캠페인 '1만8776명의 독립운동가 기억하길'로 '2026 대한민국광고대상... 만에 조회수 229만 회를 넘기며 채널 최단기간 200만 회 돌파 기록을 세웠다. 이승열 SKT 전략Comm실장은...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-02",
+      "within7": true,
+      "outlets": [
+        "financialpost.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "8776명",
+        "229만 회",
+        "200만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "financialpost.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304454"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "일머리가 미쳤다",
+      "title": "\"일머리가 미쳤다\" 1300만 뷰 터진 '이삭토스트' 알바생에 500만 원 포상",
+      "description": "주문이 들어오는 대로 토스트를 굽는 1인칭 시점의 근무 영상 하나로 유튜브 조회수 1300만 회를 돌파한... 만에 조회수 1300만 회를 넘어섰다. 누리꾼들 사이에서는 \"연예인 광고보다 훨씬 효과적인 최고의 홍보 영상...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "busan.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1300만 뷰",
+        "500만 원",
+        "1300만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "busan.com",
+          "date": "2026-12-06",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026120609332021471"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "토스트 영상",
+      "title": "산타 카리나만큼 인기 ‘토스트 영상’ 알바생에 500만원",
+      "description": "공개 9일 만에 조회수 1000만회를 넘어섰고, 채널 구독자 수도 3만명을 돌파했다. 네티즌들은 A씨의 업무 능력에 감탄하며 유명 연예인을 내세운 광고보다 홍보 효과가 크다는 반응을 보였다. 또 걸그룹 에스파 멤버...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-05",
+      "within7": true,
+      "outlets": [
+        "kmib.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "500만원",
+        "1000만회",
+        "3만명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "kmib.co.kr",
+          "date": "2026-12-05",
+          "url": "https://www.kmib.co.kr/article/20261205500085"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "",
+      "title": "토스트 굽는 영상 하나로 1000만뷰…알바생에 500만원 쐈다",
+      "description": "만에 조회수 1000만회를 넘어섰다. 유튜브 채널 구독자 수도 3만명을 돌파했다. 네티즌들 사이에서는 A씨의 업무 능력에 감탄하는 것은 물론 유명 연예인을 내세운 광고보다 홍보 효과가 크다는 반응이 나왔다. 영상을 본...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-05",
+      "within7": true,
+      "outlets": [
+        "joongang.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1000만뷰",
+        "500만원",
+        "1000만회",
+        "3만명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "joongang.co.kr",
+          "date": "2026-12-05",
+          "url": "https://www.joongang.co.kr/article/25484893"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "이삭",
+      "title": "1000만뷰 터진 '이삭' 알바생 영상...\"500만원 포상\" 본사도 나섰다",
+      "description": "없이도 조회수 1000만 회를 돌파하며 폭발적인 인기를 끌고 있다. 영상의 주인공은 이삭토스트에서 4년째 근무... 이에 누리꾼들은 토스트 가게 VR 게임을 보는 것 같다고 감탄하는 한편, 연예인 광고보다 뛰어난 최고의 홍보...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-05",
+      "within7": true,
+      "outlets": [
+        "mt.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1000만뷰",
+        "500만원",
+        "1000만 회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "mt.co.kr",
+          "date": "2026-12-05",
+          "url": "https://www.mt.co.kr/society/2026/12/05/2026120422315814073"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "급이 다른 미식",
+      "title": "아워홈, \"'급이 다른 미식'으로 대한민국광고대상 금상…급식 품질 혁신...",
+      "description": "광고 캠페인 영상도 주목을 받았다. 아워홈 유튜브와 메타 채널의 누적 조회수는 1450만 회를 돌파했으며, 바이럴 콘텐츠 역시 360만 회에 달했다. 특히 지난 3월부터 9월까지 캠페인 공식 사이트에는 2만7365명의 방문자가...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-04",
+      "within7": true,
+      "outlets": [
+        "bizwnews.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "1450만 회",
+        "360만 회",
+        "7365명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "bizwnews.com",
+          "date": "2026-12-04",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154082"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "",
+      "title": "[ICT 종합] 네이버 해피빈 및 엔비디아 소식 외",
+      "description": "개별 콘텐츠 조회수가 10만회를 돌파할 시 10만 원, 100만 회 돌파 시 30만원의 부상을 지급한다. 모집... 개발)와 ▴셔터아일랜드(광고 마케팅 및 브랜딩 서비스), 우수상은 ▴스테이블 퓨전(농가 직거래 주문·배송...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "gamevu.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "10만회",
+        "10만 원",
+        "100만 회",
+        "30만원"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "gamevu.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=62792"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "keyword": "",
+      "title": "식품업계 광고 전략 빛났다···영상·체험형 캠페인 수상 잇따라",
+      "description": "5편의 영상은 누적 조회수 1억2000만회를 기록했으며, 소비자 반응 100만건과 관련 콘텐츠 400건 이상을 모았다. CJ제일제당 광고 중 최단기간 1억회를 돌파한 사례다. 'SAY IT KOREAN!'은 해외 소비자가 한식 메뉴명을...",
+      "field": "콘텐츠·엔터",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "seoulfn.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "2000만회",
+        "100만건",
+        "400건",
+        "1억회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "seoulfn.com",
+          "date": "2026-12-03",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=644742"
+        }
+      ],
+      "score": 9.7
+    }
+  ]
+}
