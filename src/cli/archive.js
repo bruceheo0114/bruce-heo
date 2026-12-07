@@ -43,6 +43,9 @@ async function loadArchived() {
 
 async function backup(id, html) {
   const article = parseArchiveArticle(html ?? (await fetchText(canonicalUrl(id))), id);
+  // 홈페이지에서만 제목을 바꾸고 싶은 글은 data/writing-meta.json 의 titleOverrides 로 고정한다(브런치 원문 제목은 그대로).
+  const titleOverride = (await readJson(PATHS.writingMeta, {})).titleOverrides?.[id];
+  if (titleOverride) article.title = titleOverride;
   await writeJson(dataPath(id), article);
   console.log(`백업 ${id} · ${article.title} (블록 ${article.blocks.length})`);
 }
