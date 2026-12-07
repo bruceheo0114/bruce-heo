@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "article": {
+    "id": "234",
+    "canonicalUrl": "https://brunch.co.kr/@heoboram/234",
+    "title": "콘텐츠의 풍요, 관계의 빈곤",
+    "subtitle": "AI 시대, 공명을 만드는 콘텐츠에 대하여",
+    "publishedAt": "2026-12-06T12:00:17.000Z",
+    "excerpt": "AI 시대, 공명을 만드는 콘텐츠에 대하여 | 지난 글에서 2026년 인상 깊었던 광고 캠페인을 정리했다. 이번에는 올해 인상 깊었던 콘텐츠들을 돌아봤다. AI의 발전으로 누구나 콘텐츠를 만들 수 있는 시대가 됐다. 그런데 흥미롭게도 올해 사람들에게 사랑받았던 콘텐츠 중에는 지극히 인간적인 콘텐츠들이 많았다. 머니그라피의 허간민, 리센느의 안원잘부, 용쥬르이용주의 선민이네 급습이 대표적이다. 사람들",
+    "bodyHash": "2d9e54918ea37d189fcb7f48c26220d0e253a427f4427a33bcaa0284e6d4e10f",
+    "sourceImages": [
+      "https://img1.kakaocdn.net/thumb/R1280x0.fpng/?fname=http://t1.kakaocdn.net/brunch/service/user/2fCF/image/yak1QQ1mFNcY_fq8_o7VuoakmPI.png",
+      "https://img1.kakaocdn.net/thumb/R1280x0.fjpg/?fname=http://t1.kakaocdn.net/brunch/service/user/2fCF/image/x89q8L9zGT0iTeT9t9V9BNazfRE.jpg",
+      "https://img1.kakaocdn.net/thumb/R1280x0.fjpg/?fname=http://t1.kakaocdn.net/brunch/service/user/2fCF/image/l-iK0V1cBnu_E9DGhU3hNSlbuds.jpg",
+      "https://img1.kakaocdn.net/thumb/R1280x0.fjpg/?fname=http://t1.kakaocdn.net/brunch/service/user/2fCF/image/7UEx136VgUXtJuwdOIyt_HU4Wzg.jpg"
+    ]
+  },
+  "cards": [
+    {
+      "sequence": 1,
+      "kind": "cover",
+      "title": "사람들은 왜 콘텐츠 속 관계를 소비할까?",
+      "body": "콘텐츠의 풍요, 관계의 빈곤",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "올해 사랑받은 콘텐츠에서 관계를 소비하는 현상을 다루는 카드뉴스 표지",
+      "file": "cards/01.jpg"
+    },
+    {
+      "sequence": 2,
+      "kind": "hook",
+      "title": "AI 시대에 사랑받은 건 가장 인간적인 콘텐츠였다",
+      "body": "누구나 콘텐츠를 만들 수 있는 시대인데\n올해는 머니그라피의 허간민, 리센느의 안원잘부,\n용쥬르이용주의 선민이네 급습이 사랑받았어요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "허간민, 안원잘부, 선민이네 급습 등 올해 사랑받은 인간적인 콘텐츠",
+      "file": "cards/02.jpg"
+    },
+    {
+      "sequence": 3,
+      "kind": "example",
+      "title": "이야기만큼 함께 있는 모습이 좋았다",
+      "body": "허간민은 세 사람이 함께 이야기하는 모습이 매력이에요.\n안원잘부는 무대보다 함께 밥 먹고 장난치는 모습에 열광했고\n선민이네 급습은 대학 시절과 친구들을 떠올리게 했어요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "세 콘텐츠에서 사람들이 좋아한 함께하는 모습",
+      "file": "cards/03.jpg"
+    },
+    {
+      "sequence": 4,
+      "kind": "question",
+      "title": "우리가 그리워하는 건 콘텐츠일까, 사람일까?",
+      "body": "응답자의 68%가 가장 행복했던 시기로 18세 이전을 꼽았어요.\n현재가 가장 행복하다는 답은 13%였어요.\n(칸타, 한국 포함 13개국 소비자 조사)",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "칸타 조사에서 가장 행복했던 시기로 18세 이전을 꼽은 비율",
+      "file": "cards/04.jpg"
+    },
+    {
+      "sequence": 5,
+      "kind": "evidence",
+      "title": "연결 수단은 많은데 연결감은 부족하다",
+      "body": "피앰아이 조사에서 30대의 50.8%, 40대의 42.8%가\n일주일에 한 번 이상 외로움을 느낀다고 답했어요.\n허간민의 대화에 끼고 싶은 마음도 비슷한 욕구일지 몰라요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "30대와 40대가 일주일에 한 번 이상 외로움을 느끼는 비율",
+      "file": "cards/05.jpg"
+    },
+    {
+      "sequence": 6,
+      "kind": "context",
+      "title": "소음이 아니라 공명을 만든다",
+      "body": "이노레드 CHANGE2027의 주제는 '소음과 공명'이었어요.\n일시적인 반응을 넘어 사람과 사람을 연결하고\n시간이 갈수록 쌓이는 공명을 만들라는 이야기예요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "이노레드 CHANGE2027의 소음과 공명 주제",
+      "file": "cards/06.jpg"
+    },
+    {
+      "sequence": 7,
+      "kind": "interpretation",
+      "title": "공명은 상대의 주파수를 알아야 생긴다",
+      "body": "외부의 진동이 물체의 고유한 진동수와 맞을 때 공명이 일어나요.\n얼마나 큰 소리를 낼지보다\n상대가 어떤 주파수를 가졌는지가 먼저예요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "공명의 원리와 소비자의 주파수를 먼저 알아야 하는 이유",
+      "file": "cards/07.jpg"
+    },
+    {
+      "sequence": 8,
+      "kind": "application",
+      "title": "형식을 따라 하기 전에 이유를 묻는다",
+      "body": "인간적인 콘텐츠가 사랑받았다고 투박하게 만드는 게 답은 아니에요.\n소비자가 왜 그런 콘텐츠를 원했는지 먼저 고민해요.\n소비자가 들어가고 싶은 관계도 함께 그려봐요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "성공한 콘텐츠의 형식 대신 소비자가 원한 이유를 먼저 살피라는 제안",
+      "file": "cards/08.jpg"
+    },
+    {
+      "sequence": 9,
+      "kind": "conclusion",
+      "title": "오늘 해볼 한 가지: 소비자의 주파수를 적어보세요",
+      "body": "우리 소비자는 어떤 관계를 그리워하고 있을까요?\n우리 브랜드는 어떤 소리를 내고 있나요?\n그 소리가 그 주파수와 맞닿아 있는지 점검해보세요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "소비자의 주파수와 브랜드의 소리를 점검하는 질문",
+      "file": "cards/09.jpg"
+    },
+    {
+      "sequence": 10,
+      "kind": "cta",
+      "title": "연말 콘텐츠 기획 회의 전에 보내고 저장하세요",
+      "body": "콘텐츠의 풍요와 관계의 빈곤 이야기는\nbruceheo.com 에서 전문으로 볼 수 있어요.",
+      "imageUrl": null,
+      "sourceImageIndex": null,
+      "altText": "공유와 저장을 권하고 bruceheo.com 에서 전문을 안내하는 마무리 카드",
+      "file": "cards/10.jpg"
+    }
+  ],
+  "linkedin": {
+    "body": "[콘텐츠의 풍요, 관계의 빈곤]\n\n\"사람들은 왜 관계를 소비할까?\"\n\n지난 글에서 2026년 인상 깊었던 광고 캠페인을 정리했고, 이번에는 올해 인상 깊었던 콘텐츠를 돌아봤습니다. AI의 발전으로 누구나 콘텐츠를 만들 수 있는 시대인데도 올해 사랑받은 콘텐츠 중에는 지극히 인간적인 것들이 많았습니다. 머니그라피의 허간민, 리센느의 안원잘부, 용쥬르이용주의 선민이네 급습이 대표적입니다.\n\n1. 콘텐츠가 아니라 관계를 소비한다\n\n허간민은 취향을 이야기하는 콘텐츠지만 사람들은 세 사람이 함께 이야기하는 모습을 좋아합니다. 안원잘부는 잘 만든 무대가 아니라 멤버들이 함께 밥을 먹고 장난치는 모습에 열광했고, 그 인기가 리센느 음원 역주행으로까지 이어졌습니다. 선민이네 급습은 친구 집에 찾아가 몰래 고기를 구워 먹는 콘텐츠인데도 사람들은 자신의 대학 시절과 친구들을 떠올렸습니다.\n\n2. 우리가 그리워하는 것\n\n칸타가 한국을 포함한 13개국 소비자를 조사한 결과 응답자의 68%가 가장 행복했던 시기로 18세 이전을 꼽았고, 현재가 가장 행복하다는 답은 13%에 그쳤습니다. 피앰아이 조사에서는 30대의 50.8%, 40대의 42.8%가 일주일에 한 번 이상 외로움을 느낀다고 답했습니다. 우리가 그리워하는 것이 그 시절의 콘텐츠인지, 그 콘텐츠를 함께 즐긴 사람들인지 되묻게 됩니다. 콘텐츠는 풍요로워졌지만 관계는 빈곤해진 시대에, 사람들이 콘텐츠에서 얻고 싶은 것은 사회적 연결감일지도 모릅니다.\n\n3. 소음이 아닌 공명\n\n이노레드의 연례 컨퍼런스 CHANGE2027의 주제는 '소음과 공명'이었습니다. 공명은 외부의 진동이 물체의 고유한 진동수와 일치할 때 더 큰 진동이 생기는 현상입니다. 에이전시 마케터로서 흥미로웠던 건, 공명을 만들려면 우리가 얼마나 큰 소리를 낼 수 있는지보다 상대가 어떤 주파수를 가졌는지를 먼저 알아야 한다는 점입니다.\n\nAI로 콘텐츠를 만드는 일은 쉬워졌지만 어떤 콘텐츠를 만들어야 하는지 판단하는 일은 오히려 어려워졌습니다. 인간적인 콘텐츠가 사랑받았다고 브랜드 콘텐츠를 투박하게 만드는 것이 정답은 아니고, 형식을 따라 하기 전에 소비자가 왜 그런 콘텐츠를 원했는지 고민해야 합니다.\n\n지금까지 브랜드는 소비자에게 어떤 이야기를 전할지 고민해 왔습니다. 이제는 소비자가 어떤 관계 속에 들어가고 싶어 하는지도 고민해야 하지 않을까요?\n\n#콘텐츠마케팅 #허간민 #안원잘부 #선민이네급습 #공명 #사회적연결감 #에이전시마케터 #브루스매거진",
+    "firstComment": "콘텐츠의 풍요, 관계의 빈곤. 전체 글은 여기서 읽을 수 있어요: https://brunch.co.kr/@heoboram/234"
+  },
+  "instagram": {
+    "caption": "🫂 올해 사랑받은 콘텐츠는 왜 이렇게 인간적이었을까요?\n\n머니그라피의 허간민, 리센느의 안원잘부, 용쥬르이용주의 선민이네 급습이에요. 사람들은 콘텐츠 자체보다 그 안의 관계, 함께 이야기하고 밥 먹고 장난치는 모습에 열광했어요.\n\n📌 칸타 조사에서 응답자의 68%가 가장 행복했던 시기로 18세 이전을 꼽았고, 현재가 가장 행복하다는 답은 13%였어요. 피앰아이 조사에서는 30대의 50.8%, 40대의 42.8%가 일주일에 한 번 이상 외로움을 느낀다고 해요. 사람들이 콘텐츠에서 얻고 싶은 건 연결감일지 몰라요.\n\n이노레드 CHANGE2027의 주제는 '소음과 공명'이었어요. 공명은 얼마나 큰 소리를 내느냐가 아니라 상대의 주파수를 아는 데서 시작해요. 브랜드도 하고 싶은 소리보다 소비자 마음속에 이미 있는 주파수를 먼저 봐야 해요.\n\n💬 우리 소비자는 어떤 관계 속에 들어가고 싶어 할까요?\n\n🔍 콘텐츠의 풍요와 관계의 빈곤을 풀어쓴 전문은 bruceheo.com 에서 볼 수 있어요.\n\n연말 콘텐츠 기획 회의 앞둔 동료에게 보내고, 회의 전에 저장해 두세요.\n\n#브루스매거진 #허간민 #안원잘부 #선민이네급습 #공명",
+    "account": "bruce.insight",
+    "collaboratorOrTag": "heo.boram"
+  },
+  "schedule": {
+    "approvedAt": null,
+    "scheduledAt": null,
+    "publishedAt": null
+  },
+  "publishing": {
+    "linkedin": {
+      "status": "pending",
+      "postId": null,
+      "commentId": null,
+      "error": null
+    },
+    "instagram": {
+      "status": "manual_source_ready",
+      "mediaId": null,
+      "error": null
+    }
+  },
+  "generatedAt": "2026-12-07T04:49:49.908Z",
+  "generator": {
+    "model": "claude-routine",
+    "renderer": "bruce-insight-html-css-v1"
+  }
+}
