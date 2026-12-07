@@ -462,6 +462,10 @@
     "233": {
       "category": "brand",
       "auto": true
+    },
+    "234": {
+      "category": "culture",
+      "auto": true
     }
   }
 }
