@@ -1,0 +1,23 @@
+{
+  "brunch": true,
+  "items": [
+    {
+      "id": "A001",
+      "kind": "article",
+      "url": "https://mobile.newsis.com/view/NISX20261202_0003891657",
+      "source": "뉴시스 (2026-12-02)",
+      "scenes": [
+        "S012"
+      ]
+    },
+    {
+      "id": "A002",
+      "kind": "article",
+      "url": "https://www.wikitree.co.kr/articles/1158323",
+      "source": "위키트리",
+      "scenes": [
+        "S023"
+      ]
+    }
+  ]
+}

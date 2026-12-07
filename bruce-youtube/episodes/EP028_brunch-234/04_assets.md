@@ -1,0 +1,21 @@
+# 04 Assets — EP028
+
+```text
+ASSET ID: A001
+SCENE: S012
+NEEDED MATERIAL: 리센느 역주행·유튜브 연말 결산 기사
+BRAND: 리센느
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 거제 야호 리센느 역주행 유튜브 연말 결산
+EXPECTED SOURCE: 뉴시스
+PRIORITY: HIGH
+
+ASSET ID: A002
+SCENE: S023
+NEEDED MATERIAL: 성인 외로움 조사 기사
+BRAND: 피앰아이
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 성인 일주일에 한 번 이상 외로움
+EXPECTED SOURCE: 위키트리
+PRIORITY: MEDIUM
+```
