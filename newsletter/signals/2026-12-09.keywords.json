@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T10:58:52.372Z",
+  "window": {
+    "startDate": "2026-11-11",
+    "endDate": "2026-12-08"
+  },
+  "source": "네이버 데이터랩 검색어 트렌드 · API HUB",
+  "note": "recent7 은 같은 batch(최대 5개) 안에서만 비교한다. rise = 최근 7일 평균 ÷ 그 전 21일 평균(null = 그 전엔 검색 없음). 본문에는 '네이버 검색 관심도(데이터랩)'로 출처를 적는다.",
+  "results": [
+    {
+      "keyword": "배민영수증 프로젝트",
+      "batch": 1,
+      "recent7": 0,
+      "rise": 0,
+      "peak": null
+    },
+    {
+      "keyword": "배민 영수증",
+      "batch": 1,
+      "recent7": 9,
+      "rise": 1.14,
+      "peak": "2026-11-26"
+    },
+    {
+      "keyword": "부장 페르소나",
+      "batch": 1,
+      "recent7": 3.2,
+      "rise": 0.75,
+      "peak": "2026-11-11"
+    },
+    {
+      "keyword": "신한금융 AI 에이전트",
+      "batch": 1,
+      "recent7": 0,
+      "rise": 0,
+      "peak": null
+    },
+    {
+      "keyword": "GEO",
+      "batch": 1,
+      "recent7": 72.3,
+      "rise": 1.02,
+      "peak": "2026-11-26"
+    },
+    {
+      "keyword": "AI 쇼핑",
+      "batch": 2,
+      "recent7": 8.5,
+      "rise": 1.65,
+      "peak": "2026-12-04"
+    },
+    {
+      "keyword": "옥외광고",
+      "batch": 2,
+      "recent7": 52.9,
+      "rise": 0.85,
+      "peak": "2026-12-01"
+    }
+  ]
+}
