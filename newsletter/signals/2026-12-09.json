@@ -1,18 +1,77 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-08T10:54:53.958Z",
+  "generated_at": "2026-12-08T21:16:44.179Z",
   "window": {
-    "since": "2026-11-28",
-    "until": "2026-12-08"
+    "since": "2026-11-29",
+    "until": "2026-12-09"
   },
   "source": "네이버 검색 API(뉴스·블로그) + 데이터랩 검색어 트렌드 · API HUB",
   "note": "국내 사례 후보일 뿐이다. 채택 전에 원문을 열어 날짜·주체·숫자를 확인한다(content/routine_trend_newsletter_prompt.md).",
   "stats": {
     "api_calls": 68,
-    "articles": 1793,
+    "articles": 1803,
     "candidates": 40
   },
   "candidates": [
+    {
+      "keyword": "대한민국광고대상",
+      "title": "삼양식품, 올 '대한민국광고대상'서 PR부문 대상 수상",
+      "description": "PR부문 대상을 수상한 삼양식품 '라면의 귀환, 삼양1963' 캠페인. 삼양식품이 '라면의 귀환, 삼양1963... 특히 정승제가 출연한 광고는 유튜브 채널에서 조회수 4300만회를 돌파했다. 오프라인에서는 서울 성수동에서 김이...",
+      "field": "브랜드 캠페인",
+      "published": "2026-12-06",
+      "within7": true,
+      "outlets": [
+        "newsbrite.net",
+        "news2day.co.kr",
+        "segyebiz.com",
+        "thebigdata.co.kr",
+        "swtvnews.com",
+        "metroseoul.co.kr",
+        "wsobi.com",
+        "cstimes.com",
+        "eroun.net",
+        "biz.heraldcorp.com"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "4300만회",
+        "536만 회",
+        "9000건",
+        "18,776명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "newsbrite.net",
+          "date": "2026-12-06",
+          "url": "http://www.newsbrite.net/news/articleView.html?idxno=201953"
+        },
+        {
+          "outlet": "news2day.co.kr",
+          "date": "2026-12-04",
+          "url": "https://www.news2day.co.kr/article/20261204500087"
+        },
+        {
+          "outlet": "segyebiz.com",
+          "date": "2026-12-03",
+          "url": "http://www.segyebiz.com/newsView/20261203515356?OutUrl=naver"
+        },
+        {
+          "outlet": "thebigdata.co.kr",
+          "date": "2026-12-02",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612021730175913d0a8833aad_23"
+        },
+        {
+          "outlet": "swtvnews.com",
+          "date": "2026-12-02",
+          "url": "https://www.swtvnews.com/news/newsview.php?ncode=1065600125175435"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 3.37,
+      "score": 26.9
+    },
     {
       "keyword": "2026 대한민국광고대상",
       "title": "아픔을 브랜드 자산으로…삼양식품, '2026 대한민국광고대상' PR 부문 대...",
@@ -78,67 +137,8 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 3.1,
-      "score": 27.6
-    },
-    {
-      "keyword": "대한민국광고대상",
-      "title": "삼양식품, 올 '대한민국광고대상'서 PR부문 대상 수상",
-      "description": "PR부문 대상을 수상한 삼양식품 '라면의 귀환, 삼양1963' 캠페인. 삼양식품이 '라면의 귀환, 삼양1963... 특히 정승제가 출연한 광고는 유튜브 채널에서 조회수 4300만회를 돌파했다. 오프라인에서는 서울 성수동에서 김이...",
-      "field": "브랜드 캠페인",
-      "published": "2026-12-06",
-      "within7": true,
-      "outlets": [
-        "newsbrite.net",
-        "news2day.co.kr",
-        "segyebiz.com",
-        "thebigdata.co.kr",
-        "swtvnews.com",
-        "metroseoul.co.kr",
-        "wsobi.com",
-        "cstimes.com",
-        "eroun.net",
-        "biz.heraldcorp.com"
-      ],
-      "signals": [
-        "조회수",
-        "돌파",
-        "4300만회",
-        "536만 회",
-        "9000건",
-        "18,776명"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "newsbrite.net",
-          "date": "2026-12-06",
-          "url": "http://www.newsbrite.net/news/articleView.html?idxno=201953"
-        },
-        {
-          "outlet": "news2day.co.kr",
-          "date": "2026-12-04",
-          "url": "https://www.news2day.co.kr/article/20261204500087"
-        },
-        {
-          "outlet": "segyebiz.com",
-          "date": "2026-12-03",
-          "url": "http://www.segyebiz.com/newsView/20261203515356?OutUrl=naver"
-        },
-        {
-          "outlet": "thebigdata.co.kr",
-          "date": "2026-12-02",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202612021730175913d0a8833aad_23"
-        },
-        {
-          "outlet": "swtvnews.com",
-          "date": "2026-12-02",
-          "url": "https://www.swtvnews.com/news/newsview.php?ncode=1065600125175435"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 5.78,
-      "score": 27.5
+      "searchRise": 1.44,
+      "score": 24.5
     },
     {
       "keyword": "CJ제일제당",
@@ -204,7 +204,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.89,
+      "searchRise": 0.93,
       "score": 24.5
     },
     {
@@ -216,7 +216,6 @@
       "within7": true,
       "outlets": [
         "upkoreanews.kr",
-        "amnews.co.kr",
         "newslock.co.kr",
         "imwood.co.kr",
         "thepublic.kr",
@@ -246,11 +245,6 @@
           "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101559"
         },
         {
-          "outlet": "amnews.co.kr",
-          "date": "2026-12-07",
-          "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76015"
-        },
-        {
           "outlet": "newslock.co.kr",
           "date": "2026-12-04",
           "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141825"
@@ -264,10 +258,15 @@
           "outlet": "thepublic.kr",
           "date": "2026-12-04",
           "url": "https://www.thepublic.kr/news/articleView.html?idxno=329804"
+        },
+        {
+          "outlet": "handmk.com",
+          "date": "2026-12-04",
+          "url": "https://www.handmk.com/news/articleView.html?idxno=45762"
         }
       ],
       "blog7": 100,
-      "searchRise": 1.08,
+      "searchRise": 1.11,
       "score": 23.5
     },
     {
@@ -326,64 +325,8 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.96,
+      "searchRise": 0.92,
       "score": 23.3
-    },
-    {
-      "keyword": "와이즈버즈",
-      "title": "와이즈버즈, 메타 AI 파트너 합류",
-      "description": "마케팅 활동은 광고주와 광고대행사, 콘텐츠 제작자 등 AI 영상 제작 수요가 예상되는 고객군을 중심으로 전개할 예정이다. 와이즈버즈는 이번 파트너 합류로 기존 광고 사업에 더해 드림 렌더의 국내 확산에 참여하는...",
-      "field": "일하는 법",
-      "published": "2026-12-03",
-      "within7": true,
-      "outlets": [
-        "hansbiz.co.kr",
-        "joongangenews.com",
-        "widedaily.com",
-        "thebell.co.kr",
-        "magazine.hankyung.com",
-        "seoul.co.kr",
-        "donga.com",
-        "digitalchosun.dizzo.com",
-        "dt.co.kr"
-      ],
-      "signals": [
-        "2개",
-        "335억 원",
-        "18개",
-        "9개"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "hansbiz.co.kr",
-          "date": "2026-12-03",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889955"
-        },
-        {
-          "outlet": "joongangenews.com",
-          "date": "2026-12-03",
-          "url": "https://www.joongangenews.com/news/articleView.html?idxno=568398"
-        },
-        {
-          "outlet": "widedaily.com",
-          "date": "2026-12-03",
-          "url": "https://www.widedaily.com/news/articleView.html?idxno=305416"
-        },
-        {
-          "outlet": "thebell.co.kr",
-          "date": "2026-12-03",
-          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612030926533480106759"
-        },
-        {
-          "outlet": "magazine.hankyung.com",
-          "date": "2026-12-01",
-          "url": "https://magazine.hankyung.com/money/article/202612011324c"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 2.29,
-      "score": 22.6
     },
     {
       "keyword": "W컨셉",
@@ -448,6 +391,62 @@
       "score": 22.5
     },
     {
+      "keyword": "와이즈버즈",
+      "title": "와이즈버즈, 메타 AI 파트너 합류",
+      "description": "마케팅 활동은 광고주와 광고대행사, 콘텐츠 제작자 등 AI 영상 제작 수요가 예상되는 고객군을 중심으로 전개할 예정이다. 와이즈버즈는 이번 파트너 합류로 기존 광고 사업에 더해 드림 렌더의 국내 확산에 참여하는...",
+      "field": "일하는 법",
+      "published": "2026-12-03",
+      "within7": true,
+      "outlets": [
+        "hansbiz.co.kr",
+        "joongangenews.com",
+        "widedaily.com",
+        "thebell.co.kr",
+        "magazine.hankyung.com",
+        "seoul.co.kr",
+        "donga.com",
+        "digitalchosun.dizzo.com",
+        "dt.co.kr"
+      ],
+      "signals": [
+        "2개",
+        "335억 원",
+        "18개",
+        "9개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-12-03",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889955"
+        },
+        {
+          "outlet": "joongangenews.com",
+          "date": "2026-12-03",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=568398"
+        },
+        {
+          "outlet": "widedaily.com",
+          "date": "2026-12-03",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305416"
+        },
+        {
+          "outlet": "thebell.co.kr",
+          "date": "2026-12-03",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612030926533480106759"
+        },
+        {
+          "outlet": "magazine.hankyung.com",
+          "date": "2026-12-01",
+          "url": "https://magazine.hankyung.com/money/article/202612011324c"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 2.13,
+      "score": 22.4
+    },
+    {
       "keyword": "시몬스",
       "title": "시몬스, 대한민국광고대상 2관왕…브랜드 캠페인 은상·ESG 동상",
       "description": "시몬스가 '2026 대한민국광고대상'에서 브랜드 캠페인 '라이프 이즈 컴포트'로 은상, ESG 프로젝트... 시몬스는 필름 크래프트 부문에서 시네마토그래피 분야 은상, 애니메이션 분야 동상을 받았다. 은상을 받은 라이프...",
@@ -502,8 +501,63 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.08,
+      "searchRise": 1.11,
       "score": 22.3
+    },
+    {
+      "keyword": "닷츠",
+      "title": "오픈AI, 성수동에 챗GPT 팝업 연다…AI 에이전트 '닷츠' 접점 확대",
+      "description": "오픈AI는 17일부터 20일까지 서울 성수동 쎈느에서 챗GPT 팝업스토어 '닷생본부'를 운영한다고 7일 밝혔다. 닷생본부는 방문객이 닷츠를 활용해 새해 목표를 세우고 운동·취미 계획을 수립하는 등 AI 에이전트 활용을...",
+      "field": "소비자",
+      "published": "2026-12-07",
+      "within7": true,
+      "outlets": [
+        "etnews.com",
+        "kpinews.kr",
+        "kr.aving.net",
+        "ditoday.com",
+        "biz.chosun.com",
+        "ppss.kr",
+        "news1.kr",
+        "zdnet.co.kr",
+        "munhwa.com",
+        "chosun.com"
+      ],
+      "signals": [
+        "40%",
+        "8개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "etnews.com",
+          "date": "2026-12-07",
+          "url": "https://www.etnews.com/20261207000434"
+        },
+        {
+          "outlet": "kpinews.kr",
+          "date": "2026-12-07",
+          "url": "https://www.kpinews.kr/newsView/1065597264767744"
+        },
+        {
+          "outlet": "kr.aving.net",
+          "date": "2026-12-07",
+          "url": "https://kr.aving.net/news/articleView.html?idxno=1817882"
+        },
+        {
+          "outlet": "ditoday.com",
+          "date": "2026-12-07",
+          "url": "https://ditoday.com/%ec%98%a4%ed%94%88ai-%ec%84%b1%ec%88%98%eb%8f%99%ec%84%9c-%eb%8b%b7%ec%b8%a0-%ec%b2%b4%ed%97%98-%ed%8c%9d%ec%97%85-%ec%97%b0%eb%8b%a4/"
+        },
+        {
+          "outlet": "biz.chosun.com",
+          "date": "2026-12-07",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/07/AJ6RW6N2TFD5BAPQBUHQ5SGI2U/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 2.16,
+      "score": 22.2
     },
     {
       "keyword": "이노션",
@@ -559,8 +613,8 @@
           "url": "https://www.etoday.co.kr/news/view/2657986"
         }
       ],
-      "blog7": 100,
-      "searchRise": 1.04,
+      "blog7": 95,
+      "searchRise": 0.93,
       "score": 22.1
     },
     {
@@ -618,7 +672,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1,
+      "searchRise": 1.01,
       "score": 21.5
     },
     {
@@ -677,7 +731,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.03,
+      "searchRise": 1.07,
       "score": 21.5
     },
     {
@@ -735,7 +789,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.96,
+      "searchRise": 0.87,
       "score": 21.5
     },
     {
@@ -794,8 +848,8 @@
           "url": "http://www.finomy.com/news/articleView.html?idxno=268937"
         }
       ],
-      "blog7": 94,
-      "searchRise": 1.38,
+      "blog7": 76,
+      "searchRise": 1.4,
       "score": 21.5
     },
     {
@@ -862,7 +916,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.77,
+      "searchRise": 0.71,
       "score": 20
     },
     {
@@ -918,8 +972,65 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.04,
+      "searchRise": 1.01,
       "score": 19.9
+    },
+    {
+      "keyword": "다이소몰",
+      "title": "다이소몰, 상품 리뷰 1년 새 8배로 늘어…올해 인기 상품 공개",
+      "description": "아성다이소는 오는 18일까지 올해 고객들의 쇼핑 데이터를 바탕으로 인기 상품과 소비 트렌드를 소개하는... 올해 가장 인기 있는 키워드로는 '파우치'가 선정됐으며 가성비 높은 상품을 의미하는 '국민득템'과...",
+      "field": "소비자",
+      "published": "2026-12-07",
+      "within7": true,
+      "outlets": [
+        "thefirstmedia.net",
+        "catchnews.kr",
+        "socialvalue.kr",
+        "newsmap.co.kr",
+        "ilyoseoul.co.kr",
+        "m-i.kr"
+      ],
+      "signals": [
+        "오픈런",
+        "조회수",
+        "급증",
+        "화제",
+        "8배",
+        "129만건",
+        "123만건",
+        "992만건"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-07",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215763"
+        },
+        {
+          "outlet": "catchnews.kr",
+          "date": "2026-12-07",
+          "url": "https://www.catchnews.kr/news/articleView.html?idxno=131308"
+        },
+        {
+          "outlet": "socialvalue.kr",
+          "date": "2026-12-07",
+          "url": "https://www.socialvalue.kr/news/view/1065588921232814"
+        },
+        {
+          "outlet": "newsmap.co.kr",
+          "date": "2026-12-07",
+          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6362"
+        },
+        {
+          "outlet": "ilyoseoul.co.kr",
+          "date": "2026-12-07",
+          "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526095"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.98,
+      "score": 19.7
     },
     {
       "keyword": "배민영수증 프로젝트",
@@ -974,7 +1085,7 @@
           "url": "https://www.seoultimes.news/news/article.html?no=2000103175"
         }
       ],
-      "blog7": 7,
+      "blog7": 8,
       "searchRise": 0,
       "score": 19.4
     },
@@ -1031,117 +1142,8 @@
         }
       ],
       "blog7": 3,
-      "searchRise": 1.68,
+      "searchRise": 1.62,
       "score": 19.1
-    },
-    {
-      "keyword": "노원구",
-      "title": "노원구, 서울 아레나 개관 대비 TF 가동",
-      "description": "지역 맛집과 연계한 푸드코트와 야외 음식문화공간, 지역 상권 및 청년창업과 연계한 팝업스토어, S-DBC 홍보·전시공간 등도 구상하고 있습니다. 아울러 방문객의 교통 편의를 높이기 위해 승용차와 대형버스를 수용할 수...",
-      "field": "소비자",
-      "published": "2026-12-08",
-      "within7": true,
-      "outlets": [
-        "news.skbroadband.com",
-        "biz.heraldcorp.com",
-        "gukjenews.com",
-        "shinailbo.co.kr",
-        "newsis.com",
-        "hg-times.com",
-        "cnbizm.com",
-        "jeonmae.co.kr",
-        "edaily.co.kr"
-      ],
-      "signals": [
-        "6개",
-        "16개"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "news.skbroadband.com",
-          "date": "2026-12-08",
-          "url": "https://news.skbroadband.com/news/articleView.html?idxno=245387"
-        },
-        {
-          "outlet": "biz.heraldcorp.com",
-          "date": "2026-12-08",
-          "url": "https://biz.heraldcorp.com/article/10962948?ref=naver"
-        },
-        {
-          "outlet": "gukjenews.com",
-          "date": "2026-12-08",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775275"
-        },
-        {
-          "outlet": "shinailbo.co.kr",
-          "date": "2026-12-08",
-          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092620"
-        },
-        {
-          "outlet": "newsis.com",
-          "date": "2026-12-08",
-          "url": "https://www.newsis.com/view/NISX20261208_0003900147"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 1.01,
-      "score": 18.8
-    },
-    {
-      "keyword": "SK텔레콤",
-      "title": "SK텔레콤, AI 데이터센터에 국산 NPU 서버 도입…한국의경영대상 CX 부문...",
-      "description": "매장 접근성이 낮고 고령층 비중이 높은 지역을 중심으로 통신·AI 서비스 상담과 금융사기 예방 안내, 휴대폰 점검 등을 지원하고 있다. 마케팅·상품·유통·인프라·고객센터·보안 조직이 참여하는 워킹그룹도...",
-      "field": "일하는 법",
-      "published": "2026-12-08",
-      "within7": true,
-      "outlets": [
-        "dailypop.kr",
-        "thefirstmedia.net",
-        "hansbiz.co.kr",
-        "fnnews.com",
-        "newsdream.kr",
-        "edaily.co.kr"
-      ],
-      "signals": [
-        "조회수",
-        "돌파",
-        "8776명",
-        "200만회",
-        "200만 회",
-        "229만회"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "dailypop.kr",
-          "date": "2026-12-08",
-          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105534"
-        },
-        {
-          "outlet": "thefirstmedia.net",
-          "date": "2026-12-02",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215369"
-        },
-        {
-          "outlet": "hansbiz.co.kr",
-          "date": "2026-12-02",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889417"
-        },
-        {
-          "outlet": "fnnews.com",
-          "date": "2026-12-02",
-          "url": "https://www.fnnews.com/news/202612020853059274"
-        },
-        {
-          "outlet": "newsdream.kr",
-          "date": "2026-12-02",
-          "url": "http://www.newsdream.kr/news/articleView.html?idxno=123453"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 0.97,
-      "score": 18.7
     },
     {
       "keyword": "B tv 핫딜",
@@ -1194,9 +1196,62 @@
           "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215186"
         }
       ],
-      "blog7": 12,
+      "blog7": 8,
       "searchRise": 0,
-      "score": 16.5
+      "score": 16.3
+    },
+    {
+      "keyword": "SK텔레콤",
+      "title": "SK텔레콤, AI 데이터센터에 국산 NPU 서버 도입…한국의경영대상 CX 부문...",
+      "description": "매장 접근성이 낮고 고령층 비중이 높은 지역을 중심으로 통신·AI 서비스 상담과 금융사기 예방 안내, 휴대폰 점검 등을 지원하고 있다. 마케팅·상품·유통·인프라·고객센터·보안 조직이 참여하는 워킹그룹도...",
+      "field": "일하는 법",
+      "published": "2026-12-08",
+      "within7": true,
+      "outlets": [
+        "dailypop.kr",
+        "thefirstmedia.net",
+        "hansbiz.co.kr",
+        "fnnews.com",
+        "newsdream.kr",
+        "edaily.co.kr"
+      ],
+      "signals": [
+        "조회수",
+        "돌파",
+        "8776명",
+        "200만회",
+        "200만 회",
+        "229만회"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "dailypop.kr",
+          "date": "2026-12-08",
+          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105534"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-02",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215369"
+        },
+        {
+          "outlet": "hansbiz.co.kr",
+          "date": "2026-12-02",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889417"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-12-02",
+          "url": "https://www.fnnews.com/news/202612020853059274"
+        },
+        {
+          "outlet": "newsdream.kr",
+          "date": "2026-12-02",
+          "url": "http://www.newsdream.kr/news/articleView.html?idxno=123453"
+        }
+      ],
+      "score": 15.7
     },
     {
       "keyword": "피클",
@@ -1300,60 +1355,6 @@
           "outlet": "newsis.com",
           "date": "2026-12-07",
           "url": "https://www.newsis.com/view/NISX20261207_0003898373"
-        }
-      ],
-      "score": 15.5
-    },
-    {
-      "keyword": "다이소몰",
-      "title": "다이소몰, 리뷰8배 늘어난 올해 인기상품 모아 판매 끌어올린다",
-      "description": "커뮤니티에서 화제를 모았다. 이 제품은 가장 많은 고객이 조회한 상품에 주는 '시선 집중상'도 받아... 상품 입고를 기다렸다 사는 오픈런은 129만건이었다. 구매 후기는 지난해 123만건에서 올해 992만건으로 약 8배...",
-      "field": "소비자",
-      "published": "2026-12-07",
-      "within7": true,
-      "outlets": [
-        "catchnews.kr",
-        "socialvalue.kr",
-        "newsmap.co.kr",
-        "ilyoseoul.co.kr",
-        "m-i.kr"
-      ],
-      "signals": [
-        "오픈런",
-        "조회수",
-        "급증",
-        "화제",
-        "8배",
-        "129만건",
-        "123만건",
-        "992만건"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "catchnews.kr",
-          "date": "2026-12-07",
-          "url": "https://www.catchnews.kr/news/articleView.html?idxno=131308"
-        },
-        {
-          "outlet": "socialvalue.kr",
-          "date": "2026-12-07",
-          "url": "https://www.socialvalue.kr/news/view/1065588921232814"
-        },
-        {
-          "outlet": "newsmap.co.kr",
-          "date": "2026-12-07",
-          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6362"
-        },
-        {
-          "outlet": "ilyoseoul.co.kr",
-          "date": "2026-12-07",
-          "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526095"
-        },
-        {
-          "outlet": "m-i.kr",
-          "date": "2026-12-07",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2027675"
         }
       ],
       "score": 15.5
@@ -1468,6 +1469,57 @@
         }
       ],
       "score": 15.5
+    },
+    {
+      "keyword": "노원구",
+      "title": "노원구, 서울 아레나 개관 대비 TF 가동",
+      "description": "지역 맛집과 연계한 푸드코트와 야외 음식문화공간, 지역 상권 및 청년창업과 연계한 팝업스토어, S-DBC 홍보·전시공간 등도 구상하고 있습니다. 아울러 방문객의 교통 편의를 높이기 위해 승용차와 대형버스를 수용할 수...",
+      "field": "소비자",
+      "published": "2026-12-08",
+      "within7": true,
+      "outlets": [
+        "news.skbroadband.com",
+        "biz.heraldcorp.com",
+        "gukjenews.com",
+        "shinailbo.co.kr",
+        "newsis.com",
+        "hg-times.com",
+        "cnbizm.com",
+        "jeonmae.co.kr"
+      ],
+      "signals": [
+        "6개",
+        "16개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "news.skbroadband.com",
+          "date": "2026-12-08",
+          "url": "https://news.skbroadband.com/news/articleView.html?idxno=245387"
+        },
+        {
+          "outlet": "biz.heraldcorp.com",
+          "date": "2026-12-08",
+          "url": "https://biz.heraldcorp.com/article/10962948?ref=naver"
+        },
+        {
+          "outlet": "gukjenews.com",
+          "date": "2026-12-08",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775275"
+        },
+        {
+          "outlet": "shinailbo.co.kr",
+          "date": "2026-12-08",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092620"
+        },
+        {
+          "outlet": "newsis.com",
+          "date": "2026-12-08",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900147"
+        }
+      ],
+      "score": 14.6
     },
     {
       "keyword": "우지라면",
@@ -1609,57 +1661,6 @@
           "outlet": "m-i.kr",
           "date": "2026-12-07",
           "url": "https://www.m-i.kr/news/articleView.html?idxno=2027616"
-        }
-      ],
-      "score": 14.3
-    },
-    {
-      "keyword": "닷츠",
-      "title": "오픈AI, 성수동에 챗GPT 팝업 연다…AI 에이전트 '닷츠' 접점 확대",
-      "description": "오픈AI는 17일부터 20일까지 서울 성수동 쎈느에서 챗GPT 팝업스토어 '닷생본부'를 운영한다고 7일 밝혔다. 닷생본부는 방문객이 닷츠를 활용해 새해 목표를 세우고 운동·취미 계획을 수립하는 등 AI 에이전트 활용을...",
-      "field": "소비자",
-      "published": "2026-12-07",
-      "within7": true,
-      "outlets": [
-        "etnews.com",
-        "kpinews.kr",
-        "kr.aving.net",
-        "ditoday.com",
-        "biz.chosun.com",
-        "ppss.kr",
-        "news1.kr",
-        "zdnet.co.kr",
-        "chosun.com"
-      ],
-      "signals": [
-        "8개"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "etnews.com",
-          "date": "2026-12-07",
-          "url": "https://www.etnews.com/20261207000434"
-        },
-        {
-          "outlet": "kpinews.kr",
-          "date": "2026-12-07",
-          "url": "https://www.kpinews.kr/newsView/1065597264767744"
-        },
-        {
-          "outlet": "kr.aving.net",
-          "date": "2026-12-07",
-          "url": "https://kr.aving.net/news/articleView.html?idxno=1817882"
-        },
-        {
-          "outlet": "ditoday.com",
-          "date": "2026-12-07",
-          "url": "https://ditoday.com/%ec%98%a4%ed%94%88ai-%ec%84%b1%ec%88%98%eb%8f%99%ec%84%9c-%eb%8b%b7%ec%b8%a0-%ec%b2%b4%ed%97%98-%ed%8c%9d%ec%97%85-%ec%97%b0%eb%8b%a4/"
-        },
-        {
-          "outlet": "biz.chosun.com",
-          "date": "2026-12-07",
-          "url": "https://biz.chosun.com/it-science/ict/2026/12/07/AJ6RW6N2TFD5BAPQBUHQ5SGI2U/?utm_source=naver&utm_medium=original&utm_campaign=biz"
         }
       ],
       "score": 14.3
