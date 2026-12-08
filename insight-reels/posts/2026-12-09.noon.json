@@ -4,7 +4,7 @@
   "type": "carousel",
   "series": "search_report",
   "title": "검색 8.8배 뛴 라면, 누굴 위해 나왔을까?",
-  "status": "render",
+  "status": "scheduled",
   "caption": "🍜 검색량이 8.8배 뛴 라면, 처음엔 일본에서만 팔던 컵라면이었어요. 이번 주 검색 위쪽은 '한 번 통한 걸 다시 꺼낸' 브랜드들이었어요 👉\n\n1️⃣ 삼계탕라면 8.8배 — 일본 수출용 삼계탕사발면이 역직구로 화제가 됐고, 국내 한정 약 50만 개가 모두 소진됐어요. 이번엔 봉지면으로 관광지 약 60개 매장에 먼저 나와요.\n2️⃣ 대한민국광고대상 7.9배 — 삼양식품 '라면의 귀환, 삼양1963'이 PR부문 대상을 받았어요. 정승제 광고는 4,300만 회를 넘었죠.\n3️⃣ 데못죽 3.0배 — 이디야커피와 두 번째 협업이에요. 첫 협업 땐 사흘 만에 세트 10만 개, 온라인 굿즈는 4분 만에 품절됐어요.\n4️⃣ 세븐일레븐 1.2배 — 1~2인 가구용 1만원대 소용량 케이크 등 디저트 5종을 헬로키티·특급호텔과 함께 냈어요.\n5️⃣ 이노션 1.2배 — 광고대상 대상 3개로 2년 연속 최다예요. 스위첸 '위대한 집안일'은 60일 만에 7,000만 회를 넘겼어요.\n\n📌 다섯 중 넷이 '두 번째 판'이었어요. 완전히 새것보다, 한 번 통한 걸 새 자리에 다시 올릴 때 사람들이 찾아봤어요.\n\n💬 내년 우리 팀이 해 볼 건? A 재출시, B 두 번째 협업, C 작게 쪼개기. 알파벳 하나만 남겨 주세요.\n\n검색량은 네이버 데이터랩 최근 7일 ÷ 그 전 기간(11/23~12/7) 기준이고, 사실은 각 기사(11/23~12/6)에서 가져왔어요.\n단종한 상품이나 지난 협업을 다시 꺼낼지 회의할 때, 이 다섯 장부터 보게 저장해 두세요.\n\n#브루스매거진 #삼계탕라면 #대한민국광고대상 #데못죽 #재출시마케팅",
   "sources": [
     "https://www.consumuch.com/news/articleView.html?idxno=79741",
@@ -16,5 +16,30 @@
   "data": {
     "source": "insight-reels/candidates/2026-12-07.json",
     "window": "2026-11-23~2026-12-07"
-  }
+  },
+  "images": [
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/01.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/02.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/03.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/04.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/05.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/06.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/07.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/08.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/09.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-09-noon/cards/10.jpg"
+  ],
+  "images_backup": [
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/01.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/02.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/03.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/04.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/05.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/06.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/07.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/08.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/09.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-09-noon/cards/10.jpg"
+  ],
+  "qa_url": "https://bruceheo.com/insight-reels/media/2026-12-09-noon/preview.html"
 }
