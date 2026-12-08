@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "issue": 4,
+  "title": "광고를 몇 초 만에 만드는 시대, 왜 고객이 남긴 한 줄이 상을 받았을까?",
+  "seo_title": "AI가 카피를 쓰는데 왜 고객의 한 줄이 상을 받았을까 | 트렌드 노트 #4",
+  "seo_description": "배민 영수증 속 요청사항, 반려견이 핥은 광고판, '길모퉁이는 딥페이크할 수 없다'는 옥외광고, AI 답변과 브랜드 사이트가 다를 때, 부장의 판단을 180개 항목으로 옮긴 회사. 국내외 사례를 형식이 아니라 반응의 이유로 읽습니다.",
+  "brands": ["배달의민족(우아한형제들)", "밀크본", "V 에너지(산토리 오세아니아)", "빌럽스", "어도비", "노크 쓰리 타임스", "신한금융그룹", "신한카드", "Hinge", "애플"],
+  "quotes": [
+    {"chapter": 1, "text": "형식은 가져오기 쉽지만, 이유는 가져오기 어렵다."},
+    {"chapter": 16, "text": "후기를 읽다 보면 브랜드가 쓰는 언어와 소비자가 쓰는 언어의 차이가 가장 선명하게 보인다."},
+    {"chapter": 5, "text": "광고가 의심받을수록 누가 말하느냐가 더 중요해진다."},
+    {"chapter": 8, "text": "브랜딩은 없는 것을 있게 만드는 활동이 아니다."},
+    {"chapter": 9, "text": "제품, 광고, 고객 응대, 공간, 콘텐츠가 서로 다른 태도를 보이면 결국 하나의 인상으로 묶이지 않는다."},
+    {"chapter": 27, "text": "AI에게 넘겨야 하는 것은 10년의 기억 전체가 아니다. 그동안 내가 무엇을 보고 어떤 순서로 선택했는지를 보여주는 기준이다."}
+  ],
+  "sources": [
+    "https://www.news1.kr/industry/distribution/6377853",
+    "https://www.the-pr.co.kr/news/articleView.html?idxno=63593",
+    "https://www.brandbrief.co.kr/site/data/html/2026/12/04/2026120450319.html",
+    "https://www.the-pr.co.kr/news/articleView.html?idxno=63632",
+    "https://www.fnnews.com/news/202612061227491153",
+    "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+    "https://www.the-pr.co.kr/news/articleView.html?idxno=63622"
+  ]
+}
