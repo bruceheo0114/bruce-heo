@@ -1,0 +1,14 @@
+{
+  "brunch": true,
+  "items": [
+    {
+      "id": "A001",
+      "kind": "article",
+      "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234309",
+      "source": "MBN (2026-12-03)",
+      "scenes": [
+        "S001"
+      ]
+    }
+  ]
+}

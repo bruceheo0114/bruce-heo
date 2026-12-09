@@ -1,0 +1,12 @@
+# 04 Assets — EP029
+
+```text
+ASSET ID: A001
+SCENE: S001
+NEEDED MATERIAL: '거제 야호' 열풍 거제시 관광 기사
+BRAND: 리센느
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 변광용 거제시장 전 국민이 부르는 거제 야호
+EXPECTED SOURCE: MBN
+PRIORITY: HIGH
+```

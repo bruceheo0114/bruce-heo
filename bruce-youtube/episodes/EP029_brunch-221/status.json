@@ -1,0 +1,90 @@
+{
+  "episode": "EP029",
+  "folder": "EP029_brunch-221",
+  "article": {
+    "id": "221",
+    "url": "https://brunch.co.kr/@heoboram/221",
+    "title": "사람들은 왜 만든 사람을 궁금해할까?",
+    "published_at": "2026-09-10T03:00:00.000Z",
+    "source_file": "source/brunch/221.md",
+    "body_hash": "9274c42f3571a998b3373c4e9c3f5f5d4545f61bdec3b9eefe4d646505e58996"
+  },
+  "status": "APPROVED",
+  "format": "v2",
+  "higgsfield_generation": true,
+  "recommendation": "MAKE_VIDEO",
+  "video_potential": {
+    "NARRATIVE": 8,
+    "CASE STUDY": 8,
+    "VISUAL MATERIAL": 6,
+    "TIMELINESS": 8,
+    "ORIGINAL POV": 8,
+    "30MIN POTENTIAL": 7,
+    "TOTAL": 45,
+    "MAX": 60
+  },
+  "approved_scenes": [
+    "S006",
+    "S015",
+    "S022",
+    "S029"
+  ],
+  "generated": {},
+  "plan": {
+    "runtime_seconds": 302,
+    "runtime": "5:02",
+    "total_scenes": 38,
+    "scenes_by_type": {
+      "REAL": 1,
+      "TYPE": 23,
+      "GRAPHIC": 10,
+      "AI": 4
+    },
+    "seconds_by_type": {
+      "REAL": 9,
+      "TYPE": 167,
+      "GRAPHIC": 92,
+      "AI": 34
+    },
+    "ai_share": 0.113,
+    "ai_scenes": [
+      "S006",
+      "S015",
+      "S022",
+      "S029"
+    ],
+    "estimated_generations": 6,
+    "estimated_credits": 7,
+    "reusable_assets": [],
+    "cost_saving": [
+      "기준 이미지를 먼저 만들고 image-to-video로 움직임만 추가한다.",
+      "같은 장소·분위기 Scene은 같은 reference asset을 재사용한다.",
+      "REAL 자료가 확보되면 해당 AI Scene은 생성하지 않는다.",
+      "승인된 Scene만 생성하고, 결과가 나쁘면 프롬프트를 고친 뒤 한 번만 다시 생성한다."
+    ]
+  },
+  "update": null,
+  "created_at": "2026-12-09T12:14:23.717Z",
+  "updated_at": "2026-12-09T12:15:18.245Z",
+  "history": [
+    {
+      "at": "2026-12-09T12:14:23.717Z",
+      "from": null,
+      "to": "PACKAGE_PENDING",
+      "note": "새 브런치 글"
+    },
+    {
+      "at": "2026-12-09T12:15:15.055Z",
+      "from": "PACKAGE_PENDING",
+      "to": "WAITING_APPROVAL",
+      "note": "영상화 평가 45/60 · MAKE_VIDEO"
+    },
+    {
+      "at": "2026-12-09T12:15:18.245Z",
+      "from": "WAITING_APPROVAL",
+      "to": "APPROVED",
+      "note": "Higgsfield 승인: S006, S015, S022, S029"
+    }
+  ],
+  "approved_at": "2026-12-09T12:15:18.245Z"
+}
