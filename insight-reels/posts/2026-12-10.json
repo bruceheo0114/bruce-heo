@@ -7,16 +7,66 @@
   "brunch_url": "https://brunch.co.kr/@heoboram/189",
   "angle": "5년간 '롯스럽다'·'무근본'으로 롯데리아를 놀린 침착맨을 모델로 데려와 그 말을 광고에 그대로 쓴 롯데리아 — 부정 인식은 없애는 게 아니라 다루는 것",
   "hook_candidates": [
-    {"no": 1, "screen": "5년 내내 롯데리아를 놀린 사람", "first_line": "오 년 내내 롯데리아를 놀린 사람이 있어요.", "method": "숫자"},
-    {"no": 2, "screen": "‘롯스럽다’, 칭찬 같죠?", "first_line": "롯스럽다. 칭찬 같죠?", "method": "낯선 말"},
-    {"no": 3, "screen": "롯데리아 광고 모델, 원래 안티였어요", "first_line": "롯데리아 새 광고 모델, 원래 안티였어요.", "method": "반전"},
-    {"no": 4, "screen": "롯데리아는 왜 안티를 모델로 썼을까?", "first_line": "롯데리아는 왜 자기를 놀린 사람을 모델로 썼을까요?", "method": "질문"},
-    {"no": 5, "screen": "놀림받는 브랜드, 덮으면 끝날까요?", "first_line": "놀림받는 브랜드, 조용히 덮으면 끝날까요?", "method": "흔한 실수"},
-    {"no": 6, "screen": "놀림 섞인 별명, 지울까 쓸까?", "first_line": "브랜드에 붙은 놀림 섞인 별명, 지울까요 광고에 쓸까요?", "method": "비교"},
-    {"no": 7, "screen": "롯데리아 법무팀이 댓글을 달았어요", "first_line": "롯데리아 법무팀이 직접 댓글을 달았어요.", "method": "비밀 공개"},
-    {"no": 8, "screen": "“롯데리아 또 이상한 거 하네”", "first_line": "롯데리아 또 이상한 거 하네. 광고 속 대사예요.", "method": "낯선 장면"},
-    {"no": 9, "screen": "롯데리아 별명: 근본 없는 버거", "first_line": "롯데리아에 붙은 별명, 근본 없는 버거.", "method": "실패 경험"},
-    {"no": 10, "screen": "깔래야 깔 수 없는 버거", "first_line": "깔래야 깔 수 없는 버거, 롯데리아가 만들었어요.", "method": "낯선 말"}
+    {
+      "no": 1,
+      "screen": "5년 내내 롯데리아를 놀린 사람",
+      "first_line": "오 년 내내 롯데리아를 놀린 사람이 있어요.",
+      "method": "숫자"
+    },
+    {
+      "no": 2,
+      "screen": "‘롯스럽다’, 칭찬 같죠?",
+      "first_line": "롯스럽다. 칭찬 같죠?",
+      "method": "낯선 말"
+    },
+    {
+      "no": 3,
+      "screen": "롯데리아 광고 모델, 원래 안티였어요",
+      "first_line": "롯데리아 새 광고 모델, 원래 안티였어요.",
+      "method": "반전"
+    },
+    {
+      "no": 4,
+      "screen": "롯데리아는 왜 안티를 모델로 썼을까?",
+      "first_line": "롯데리아는 왜 자기를 놀린 사람을 모델로 썼을까요?",
+      "method": "질문"
+    },
+    {
+      "no": 5,
+      "screen": "놀림받는 브랜드, 덮으면 끝날까요?",
+      "first_line": "놀림받는 브랜드, 조용히 덮으면 끝날까요?",
+      "method": "흔한 실수"
+    },
+    {
+      "no": 6,
+      "screen": "놀림 섞인 별명, 지울까 쓸까?",
+      "first_line": "브랜드에 붙은 놀림 섞인 별명, 지울까요 광고에 쓸까요?",
+      "method": "비교"
+    },
+    {
+      "no": 7,
+      "screen": "롯데리아 법무팀이 댓글을 달았어요",
+      "first_line": "롯데리아 법무팀이 직접 댓글을 달았어요.",
+      "method": "비밀 공개"
+    },
+    {
+      "no": 8,
+      "screen": "“롯데리아 또 이상한 거 하네”",
+      "first_line": "롯데리아 또 이상한 거 하네. 광고 속 대사예요.",
+      "method": "낯선 장면"
+    },
+    {
+      "no": 9,
+      "screen": "롯데리아 별명: 근본 없는 버거",
+      "first_line": "롯데리아에 붙은 별명, 근본 없는 버거.",
+      "method": "실패 경험"
+    },
+    {
+      "no": 10,
+      "screen": "깔래야 깔 수 없는 버거",
+      "first_line": "깔래야 깔 수 없는 버거, 롯데리아가 만들었어요.",
+      "method": "낯선 말"
+    }
   ],
   "hook_pick": {
     "no": 1,
@@ -30,7 +80,7 @@
     "tags": "롯데리아,롯데리아 광고,침착맨,롯데리아 침착맨,롯스럽다,부정 이슈 마케팅,인플루언서 마케팅,버거 프랜차이즈,밈 마케팅,브랜드 이미지,마케팅 인사이트",
     "altered": true
   },
-  "status": "scheduled",
+  "status": "publishing",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 514
@@ -40,5 +90,7 @@
   "cover_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/b87c09b6-0364-4c9e-849c-763854a1dfe7.jpg",
   "qa_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/d341dc7d-eab3-442b-b47c-2bd668b58f36.jpg",
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-10.mp4",
-  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-10.jpg"
+  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-10.jpg",
+  "claimed_by": "48711474669",
+  "claimed_at": "2026-12-11T04:12:54.883272Z"
 }
