@@ -80,7 +80,7 @@
     "tags": "RFP,제안서,캠페인 기획,광고 제안서,마케팅 전략,타깃 설정,인사이트,메시지 전략,대행사,마케팅 인사이트",
     "altered": true
   },
-  "status": "publishing",
+  "status": "posted",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 259
@@ -92,5 +92,8 @@
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-12.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-12.jpg",
   "claimed_by": "48884685527",
-  "claimed_at": "2026-12-11T22:00:36.496417Z"
+  "claimed_at": "2026-12-11T22:00:36.496417Z",
+  "media_id": "17971709061211732",
+  "permalink": "https://www.instagram.com/reel/Dg0wKwxpW97/",
+  "posted_at": "2026-12-11T22:01:50.210157Z"
 }
