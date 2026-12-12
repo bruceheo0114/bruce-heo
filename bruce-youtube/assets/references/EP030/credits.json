@@ -1,6 +1,6 @@
 {
-  "references_hash": "20e97895b2895f38",
-  "fetched_at": "2026-12-12T12:18:19.782Z",
+  "references_hash": "6e5bd3ed8ad9e6c3",
+  "fetched_at": "2026-12-12T12:25:40.026Z",
   "items": [
     {
       "file": "A001-screen.jpg",
@@ -73,14 +73,54 @@
       "url": "https://www.khan.co.kr/article/202303101203001"
     },
     {
-      "file": "A002-img1.jpg",
-      "id": "A002",
+      "file": "G01.jpg",
+      "id": "G01",
       "scenes": [
-        "S019"
+        "S003"
       ],
-      "kind": "image",
-      "source": "경향신문 (2023-03-10)",
-      "url": "https://www.khan.co.kr/article/202303101203001"
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261212_121622_1d50efcb-a990-4185-8d01-277ca5646467.png"
+    },
+    {
+      "file": "G02.jpg",
+      "id": "G02",
+      "scenes": [
+        "S012"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261212_121622_2f4d12a0-ff85-4182-8ce8-09f0f95ff4a5.png"
+    },
+    {
+      "file": "G03.jpg",
+      "id": "G03",
+      "scenes": [
+        "S022"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261212_121623_5f6b30e8-52f0-4258-9993-f85d4802d0d4.png"
+    },
+    {
+      "file": "G04.jpg",
+      "id": "G04",
+      "scenes": [
+        "S032"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261212_121623_c9557719-5b76-4a84-beab-2011e373a71c.png"
+    },
+    {
+      "file": "V01.mp4",
+      "id": "V01",
+      "scenes": [
+        "S022"
+      ],
+      "kind": "video",
+      "source": "AI 생성 영상 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261212_121711_2d8eedde-88b2-48e6-a9bc-7bb093962a44.mp4"
     },
     {
       "file": "brunch-01.jpg",
