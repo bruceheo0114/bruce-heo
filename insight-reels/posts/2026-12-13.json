@@ -80,7 +80,7 @@
     "tags": "무신사,매거진B,무신사 매거진B 인수,토스,머니그라피,브랜드 스토리텔링,플랫폼 브랜딩,패션 플랫폼,콘텐츠 마케팅,브랜드 서사,마케팅 인사이트",
     "altered": true
   },
-  "status": "publishing",
+  "status": "posted",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 248
@@ -92,5 +92,8 @@
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-13.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-13.jpg",
   "claimed_by": "49031624573",
-  "claimed_at": "2026-12-12T22:00:37.227205Z"
+  "claimed_at": "2026-12-12T22:00:37.227205Z",
+  "media_id": "18123952871090402",
+  "permalink": "https://www.instagram.com/reel/Dg3U9uZTEJX/",
+  "posted_at": "2026-12-12T22:01:51.063092Z"
 }
