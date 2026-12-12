@@ -308,7 +308,7 @@
       "file": "213.md",
       "firstSeenAt": "2026-10-07T02:00:00.000Z",
       "updatedAt": "2026-10-07T02:00:00.000Z",
-      "episode": null
+      "episode": "EP030"
     },
     "214": {
       "id": "214",
@@ -542,5 +542,5 @@
       "episode": "EP028"
     }
   },
-  "lastSyncedAt": "2026-12-09T12:13:46.204Z"
+  "lastSyncedAt": "2026-12-12T12:13:52.463Z"
 }

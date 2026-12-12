@@ -1,0 +1,23 @@
+{
+  "brunch": true,
+  "items": [
+    {
+      "id": "A001",
+      "kind": "article",
+      "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=21141",
+      "source": "시애틀 코리안 데일리",
+      "scenes": [
+        "S001"
+      ]
+    },
+    {
+      "id": "A002",
+      "kind": "article",
+      "url": "https://www.khan.co.kr/article/202303101203001",
+      "source": "경향신문 (2023-03-10)",
+      "scenes": [
+        "S019"
+      ]
+    }
+  ]
+}

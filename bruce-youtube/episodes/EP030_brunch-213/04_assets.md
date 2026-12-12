@@ -1,0 +1,21 @@
+# 04 Assets — EP030
+
+```text
+ASSET ID: A001
+SCENE: S001
+NEEDED MATERIAL: 오디세이 70mm 아이맥스 상영 기사
+BRAND: 오디세이
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 놀란 감독이 원한 화면 그대로 오디세이 70mm 아이맥스
+EXPECTED SOURCE: 시애틀 코리안 데일리
+PRIORITY: HIGH
+
+ASSET ID: A002
+SCENE: S019
+NEEDED MATERIAL: 미국 LP 판매량 CD 추월 기사
+BRAND: RIAA
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 미국 LP 판매량 CD 앞질러 1987년 이후 처음
+EXPECTED SOURCE: 경향신문
+PRIORITY: HIGH
+```
