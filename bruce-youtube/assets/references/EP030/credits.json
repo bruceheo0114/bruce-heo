@@ -1,0 +1,111 @@
+{
+  "references_hash": "20e97895b2895f38",
+  "fetched_at": "2026-12-12T12:18:19.782Z",
+  "items": [
+    {
+      "file": "A001-screen.jpg",
+      "id": "A001",
+      "scenes": [
+        "S001"
+      ],
+      "kind": "screen",
+      "source": "시애틀 코리안 데일리",
+      "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=21141"
+    },
+    {
+      "file": "A001-scroll.jpg",
+      "id": "A001",
+      "scenes": [
+        "S001"
+      ],
+      "kind": "scroll",
+      "source": "시애틀 코리안 데일리",
+      "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=21141"
+    },
+    {
+      "file": "A001-img1.jpg",
+      "id": "A001",
+      "scenes": [
+        "S001"
+      ],
+      "kind": "image",
+      "source": "시애틀 코리안 데일리",
+      "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=21141"
+    },
+    {
+      "file": "A001-img2.jpg",
+      "id": "A001",
+      "scenes": [
+        "S001"
+      ],
+      "kind": "image",
+      "source": "시애틀 코리안 데일리",
+      "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=21141"
+    },
+    {
+      "file": "A001-img3.jpg",
+      "id": "A001",
+      "scenes": [
+        "S001"
+      ],
+      "kind": "image",
+      "source": "시애틀 코리안 데일리",
+      "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=21141"
+    },
+    {
+      "file": "A002-screen.jpg",
+      "id": "A002",
+      "scenes": [
+        "S019"
+      ],
+      "kind": "screen",
+      "source": "경향신문 (2023-03-10)",
+      "url": "https://www.khan.co.kr/article/202303101203001"
+    },
+    {
+      "file": "A002-scroll.jpg",
+      "id": "A002",
+      "scenes": [
+        "S019"
+      ],
+      "kind": "scroll",
+      "source": "경향신문 (2023-03-10)",
+      "url": "https://www.khan.co.kr/article/202303101203001"
+    },
+    {
+      "file": "A002-img1.jpg",
+      "id": "A002",
+      "scenes": [
+        "S019"
+      ],
+      "kind": "image",
+      "source": "경향신문 (2023-03-10)",
+      "url": "https://www.khan.co.kr/article/202303101203001"
+    },
+    {
+      "file": "brunch-01.jpg",
+      "id": "brunch",
+      "scenes": [],
+      "kind": "image",
+      "source": "브런치 @heoboram 원문",
+      "url": "https://brunch.co.kr/@heoboram/213"
+    },
+    {
+      "file": "brunch-02.jpg",
+      "id": "brunch",
+      "scenes": [],
+      "kind": "image",
+      "source": "브런치 @heoboram 원문",
+      "url": "https://brunch.co.kr/@heoboram/213"
+    },
+    {
+      "file": "brunch-03.jpg",
+      "id": "brunch",
+      "scenes": [],
+      "kind": "image",
+      "source": "브런치 @heoboram 원문",
+      "url": "https://brunch.co.kr/@heoboram/213"
+    }
+  ],
+  "failures": []
+}
