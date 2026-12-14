@@ -1,0 +1,471 @@
+{
+  "generated_at": "2026-12-14T01:46:51.182Z",
+  "window": {
+    "startDate": "2026-11-17",
+    "endDate": "2026-12-14",
+    "recent_days": 7
+  },
+  "provider": "API HUB",
+  "calls": 20,
+  "items": [
+    {
+      "keyword": "우산꽂이",
+      "category": "현관·단열",
+      "rise": 1.37,
+      "avg": 23.4
+    },
+    {
+      "keyword": "욕실 매트",
+      "category": "욕실 정리",
+      "rise": 1.16,
+      "avg": 50.8
+    },
+    {
+      "keyword": "먼지떨이",
+      "category": "청소 도구",
+      "rise": 1.12,
+      "avg": 12.8
+    },
+    {
+      "keyword": "차량 컵홀더",
+      "category": "차량 정리",
+      "rise": 1.12,
+      "avg": 9.1
+    },
+    {
+      "keyword": "세탁망",
+      "category": "세탁·건조",
+      "rise": 1.06,
+      "avg": 7.6
+    },
+    {
+      "keyword": "칫솔 거치대",
+      "category": "욕실 정리",
+      "rise": 1.05,
+      "avg": 23
+    },
+    {
+      "keyword": "수건 걸이",
+      "category": "욕실 정리",
+      "rise": 1.01,
+      "avg": 26.6
+    },
+    {
+      "keyword": "결로 제거",
+      "category": "청소 도구",
+      "rise": 1,
+      "avg": 2.2
+    },
+    {
+      "keyword": "이불 건조대",
+      "category": "세탁·건조",
+      "rise": 0.99,
+      "avg": 3.3
+    },
+    {
+      "keyword": "뽁뽁이",
+      "category": "현관·단열",
+      "rise": 0.97,
+      "avg": 41.2
+    },
+    {
+      "keyword": "밀대 걸레",
+      "category": "청소 도구",
+      "rise": 0.96,
+      "avg": 79.6
+    },
+    {
+      "keyword": "니트 건조대",
+      "category": "세탁·건조",
+      "rise": 0.96,
+      "avg": 0.6
+    },
+    {
+      "keyword": "서랍 정리함",
+      "category": "옷장·서랍 수납",
+      "rise": 0.95,
+      "avg": 24.3
+    },
+    {
+      "keyword": "케이블 정리",
+      "category": "책상·케이블 정리",
+      "rise": 0.93,
+      "avg": 2.5
+    },
+    {
+      "keyword": "모니터 받침대",
+      "category": "책상·케이블 정리",
+      "rise": 0.93,
+      "avg": 56.7
+    },
+    {
+      "keyword": "이불 압축팩",
+      "category": "옷장·서랍 수납",
+      "rise": 0.93,
+      "avg": 29.7
+    },
+    {
+      "keyword": "냉장고 정리",
+      "category": "주방 도구·보관",
+      "rise": 0.91,
+      "avg": 6.1
+    },
+    {
+      "keyword": "러그",
+      "category": "침실·생활",
+      "rise": 0.91,
+      "avg": 78.9
+    },
+    {
+      "keyword": "식기건조대",
+      "category": "주방 도구·보관",
+      "rise": 0.9,
+      "avg": 78.7
+    },
+    {
+      "keyword": "빨래 건조대",
+      "category": "세탁·건조",
+      "rise": 0.9,
+      "avg": 82.6
+    },
+    {
+      "keyword": "멀티탭 정리함",
+      "category": "책상·케이블 정리",
+      "rise": 0.88,
+      "avg": 8.1
+    },
+    {
+      "keyword": "패딩 보관",
+      "category": "옷장·서랍 수납",
+      "rise": 0.88,
+      "avg": 1
+    },
+    {
+      "keyword": "방석",
+      "category": "침실·생활",
+      "rise": 0.87,
+      "avg": 30.7
+    },
+    {
+      "keyword": "암막 커튼",
+      "category": "침실·생활",
+      "rise": 0.86,
+      "avg": 76.6
+    },
+    {
+      "keyword": "빨래 바구니",
+      "category": "세탁·건조",
+      "rise": 0.83,
+      "avg": 31.8
+    },
+    {
+      "keyword": "욕실 선반",
+      "category": "욕실 정리",
+      "rise": 0.83,
+      "avg": 68.3
+    },
+    {
+      "keyword": "책상 정리함",
+      "category": "책상·케이블 정리",
+      "rise": 0.81,
+      "avg": 10.5
+    },
+    {
+      "keyword": "김장 용기",
+      "category": "주방 도구·보관",
+      "rise": 0.79,
+      "avg": 0.4
+    },
+    {
+      "keyword": "신발 정리대",
+      "category": "현관·단열",
+      "rise": 0.79,
+      "avg": 13.8
+    },
+    {
+      "keyword": "노트북 거치대",
+      "category": "책상·케이블 정리",
+      "rise": 0.78,
+      "avg": 48.6
+    },
+    {
+      "keyword": "트렁크 정리함",
+      "category": "차량 정리",
+      "rise": 0.78,
+      "avg": 47.2
+    },
+    {
+      "keyword": "샤워기 거치대",
+      "category": "욕실 정리",
+      "rise": 0.76,
+      "avg": 51.3
+    },
+    {
+      "keyword": "차량용 수납",
+      "category": "차량 정리",
+      "rise": 0.76,
+      "avg": 0.8
+    },
+    {
+      "keyword": "옷장 정리",
+      "category": "옷장·서랍 수납",
+      "rise": 0.74,
+      "avg": 13.7
+    },
+    {
+      "keyword": "바지걸이",
+      "category": "옷장·서랍 수납",
+      "rise": 0.69,
+      "avg": 75.4
+    },
+    {
+      "keyword": "차량 햇빛가리개",
+      "category": "차량 정리",
+      "rise": 0.69,
+      "avg": 13.5
+    },
+    {
+      "keyword": "극세사 이불",
+      "category": "침실·생활",
+      "rise": 0.69,
+      "avg": 51.6
+    },
+    {
+      "keyword": "성에 제거",
+      "category": "차량 정리",
+      "rise": 0.67,
+      "avg": 4.1
+    },
+    {
+      "keyword": "밀폐용기",
+      "category": "주방 도구·보관",
+      "rise": 0.65,
+      "avg": 27.7
+    },
+    {
+      "keyword": "문풍지",
+      "category": "현관·단열",
+      "rise": 0.65,
+      "avg": 53.9
+    },
+    {
+      "keyword": "수면 양말",
+      "category": "침실·생활",
+      "rise": 0.63,
+      "avg": 46.3
+    },
+    {
+      "keyword": "창문 청소",
+      "category": "청소 도구",
+      "rise": 0.61,
+      "avg": 44.8
+    },
+    {
+      "keyword": "단열 커튼",
+      "category": "현관·단열",
+      "rise": 0.42,
+      "avg": 4.2
+    },
+    {
+      "keyword": "김장 매트",
+      "category": "주방 도구·보관",
+      "rise": 0.38,
+      "avg": 45.4
+    },
+    {
+      "keyword": "틈새 브러시",
+      "category": "청소 도구",
+      "rise": 0,
+      "avg": 0
+    }
+  ],
+  "topic_tags": {
+    "책상·케이블 정리": {
+      "best": "데스크테리어",
+      "candidates": [
+        {
+          "tag": "데스크테리어",
+          "avg": 77.2
+        },
+        {
+          "tag": "책상정리",
+          "avg": 7.9
+        },
+        {
+          "tag": "홈오피스",
+          "avg": 2.2
+        }
+      ]
+    },
+    "옷장·서랍 수납": {
+      "best": "옷장정리",
+      "candidates": [
+        {
+          "tag": "옷장정리",
+          "avg": 58.6
+        },
+        {
+          "tag": "정리수납",
+          "avg": 20.2
+        },
+        {
+          "tag": "수납정리",
+          "avg": 11.9
+        }
+      ]
+    },
+    "주방 도구·보관": {
+      "best": "주방정리",
+      "candidates": [
+        {
+          "tag": "주방정리",
+          "avg": 79.7
+        },
+        {
+          "tag": "살림템",
+          "avg": 5
+        },
+        {
+          "tag": "주방살림",
+          "avg": 0
+        }
+      ]
+    },
+    "청소 도구": {
+      "best": "청소용품",
+      "candidates": [
+        {
+          "tag": "청소용품",
+          "avg": 65.3
+        },
+        {
+          "tag": "청소꿀팁",
+          "avg": 0
+        },
+        {
+          "tag": "살림팁",
+          "avg": 0
+        }
+      ]
+    },
+    "세탁·건조": {
+      "best": "빨래건조",
+      "candidates": [
+        {
+          "tag": "빨래건조",
+          "avg": 35.4
+        },
+        {
+          "tag": "살림팁",
+          "avg": 0
+        },
+        {
+          "tag": "세탁꿀팁",
+          "avg": 0
+        }
+      ]
+    },
+    "욕실 정리": {
+      "best": "욕실인테리어",
+      "candidates": [
+        {
+          "tag": "욕실인테리어",
+          "avg": 77.7
+        },
+        {
+          "tag": "욕실용품",
+          "avg": 23
+        },
+        {
+          "tag": "욕실정리",
+          "avg": 8
+        }
+      ]
+    },
+    "현관·신발 정리": {
+      "best": "현관인테리어",
+      "candidates": [
+        {
+          "tag": "현관인테리어",
+          "avg": 75.9
+        },
+        {
+          "tag": "신발정리",
+          "avg": 23.2
+        },
+        {
+          "tag": "현관정리",
+          "avg": 9.4
+        }
+      ]
+    },
+    "현관·단열": {
+      "best": "외풍차단",
+      "candidates": [
+        {
+          "tag": "외풍차단",
+          "avg": 39.8
+        },
+        {
+          "tag": "월동준비",
+          "avg": 32.8
+        },
+        {
+          "tag": "겨울준비",
+          "avg": 2.9
+        }
+      ]
+    },
+    "차량 정리": {
+      "best": "차량용품",
+      "candidates": [
+        {
+          "tag": "차량용품",
+          "avg": 80.1
+        },
+        {
+          "tag": "자동차용품",
+          "avg": 73.9
+        },
+        {
+          "tag": "차량정리",
+          "avg": 0
+        }
+      ]
+    },
+    "침실·생활": {
+      "best": "침구",
+      "candidates": [
+        {
+          "tag": "침구",
+          "avg": 53.2
+        },
+        {
+          "tag": "겨울침구",
+          "avg": 9.8
+        },
+        {
+          "tag": "겨울준비",
+          "avg": 6
+        }
+      ]
+    },
+    "시즌": {
+      "best": "월동준비",
+      "candidates": [
+        {
+          "tag": "월동준비",
+          "avg": 42.6
+        },
+        {
+          "tag": "김장준비",
+          "avg": 8.7
+        },
+        {
+          "tag": "겨울준비",
+          "avg": 3.8
+        }
+      ]
+    }
+  }
+}
