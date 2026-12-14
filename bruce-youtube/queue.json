@@ -218,14 +218,15 @@
     {
       "no": 222,
       "title": "AI 시대, 당신의 진짜 일은 무엇입니까?",
-      "status": "reserve",
+      "status": "episode",
       "runtime": "5~6분",
       "why": "214(도끼)·210(뭉뚝)과 묶어 'AI 시대 마케터' 편으로. 브랜드 사례가 적어 TYPE·GRAPHIC 위주.",
       "extra_sources": [
         214,
         210
       ],
-      "yt_slot": "2026-12-16"
+      "yt_slot": "2026-12-16",
+      "episode": "EP032"
     },
     {
       "no": 223,
