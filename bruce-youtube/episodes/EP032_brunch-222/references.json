@@ -1,0 +1,23 @@
+{
+  "brunch": true,
+  "items": [
+    {
+      "id": "A002",
+      "kind": "article",
+      "url": "https://www.yna.co.kr/view/AKR20260916115100005",
+      "source": "연합뉴스 (2026-09-16)",
+      "scenes": [
+        "S006"
+      ]
+    },
+    {
+      "id": "A001",
+      "kind": "article",
+      "url": "https://www.yna.co.kr/view/AKR20260814141100053",
+      "source": "연합뉴스 (2026-08-14)",
+      "scenes": [
+        "S030"
+      ]
+    }
+  ]
+}

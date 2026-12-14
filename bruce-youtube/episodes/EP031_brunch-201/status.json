@@ -1,0 +1,46 @@
+{
+  "episode": "EP031",
+  "folder": "EP031_brunch-201",
+  "article": {
+    "id": "201",
+    "url": "https://brunch.co.kr/@heoboram/201",
+    "title": "유튜브 콘텐츠는 가구가 되고 있다",
+    "published_at": "2026-04-30T03:00:00.000Z",
+    "source_file": "source/brunch/201.md",
+    "body_hash": "4fc14b26b2390df0ed1ad8024380f1a75c705c6af230913dd75e8c0bd02c4840"
+  },
+  "status": "SKIP",
+  "format": "v2",
+  "higgsfield_generation": false,
+  "recommendation": "SKIP",
+  "video_potential": {
+    "NARRATIVE": 0,
+    "CASE STUDY": 0,
+    "VISUAL MATERIAL": 0,
+    "TIMELINESS": 0,
+    "ORIGINAL POV": 0,
+    "30MIN POTENTIAL": 0,
+    "TOTAL": 0,
+    "MAX": 60
+  },
+  "approved_scenes": [],
+  "generated": {},
+  "plan": null,
+  "update": null,
+  "created_at": "2026-12-14T12:14:14.720Z",
+  "updated_at": "2026-12-14T12:14:25.474Z",
+  "history": [
+    {
+      "at": "2026-12-14T12:14:14.720Z",
+      "from": null,
+      "to": "PACKAGE_PENDING",
+      "note": "새 브런치 글"
+    },
+    {
+      "at": "2026-12-14T12:14:25.474Z",
+      "from": "PACKAGE_PENDING",
+      "to": "SKIP",
+      "note": "영상화 평가 0/60 · SKIP"
+    }
+  ]
+}

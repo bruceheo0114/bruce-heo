@@ -176,7 +176,7 @@
       "file": "201.md",
       "firstSeenAt": "2026-10-07T02:00:00.000Z",
       "updatedAt": "2026-10-07T02:00:00.000Z",
-      "episode": null
+      "episode": "EP031"
     },
     "202": {
       "id": "202",
@@ -407,7 +407,7 @@
       "file": "222.md",
       "firstSeenAt": "2026-10-07T02:00:00.000Z",
       "updatedAt": "2026-10-07T02:00:00.000Z",
-      "episode": null
+      "episode": "EP032"
     },
     "223": {
       "id": "223",
@@ -542,5 +542,5 @@
       "episode": "EP028"
     }
   },
-  "lastSyncedAt": "2026-12-12T12:13:52.463Z"
+  "lastSyncedAt": "2026-12-14T12:14:04.369Z"
 }

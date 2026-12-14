@@ -1,0 +1,78 @@
+{
+  "episode": "EP032",
+  "folder": "EP032_brunch-222",
+  "article": {
+    "id": "222",
+    "url": "https://brunch.co.kr/@heoboram/222",
+    "title": "AI 시대, 당신의 진짜 일은 무엇입니까?",
+    "published_at": "2026-10-06T03:00:00.000Z",
+    "source_file": "source/brunch/222.md",
+    "body_hash": "458cc3943e6d70e5bef3b709a3d611924894173e12c30a0eb2118be4e3532c6b"
+  },
+  "status": "WAITING_APPROVAL",
+  "format": "v2",
+  "higgsfield_generation": false,
+  "recommendation": "MAKE_VIDEO",
+  "video_potential": {
+    "NARRATIVE": 8,
+    "CASE STUDY": 6,
+    "VISUAL MATERIAL": 5,
+    "TIMELINESS": 8,
+    "ORIGINAL POV": 9,
+    "30MIN POTENTIAL": 7,
+    "TOTAL": 43,
+    "MAX": 60
+  },
+  "approved_scenes": [],
+  "generated": {},
+  "plan": {
+    "runtime_seconds": 305,
+    "runtime": "5:05",
+    "total_scenes": 38,
+    "scenes_by_type": {
+      "REAL": 2,
+      "TYPE": 25,
+      "GRAPHIC": 7,
+      "AI": 4
+    },
+    "seconds_by_type": {
+      "REAL": 14,
+      "TYPE": 204,
+      "GRAPHIC": 53,
+      "AI": 34
+    },
+    "ai_share": 0.111,
+    "ai_scenes": [
+      "S002",
+      "S019",
+      "S025",
+      "S036"
+    ],
+    "estimated_generations": 5,
+    "estimated_credits": 6,
+    "reusable_assets": [],
+    "cost_saving": [
+      "기준 이미지를 먼저 만들고 image-to-video로 움직임만 추가한다.",
+      "같은 장소·분위기 Scene은 같은 reference asset을 재사용한다.",
+      "REAL 자료가 확보되면 해당 AI Scene은 생성하지 않는다.",
+      "승인된 Scene만 생성하고, 결과가 나쁘면 프롬프트를 고친 뒤 한 번만 다시 생성한다."
+    ]
+  },
+  "update": null,
+  "created_at": "2026-12-14T12:14:25.577Z",
+  "updated_at": "2026-12-14T12:16:33.805Z",
+  "history": [
+    {
+      "at": "2026-12-14T12:14:25.577Z",
+      "from": null,
+      "to": "PACKAGE_PENDING",
+      "note": "새 브런치 글"
+    },
+    {
+      "at": "2026-12-14T12:16:33.805Z",
+      "from": "PACKAGE_PENDING",
+      "to": "WAITING_APPROVAL",
+      "note": "영상화 평가 43/60 · MAKE_VIDEO"
+    }
+  ]
+}

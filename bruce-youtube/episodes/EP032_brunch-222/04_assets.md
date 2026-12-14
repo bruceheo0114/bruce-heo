@@ -1,0 +1,21 @@
+# 04 Assets — EP032
+
+```text
+ASSET ID: A002
+SCENE: S006
+NEEDED MATERIAL: 송길영 「시대예보: 수고인류의 시간」 출간 기사
+BRAND: 시대예보
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 송길영 AI 시대 인간이 쏟은 수고의 가치
+EXPECTED SOURCE: 연합뉴스
+PRIORITY: HIGH
+
+ASSET ID: A001
+SCENE: S030
+NEEDED MATERIAL: 봉화사과 타임스스퀘어 광고 기사
+BRAND: 봉화군
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 사비 32만원 털어 뉴욕에 봉화사과 광고
+EXPECTED SOURCE: 연합뉴스
+PRIORITY: HIGH
+```
