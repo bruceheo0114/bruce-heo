@@ -9,7 +9,7 @@
     "source_file": "source/brunch/222.md",
     "body_hash": "458cc3943e6d70e5bef3b709a3d611924894173e12c30a0eb2118be4e3532c6b"
   },
-  "status": "WAITING_APPROVAL",
+  "status": "ASSETS_READY",
   "format": "v2",
   "higgsfield_generation": false,
   "recommendation": "MAKE_VIDEO",
@@ -23,11 +23,49 @@
     "TOTAL": 43,
     "MAX": 60
   },
-  "approved_scenes": [],
-  "generated": {},
+  "approved_scenes": [
+    "S002",
+    "S019",
+    "S025",
+    "S036"
+  ],
+  "generated": {
+    "S002": {
+      "job": "8b105bf0-fb22-4df2-ba5e-777f0e6fdf15",
+      "files": [
+        "bruce-youtube/assets/references/EP032/G01.png"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-14T12:18:28.841Z"
+    },
+    "S019": {
+      "job": "6fd858c8-f427-443b-9f7b-426baa9474ba",
+      "files": [
+        "bruce-youtube/assets/references/EP032/G02.png"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-14T12:18:28.925Z"
+    },
+    "S025": {
+      "job": "8348c8a9-7f9d-4d9d-8f60-eed35dddf8f7",
+      "files": [
+        "bruce-youtube/assets/references/EP032/G03.png"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-14T12:18:29.008Z"
+    },
+    "S036": {
+      "job": "5acf05f4-bddd-4690-bae4-71a7d1742dfb,e756edc5-e9f9-4dbd-a73c-179c3f90f7df",
+      "files": [
+        "bruce-youtube/assets/references/EP032/G04.png"
+      ],
+      "credits": 5.25,
+      "at": "2026-12-14T12:18:29.079Z"
+    }
+  },
   "plan": {
-    "runtime_seconds": 305,
-    "runtime": "5:05",
+    "runtime_seconds": 313,
+    "runtime": "5:13",
     "total_scenes": 38,
     "scenes_by_type": {
       "REAL": 2,
@@ -36,12 +74,12 @@
       "AI": 4
     },
     "seconds_by_type": {
-      "REAL": 14,
-      "TYPE": 204,
-      "GRAPHIC": 53,
-      "AI": 34
+      "REAL": 15,
+      "TYPE": 211,
+      "GRAPHIC": 52,
+      "AI": 35
     },
-    "ai_share": 0.111,
+    "ai_share": 0.112,
     "ai_scenes": [
       "S002",
       "S019",
@@ -60,7 +98,7 @@
   },
   "update": null,
   "created_at": "2026-12-14T12:14:25.577Z",
-  "updated_at": "2026-12-14T12:16:33.805Z",
+  "updated_at": "2026-12-14T12:18:29.079Z",
   "history": [
     {
       "at": "2026-12-14T12:14:25.577Z",
@@ -73,6 +111,19 @@
       "from": "PACKAGE_PENDING",
       "to": "WAITING_APPROVAL",
       "note": "영상화 평가 43/60 · MAKE_VIDEO"
+    },
+    {
+      "at": "2026-12-14T12:17:01.113Z",
+      "from": "WAITING_APPROVAL",
+      "to": "APPROVED",
+      "note": "Higgsfield 승인: S002, S019, S025, S036"
+    },
+    {
+      "at": "2026-12-14T12:18:29.079Z",
+      "from": "APPROVED",
+      "to": "ASSETS_READY",
+      "note": "승인된 AI Scene 생성 완료"
     }
-  ]
+  ],
+  "approved_at": "2026-12-14T12:17:01.113Z"
 }
