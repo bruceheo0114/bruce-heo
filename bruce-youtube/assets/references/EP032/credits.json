@@ -1,0 +1,121 @@
+{
+  "references_hash": "3ce8885c80f5da0b",
+  "fetched_at": "2026-12-14T12:19:06.820Z",
+  "items": [
+    {
+      "file": "A002-screen.jpg",
+      "id": "A002",
+      "scenes": [
+        "S006"
+      ],
+      "kind": "screen",
+      "source": "연합뉴스 (2026-09-16)",
+      "url": "https://www.yna.co.kr/view/AKR20260916115100005"
+    },
+    {
+      "file": "A002-scroll.jpg",
+      "id": "A002",
+      "scenes": [
+        "S006"
+      ],
+      "kind": "scroll",
+      "source": "연합뉴스 (2026-09-16)",
+      "url": "https://www.yna.co.kr/view/AKR20260916115100005"
+    },
+    {
+      "file": "A002-img1.jpg",
+      "id": "A002",
+      "scenes": [
+        "S006"
+      ],
+      "kind": "image",
+      "source": "연합뉴스 (2026-09-16)",
+      "url": "https://www.yna.co.kr/view/AKR20260916115100005"
+    },
+    {
+      "file": "A002-img2.jpg",
+      "id": "A002",
+      "scenes": [
+        "S006"
+      ],
+      "kind": "image",
+      "source": "연합뉴스 (2026-09-16)",
+      "url": "https://www.yna.co.kr/view/AKR20260916115100005"
+    },
+    {
+      "file": "A001-screen.jpg",
+      "id": "A001",
+      "scenes": [
+        "S030"
+      ],
+      "kind": "screen",
+      "source": "연합뉴스 (2026-08-14)",
+      "url": "https://www.yna.co.kr/view/AKR20260814141100053"
+    },
+    {
+      "file": "A001-scroll.jpg",
+      "id": "A001",
+      "scenes": [
+        "S030"
+      ],
+      "kind": "scroll",
+      "source": "연합뉴스 (2026-08-14)",
+      "url": "https://www.yna.co.kr/view/AKR20260814141100053"
+    },
+    {
+      "file": "A001-img1.jpg",
+      "id": "A001",
+      "scenes": [
+        "S030"
+      ],
+      "kind": "image",
+      "source": "연합뉴스 (2026-08-14)",
+      "url": "https://www.yna.co.kr/view/AKR20260814141100053"
+    },
+    {
+      "file": "A001-img2.jpg",
+      "id": "A001",
+      "scenes": [
+        "S030"
+      ],
+      "kind": "image",
+      "source": "연합뉴스 (2026-08-14)",
+      "url": "https://www.yna.co.kr/view/AKR20260814141100053"
+    },
+    {
+      "file": "A001-img3.jpg",
+      "id": "A001",
+      "scenes": [
+        "S030"
+      ],
+      "kind": "image",
+      "source": "연합뉴스 (2026-08-14)",
+      "url": "https://www.yna.co.kr/view/AKR20260814141100053"
+    },
+    {
+      "file": "brunch-01.jpg",
+      "id": "brunch",
+      "scenes": [],
+      "kind": "image",
+      "source": "브런치 @heoboram 원문",
+      "url": "https://brunch.co.kr/@heoboram/222"
+    },
+    {
+      "file": "brunch-02.jpg",
+      "id": "brunch",
+      "scenes": [],
+      "kind": "image",
+      "source": "브런치 @heoboram 원문",
+      "url": "https://brunch.co.kr/@heoboram/222"
+    },
+    {
+      "file": "brunch-03.jpg",
+      "id": "brunch",
+      "scenes": [],
+      "kind": "image",
+      "source": "브런치 @heoboram 원문",
+      "url": "https://brunch.co.kr/@heoboram/222"
+    }
+  ],
+  "failures": []
+}
