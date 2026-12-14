@@ -457,7 +457,6 @@ ON_SCREEN_TEXT:
 -
 ASSET: -
 HIGGSFIELD_REQUIRED: YES
-MOTION: 손이 천천히 글을 써 내려가고 카메라가 살짝 다가간다
 
 SCENE ID: S037
 TIME: 04:57-05:05
