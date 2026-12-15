@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "issue": 5,
+  "title": "AI가 내 장바구니를 기억하는 시대, 브랜드는 무엇으로 기억될까?",
+  "seo_title": "기록과 선택을 AI가 대신할 때 브랜드는 무엇으로 기억될까 | 트렌드 노트 #5",
+  "seo_description": "폰을 내려놓게 한 갤럭시 BTS 캠페인, 4년 7개월 만에 돌아온 하이마트 징글, 영국 크리스마스 광고 조사, 영수증으로 장을 보는 AI 비서, 카카오페이를 연결한 메타 뮤즈. 국내외 트렌드를 형식이 아니라 반응의 이유로 읽습니다.",
+  "brands": [
+    "삼성전자(갤럭시)",
+    "제일기획",
+    "롯데하이마트",
+    "레고",
+    "M&S",
+    "EE",
+    "맥도날드",
+    "코카콜라",
+    "알디",
+    "디즈니",
+    "팀리미티드(하리니·영끌)",
+    "메타(뮤즈)",
+    "카카오페이",
+    "무신사",
+    "G마켓",
+    "쿠팡"
+  ],
+  "quotes": [
+    {
+      "chapter": 1,
+      "text": "형식은 가져오기 쉽지만, 이유는 가져오기 어렵다."
+    },
+    {
+      "chapter": 3,
+      "text": "시간의 경쟁을 가르는 건 길이가 아니다. 밀도다."
+    },
+    {
+      "chapter": 15,
+      "text": "우리가 지겨워진 시점에 소비자는 이제 막 브랜드를 알아보기 시작할 수 있다."
+    },
+    {
+      "chapter": 14,
+      "text": "콘텐츠가 성공한 것과 브랜드가 성공한 것은 다를 수 있다."
+    },
+    {
+      "chapter": 28,
+      "text": "지도에서 본 장소와 직접 걸어본 장소는 다르다."
+    },
+    {
+      "chapter": 30,
+      "text": "AI가 아무리 빨라져도 속도가 판단을 대신하지는 않는다."
+    }
+  ],
+  "sources": [
+    "https://www.brandbrief.co.kr/site/data/html/2026/12/15/2026121550094.html",
+    "https://www.thefirstmedia.net/news/articleView.html?idxno=216034",
+    "https://www.marketingweek.com/legos-christmas-purchase-intent-feel-good/",
+    "https://www.brandbrief.co.kr/site/data/html/2026/12/09/2026120950172.html",
+    "https://ditoday.com/%eb%a9%94%ed%83%80-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%eb%ae%a4%ec%a6%88-%ec%b9%b4%ec%b9%b4%ec%98%a4%ed%8e%98%ec%9d%b4%eb%a1%9c-%ea%b2%b0%ec%a0%9c%eb%90%9c%eb%8b%a4/",
+    "https://ditoday.com/ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%B0%A8%EB%8B%A8%ED%95%9C-%ED%94%8C%EB%9E%AB%ED%8F%BC%EB%93%A4-%EC%95%BC%ED%9B%84%C2%B7%EB%84%A4%EC%9D%B4%ED%8A%B8%EC%98%A8-%EC%A0%84%EC%B2%A0-%EB%B0%9F/",
+    "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+    "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/"
+  ]
+}
