@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T10:56:40.112Z",
+  "window": {
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-15"
+  },
+  "source": "네이버 데이터랩 검색어 트렌드 · API HUB",
+  "note": "recent7 은 같은 batch(최대 5개) 안에서만 비교한다. rise = 최근 7일 평균 ÷ 그 전 21일 평균(null = 그 전엔 검색 없음). 본문에는 '네이버 검색 관심도(데이터랩)'로 출처를 적는다.",
+  "results": [
+    {
+      "keyword": "하리니",
+      "batch": 1,
+      "recent7": 0.1,
+      "rise": 1.17,
+      "peak": "2026-12-11"
+    },
+    {
+      "keyword": "하이마트 징글",
+      "batch": 1,
+      "recent7": 0,
+      "rise": 0,
+      "peak": null
+    },
+    {
+      "keyword": "풋마이폰다운",
+      "batch": 1,
+      "recent7": 0,
+      "rise": 0,
+      "peak": null
+    },
+    {
+      "keyword": "AI 에이전트",
+      "batch": 1,
+      "recent7": 4.8,
+      "rise": 1.72,
+      "peak": "2026-12-14"
+    },
+    {
+      "keyword": "뮤즈",
+      "batch": 1,
+      "recent7": 57.5,
+      "rise": 12.97,
+      "peak": "2026-12-14"
+    }
+  ]
+}
