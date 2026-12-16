@@ -1,0 +1,108 @@
+{
+  "episode": "EP033",
+  "folder": "EP033_brunch-229",
+  "article": {
+    "id": "229",
+    "url": "https://brunch.co.kr/@heoboram/229",
+    "title": "저의 첫번째 책이 출간되었습니다.",
+    "published_at": "2026-11-05T03:00:00.000Z",
+    "source_file": "source/brunch/229.md",
+    "body_hash": "3929eb496f5a96ca8995981eff8cc0e618932210e7d0469f366a4fdbafb15b40"
+  },
+  "status": "APPROVED",
+  "format": "v2",
+  "higgsfield_generation": true,
+  "recommendation": "MAKE_VIDEO",
+  "video_potential": {
+    "NARRATIVE": 8,
+    "CASE STUDY": 4,
+    "VISUAL MATERIAL": 5,
+    "TIMELINESS": 8,
+    "ORIGINAL POV": 8,
+    "30MIN POTENTIAL": 7,
+    "TOTAL": 40,
+    "MAX": 60
+  },
+  "approved_scenes": [
+    "S002",
+    "S005",
+    "S010",
+    "S019",
+    "S038",
+    "S039"
+  ],
+  "generated": {},
+  "plan": {
+    "runtime_seconds": 309,
+    "runtime": "5:09",
+    "total_scenes": 42,
+    "scenes_by_type": {
+      "REAL": 3,
+      "TYPE": 23,
+      "GRAPHIC": 10,
+      "AI": 6
+    },
+    "seconds_by_type": {
+      "REAL": 18,
+      "TYPE": 146,
+      "GRAPHIC": 83,
+      "AI": 62
+    },
+    "ai_share": 0.201,
+    "ai_scenes": [
+      "S002",
+      "S005",
+      "S010",
+      "S019",
+      "S038",
+      "S039"
+    ],
+    "estimated_generations": 6,
+    "estimated_credits": 6.5,
+    "reusable_assets": [
+      {
+        "reference": "REF01",
+        "scenes": [
+          "S002",
+          "S039"
+        ]
+      },
+      {
+        "reference": "REF04",
+        "scenes": [
+          "S005",
+          "S038"
+        ]
+      }
+    ],
+    "cost_saving": [
+      "기준 이미지 4장을 6개 장면에 나눠 쓴다(REF01·REF04 재사용).",
+      "영상은 S002 하나만, REF01을 첫 프레임으로.",
+      "나머지 장면은 TYPE·GRAPHIC 카드."
+    ]
+  },
+  "update": null,
+  "created_at": "2026-12-16T12:14:02.529Z",
+  "updated_at": "2026-12-16T12:17:28.783Z",
+  "history": [
+    {
+      "at": "2026-12-16T12:14:02.529Z",
+      "from": null,
+      "to": "PACKAGE_PENDING",
+      "note": "새 브런치 글"
+    },
+    {
+      "at": "2026-12-16T12:17:19.680Z",
+      "from": "PACKAGE_PENDING",
+      "to": "WAITING_APPROVAL",
+      "note": "영상화 평가 40/60 · MAKE_VIDEO"
+    },
+    {
+      "at": "2026-12-16T12:17:28.783Z",
+      "from": "WAITING_APPROVAL",
+      "to": "APPROVED",
+      "note": "Higgsfield 승인: S002, S005, S010, S019, S038, S039"
+    }
+  ],
+  "approved_at": "2026-12-16T12:17:28.783Z"
+}

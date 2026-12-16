@@ -1,0 +1,8 @@
+{
+  "brunch": true,
+  "items": [
+    { "id": "A001", "kind": "article", "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=29584", "source": "매드타임스 (2026-11)", "scenes": ["S003"] },
+    { "id": "A002", "kind": "page", "url": "https://bruceheo.com/#book", "source": "bruceheo.com", "scenes": ["S004"] },
+    { "id": "A003", "kind": "page", "url": "https://brunch.co.kr/@heoboram/229", "source": "브런치 @heoboram", "scenes": ["S015"] }
+  ]
+}
