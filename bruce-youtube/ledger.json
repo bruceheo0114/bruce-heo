@@ -882,7 +882,7 @@
       ]
     },
     "2026-12": {
-      "spent": 30,
+      "spent": 36,
       "entries": [
         {
           "date": "2026-12-05",
@@ -1003,6 +1003,30 @@
           "episode": "EP032",
           "scene": "S036",
           "credits": 5.25
+        },
+        {
+          "date": "2026-12-16",
+          "episode": "EP033",
+          "scene": "S002",
+          "credits": 5.25
+        },
+        {
+          "date": "2026-12-16",
+          "episode": "EP033",
+          "scene": "S010",
+          "credits": 0.25
+        },
+        {
+          "date": "2026-12-16",
+          "episode": "EP033",
+          "scene": "S019",
+          "credits": 0.25
+        },
+        {
+          "date": "2026-12-16",
+          "episode": "EP033",
+          "scene": "S038",
+          "credits": 0.25
         }
       ]
     }

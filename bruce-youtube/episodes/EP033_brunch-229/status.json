@@ -31,7 +31,40 @@
     "S038",
     "S039"
   ],
-  "generated": {},
+  "generated": {
+    "S002": {
+      "job": "778c32c8-46c4-404c-910f-f0c9691247e8,6a415fbb-97e8-4dc6-8f99-a1992c0f3491",
+      "files": [
+        "bruce-youtube/assets/references/EP033/V01.mp4"
+      ],
+      "credits": 5.25,
+      "at": "2026-12-16T12:19:38.859Z"
+    },
+    "S010": {
+      "job": "ba2e05a9-cfe0-4b3d-b298-57684f527806",
+      "files": [
+        "bruce-youtube/assets/references/EP033/G02.jpg"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-16T12:19:38.958Z"
+    },
+    "S019": {
+      "job": "c90a1310-6ea2-4099-97aa-60a99283a828",
+      "files": [
+        "bruce-youtube/assets/references/EP033/G03.jpg"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-16T12:19:39.051Z"
+    },
+    "S038": {
+      "job": "26c6fd6c-878c-47c8-810e-e6a1d3164f45",
+      "files": [
+        "bruce-youtube/assets/references/EP033/G04.jpg"
+      ],
+      "credits": 0.25,
+      "at": "2026-12-16T12:19:39.141Z"
+    }
+  },
   "plan": {
     "runtime_seconds": 309,
     "runtime": "5:09",
@@ -83,7 +116,7 @@
   },
   "update": null,
   "created_at": "2026-12-16T12:14:02.529Z",
-  "updated_at": "2026-12-16T12:17:28.783Z",
+  "updated_at": "2026-12-16T12:19:39.141Z",
   "history": [
     {
       "at": "2026-12-16T12:14:02.529Z",

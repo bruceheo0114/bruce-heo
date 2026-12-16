@@ -66,7 +66,7 @@ HIGGSFIELD_REQUIRED: YES
 SCENE ID: S006
 TIME: 00:37-00:41
 NARRATION:
-그런데 오늘 하려는 이야기는 책 소개가 아니에요.
+그래서 오늘 하려는 이야기도 책 소개가 아니에요.
 VISUAL:
 오프화이트 배경 위 큰 문구, 포인트 컬러 한 단어
 SOURCE_TYPE: TYPE
