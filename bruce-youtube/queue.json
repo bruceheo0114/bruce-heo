@@ -266,10 +266,11 @@
     {
       "no": 229,
       "title": "저의 첫번째 책이 출간되었습니다.",
-      "status": "todo",
+      "status": "episode",
       "note": "새 글 — 제작 때 영상화 평가",
       "yt_slot": "2026-12-18",
-      "series": "브루스의 관점"
+      "series": "브루스의 관점",
+      "episode": "EP033"
     },
     {
       "no": 230,
