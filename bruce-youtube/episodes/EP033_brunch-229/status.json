@@ -116,7 +116,7 @@
   },
   "update": null,
   "created_at": "2026-12-16T12:14:02.529Z",
-  "updated_at": "2026-12-16T12:19:39.141Z",
+  "updated_at": "2026-12-16T12:22:49.953Z",
   "history": [
     {
       "at": "2026-12-16T12:14:02.529Z",
@@ -137,5 +137,31 @@
       "note": "Higgsfield 승인: S002, S005, S010, S019, S038, S039"
     }
   ],
-  "approved_at": "2026-12-16T12:17:28.783Z"
+  "approved_at": "2026-12-16T12:17:28.783Z",
+  "narration": {
+    "takes": [
+      {
+        "file": "bruce-youtube/output/EP033/narration/EP033_CH01.mp3",
+        "seconds": 51.957551,
+        "added_at": "2026-12-16T12:22:49.953Z"
+      },
+      {
+        "file": "bruce-youtube/output/EP033/narration/EP033_CH02.mp3",
+        "seconds": 55.797551,
+        "added_at": "2026-12-16T12:22:49.953Z"
+      },
+      {
+        "file": "bruce-youtube/output/EP033/narration/EP033_CH03.mp3",
+        "seconds": 82.677551,
+        "added_at": "2026-12-16T12:22:49.953Z"
+      },
+      {
+        "file": "bruce-youtube/output/EP033/narration/EP033_CH04.mp3",
+        "seconds": 132.597551,
+        "added_at": "2026-12-16T12:22:49.953Z"
+      }
+    ],
+    "total_seconds": 323.030204,
+    "updated_at": "2026-12-16T12:22:49.953Z"
+  }
 }
