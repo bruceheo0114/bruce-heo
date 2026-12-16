@@ -80,7 +80,7 @@
     "tags": "카피라이터,29CM,카피라이터의 일,오하림,카피라이팅,광고 카피,카피 쓰는 법,광고회사,마케터,소비자 언어,브루스 인사이트",
     "altered": true
   },
-  "status": "publishing",
+  "status": "posted",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 257
@@ -92,5 +92,8 @@
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-16.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-16.jpg",
   "claimed_by": "49923927611",
-  "claimed_at": "2026-12-16T22:44:41.250665Z"
+  "claimed_at": "2026-12-16T22:44:41.250665Z",
+  "media_id": "18035356031918986",
+  "permalink": "https://www.instagram.com/reel/DhBtNRwR6qk/",
+  "posted_at": "2026-12-16T22:45:57.223188Z"
 }
