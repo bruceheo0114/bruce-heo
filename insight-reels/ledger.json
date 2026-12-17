@@ -329,8 +329,8 @@
       ]
     },
     "2026-12": {
-      "higgsfield_spent": 67.5,
-      "elevenlabs_spent": 4332,
+      "higgsfield_spent": 73.5,
+      "elevenlabs_spent": 4581,
       "entries": [
         {
           "date": "2026-12-03",
@@ -432,6 +432,12 @@
           "what": "릴스 141(12/16 게시분) — 이미지 4장(1.0) + grok lite 5초 1컷(5.0) + 내레이션 2테이크(257). 세션 중단으로 12/17 합성·게시",
           "higgsfield": 6.0,
           "elevenlabs": 257
+        },
+        {
+          "date": "2026-12-16",
+          "what": "릴스 186(12/17 게시분) — 이미지 4장(1.0) + grok lite 5초 1컷(5.0) + 내레이션 2테이크(249)",
+          "higgsfield": 6.0,
+          "elevenlabs": 249
         }
       ]
     }

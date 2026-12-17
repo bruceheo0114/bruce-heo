@@ -493,7 +493,16 @@
       "axis": "마케터의 판단",
       "insight": "AI에게 선택받으려면 맥락을 지배하라",
       "status": "todo",
-      "reason": "카드뉴스로 이관(carousel_queue.json)"
+      "reason": "카드뉴스로 이관(carousel_queue.json)",
+      "angles": [
+        {
+          "date": "2026-12-17",
+          "angle": "제로클릭 시대, AI의 선택을 받는 건 ‘우리 제품을 떠올리는 맥락’",
+          "hook": "제로클릭. 구글도 네이버도 안 누른다는 말이에요."
+        }
+      ],
+      "exhausted": true,
+      "exhausted_reason": "인스타 릴스 게시(2026-12-17)"
     },
     {
       "no": 207,
