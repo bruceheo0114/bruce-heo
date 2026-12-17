@@ -80,7 +80,7 @@
     "tags": "제로클릭,GEO,생성형 엔진 최적화,AI 검색,AI 추천,SEO,콘텐츠 마케팅,맥락 마케팅,마케팅 전략,브루스 인사이트",
     "altered": true
   },
-  "status": "publishing",
+  "status": "posted",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 249
@@ -92,5 +92,8 @@
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-17.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-17.jpg",
   "claimed_by": "49947067167",
-  "claimed_at": "2026-12-17T01:03:44.531209Z"
+  "claimed_at": "2026-12-17T01:03:44.531209Z",
+  "media_id": "18136508104746298",
+  "permalink": "https://www.instagram.com/reel/DhB9GT3BYGJ/",
+  "posted_at": "2026-12-17T01:05:02.744227Z"
 }
