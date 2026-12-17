@@ -80,7 +80,7 @@
     "tags": "서브웨이,서브웨이 광고,안성재,안성재 광고,흑백요리사,솔직한 광고,모델 마케팅,광고 카피,브랜드 신뢰,브루스 인사이트",
     "altered": true
   },
-  "status": "publishing",
+  "status": "posted",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 247
@@ -92,5 +92,8 @@
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-18.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-18.jpg",
   "claimed_by": "50167826212",
-  "claimed_at": "2026-12-17T22:01:15.331693Z"
+  "claimed_at": "2026-12-17T22:01:15.331693Z",
+  "media_id": "17961507159319671",
+  "permalink": "https://www.instagram.com/reel/DhENAlRMCKv/",
+  "posted_at": "2026-12-17T22:02:28.872171Z"
 }
