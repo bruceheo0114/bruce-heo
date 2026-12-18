@@ -1,0 +1,87 @@
+name: MK morning source collection
+
+# 조간 브리핑 후보 URL만 수집. 개인 요약은 별도 비공개 사이트에서 작성.
+on:
+  schedule:
+    - cron: "43 20 * * *"  # 05:43 KST
+    - cron: "57 20 * * *"  # 05:57 KST
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/mk-morning-sources.yml
+
+permissions:
+  contents: write
+concurrency:
+  group: mk-morning-sources
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Seoul
+      NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+      NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            src/naver/openapi.js
+            src/lib/http.js
+            package.json
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect via Naver News Search
+        run: |
+          node --input-type=module <<'JS'
+          import { naverClient } from './src/naver/openapi.js';
+          import { writeFileSync } from 'node:fs';
+          const naver = naverClient();
+          const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
+          const now = new Date();
+          const dayMs = 86400000;
+          const queries = ['매일경제','매일경제 경제','매일경제 증권','매일경제 기업','매일경제 국제','매일경제 정치','매일경제 유통','매일경제 소비','매일경제 마케팅','매일경제 브랜드','매일경제 뷰티','매일경제 식품','매일경제 광고','매일경제 플랫폼','매일경제 패션','매일경제 트렌드'];
+          const results = new Map();
+          let successful=0;
+          for (const query of queries) {
+            try {
+              const items = await naver.search('news',query,{sort:'date',display:100});
+              successful++;
+              for (const item of items) {
+                const stamp = Date.parse(item.pubDate);
+                if(!Number.isFinite(stamp) || stamp<now.valueOf()-2*dayMs || stamp>now.valueOf()+300000) continue;
+                let u;
+                try { u=new URL(item.originallink); } catch { continue; }
+                if(!['www.mk.co.kr','mk.co.kr','m.mk.co.kr'].includes(u.hostname)||!/^\/news\/[^/]+\/\d+/.test(u.pathname)) continue;
+                u.protocol='https:';u.hostname='www.mk.co.kr';u.search='';u.hash='';
+                const article=results.get(u.href)??{url:u.href,publishedAt:new Date(stamp).toISOString(),queries:[]};
+                if(!article.queries.includes(query))article.queries.push(query);
+                results.set(u.href,article);
+              }
+            } catch(error) { console.warn('Naver search failed for query '+query+' ('+(error.status||'request error')+')'); }
+          }
+          if(!successful)throw new Error('No successful Naver API requests');
+          const editionUrls=['A','B'].map(section=>'https://www.mk.co.kr/today-paper?date='+today.replaceAll('-','')+'&section='+section);
+          const result={date:today,collectedAt:now.toISOString(),provider:naver.provider,successfulQueries:successful,editionUrls,articles:[...results.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt))};
+          writeFileSync('mk-morning-source.json',JSON.stringify(result,null,2)+'\n');
+          console.log('Collected '+result.articles.length+' Maeil Business News links; '+successful+' successful queries.');
+          JS
+      - name: Save source index in dedicated branch
+        run: |
+          set -eu
+          git config user.name "bruce-content-bot"
+          git config user.email "bruce-content-bot@users.noreply.github.com"
+          blob="$(git hash-object -w mk-morning-source.json)"
+          tree="$(printf '100644 blob %s\tlatest.json\n' "$blob" | git mktree)"
+          if git fetch -q origin refs/heads/mk-morning-sources; then
+            parent="$(git rev-parse FETCH_HEAD)"
+            commit="$(git commit-tree "$tree" -p "$parent" -m 'Collect MK candidate links')"
+          else
+            commit="$(git commit-tree "$tree" -m 'Collect MK candidate links')"
+          fi
+          git push origin "$commit":refs/heads/mk-morning-sources
