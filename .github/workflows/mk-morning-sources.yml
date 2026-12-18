@@ -45,19 +45,22 @@ jobs:
           const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
           const now = new Date();
           const dayMs = 86400000;
-          const queries = ['매일경제','매일경제 경제','매일경제 증권','매일경제 기업','매일경제 국제','매일경제 정치','매일경제 유통','매일경제 소비','매일경제 마케팅','매일경제 브랜드','매일경제 뷰티','매일경제 식품','매일경제 광고','매일경제 플랫폼','매일경제 패션','매일경제 트렌드'];
+          const queries = ['매일경제','매일경제 경제','매일경제 증권','매일경제 기업','매일경제 국제','매일경제 정치','매일경제 유통','매일경제 소비','매일경제 마케팅','매일경제 브랜드','매일경제 뷰티','매일경제 식품','매일경제 광고','매일경제 플랫폼','매일경제 패션','매일경제 트렌드','경제','기업','유통','소비 트렌드','광고 마케팅','화장품','패션','금리','글로벌 산업','브랜드'];
           const results = new Map();
+          let totalItems=0, mkItems=0;
           let successful=0;
           for (const query of queries) {
             try {
               const items = await naver.search('news',query,{sort:'date',display:100});
-              successful++;
+              successful++; totalItems+=items.length;
               for (const item of items) {
                 const stamp = Date.parse(item.pubDate);
                 if(!Number.isFinite(stamp) || stamp<now.valueOf()-2*dayMs || stamp>now.valueOf()+300000) continue;
                 let u;
                 try { u=new URL(item.originallink); } catch { continue; }
-                if(!['www.mk.co.kr','mk.co.kr','m.mk.co.kr'].includes(u.hostname)||!/^\/news\/[^/]+\/\d+/.test(u.pathname)) continue;
+                if(!['www.mk.co.kr','mk.co.kr','m.mk.co.kr'].includes(u.hostname)) continue;
+                mkItems++;
+                if(!/^\/(?:news\/[^/]+\/|article\/)\d+/.test(u.pathname)) continue;
                 u.protocol='https:';u.hostname='www.mk.co.kr';u.search='';u.hash='';
                 const article=results.get(u.href)??{url:u.href,publishedAt:new Date(stamp).toISOString(),queries:[]};
                 if(!article.queries.includes(query))article.queries.push(query);
@@ -66,8 +69,9 @@ jobs:
             } catch(error) { console.warn('Naver search failed for query '+query+' ('+(error.status||'request error')+')'); }
           }
           if(!successful)throw new Error('No successful Naver API requests');
+          if(!results.size)throw new Error('No verified MK article URLs; prior source index preserved');
           const editionUrls=['A','B'].map(section=>'https://www.mk.co.kr/today-paper?date='+today.replaceAll('-','')+'&section='+section);
-          const result={date:today,collectedAt:now.toISOString(),provider:naver.provider,successfulQueries:successful,editionUrls,articles:[...results.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt))};
+          const result={date:today,collectedAt:now.toISOString(),provider:naver.provider,successfulQueries:successful,totalItems,mkItems,editionUrls,articles:[...results.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt))};
           writeFileSync('mk-morning-source.json',JSON.stringify(result,null,2)+'\n');
           console.log('Collected '+result.articles.length+' Maeil Business News links; '+successful+' successful queries.');
           JS
