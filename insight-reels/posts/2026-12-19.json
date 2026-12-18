@@ -80,7 +80,7 @@
     "tags": "메가박스,메가박스 낮잠,극장 마케팅,영화관 이벤트,리클라이너,OTT 시대 극장,경험 마케팅,공간 마케팅,집중력,브루스 인사이트",
     "altered": true
   },
-  "status": "scheduled",
+  "status": "publishing",
   "credits": {
     "higgsfield": 6.0,
     "elevenlabs": 258
@@ -90,5 +90,7 @@
   "cover_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/9f349b24-b9b8-46a3-938c-75b3caace7cb.jpg",
   "qa_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/152be81f-1642-4539-9da9-504c92d1d82d.jpg",
   "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-19.mp4",
-  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-19.jpg"
+  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-19.jpg",
+  "claimed_by": "50407650649",
+  "claimed_at": "2026-12-18T23:08:47.478649Z"
 }
