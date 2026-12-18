@@ -26,12 +26,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: .github/workflows/mk-morning-sources.yml
+          sparse-checkout: |
+            .github/workflows/mk-morning-sources.yml
+            src/naver/openapi.js
+            src/lib/http.js
+            package.json
           sparse-checkout-cone-mode: false
           filter: blob:none
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Collect exact paper edition
         run: |
           python - <<'PY'
@@ -48,29 +55,40 @@ jobs:
                   self.section=section
                   self.page=None
                   self.in_article=False
+                  self.title=False
                   self.rows=[]
               def handle_starttag(self, tag, attrs):
                   attrs=dict(attrs)
                   css=attrs.get('class','').split()
-                  if tag=='div' and 'today_list_news' in css:
+                  if tag=='li' and 'cate_page_node' in css:
                       self.page=attrs.get('data-page_no')
-                  if tag=='li' and 'today_list_wrap' in css:
+                  if tag=='li' and 'news_node' in css:
                       self.in_article=True
                   if tag=='a' and self.in_article and self.page:
                       url=attrs.get('href','')
                       parts=urlsplit(url)
                       if parts.hostname in ('m.mk.co.kr','mk.co.kr','www.mk.co.kr') and re.fullmatch(r'/news/[^/]+/\d+',parts.path):
-                          self.rows.append({'section':self.section,'page':self.page,'url':'https://www.mk.co.kr'+parts.path})
+                          self.rows.append({'section':self.section,'page':self.page,'url':'https://www.mk.co.kr'+parts.path,'title':''})
+                  if tag=='h3' and 'news_ttl' in css and self.in_article and self.rows:
+                      self.title=True
+                  elif tag=='span' and self.title:
+                      self.title=False
+              def handle_data(self, data):
+                  if self.title:
+                      self.rows[-1]['title']+=data.strip()
               def handle_endtag(self, tag):
                   if tag=='li':
                       self.in_article=False
+                  if tag=='h3':
+                      self.title=False
           rows=[]
           sections=[]
           for section in ('A','B'):
-              url='https://m.mk.co.kr/today-paper?date='+today.replace('-','')+'&section='+section
-              with urllib.request.urlopen(url,timeout=30) as response:
+              url='https://www.mk.co.kr/today-paper?date='+today.replace('-','')+'&section='+section
+              request=urllib.request.Request(url,headers={'User-Agent':'BruceMorningBrief/1.0'})
+              with urllib.request.urlopen(request,timeout=30) as response:
                   html=response.read().decode('utf-8')
-              if not re.search(r'class="dropbtn_right">\s*'+re.escape(date_label),html):
+              if not re.search(r'class="date">\s*'+re.escape(date_label),html):
                   raise RuntimeError('Requested edition date not confirmed: '+section)
               parser=Edition(section)
               parser.feed(html)
@@ -87,6 +105,41 @@ jobs:
               f.write('\n')
           print('Verified edition:', today, status, len(dedup),'article links')
           PY
+      - name: Match each paper article with Naver News API
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: |
+          node --input-type=module <<'JS'
+          import { naverClient } from './src/naver/openapi.js';
+          import { readFileSync, writeFileSync } from 'node:fs';
+          const path='mk-morning-source.json';
+          const index=JSON.parse(readFileSync(path,'utf8'));
+          let matched=0, successful=0, failed=0;
+          if(index.articles.length){
+            const naver=naverClient();
+            for(const article of index.articles){
+              const articleId=new URL(article.url).pathname.split('/').at(-1);
+              if(!article.title)continue;
+              try {
+                const found=await naver.search('news',article.title.slice(0,85),{sort:'sim',display:10});
+                successful++;
+                for(const candidate of found){
+                  let original,link;
+                  try{original=new URL(candidate.originallink);link=new URL(candidate.link);}catch{continue;}
+                  if(!['www.mk.co.kr','m.mk.co.kr','mk.co.kr'].includes(original.hostname)||original.pathname.split('/').at(-1)!==articleId) continue;
+                  const match=link.pathname.match(/\/article\/009\/(\d+)/);
+                  if(!['n.news.naver.com','news.naver.com'].includes(link.hostname)||!match)continue;
+                  article.naverUrl='https://n.news.naver.com/mnews/article/009/'+match[1];
+                  matched++;break;
+                }
+              } catch(error) { failed++; }
+            }
+          }
+          index.naverMatch={matched,successful,failed};
+          writeFileSync(path,JSON.stringify(index,null,2)+'\n');
+          console.log('Naver exact original-ID matches: '+matched+'/'+index.articles.length);
+          JS
       - name: Save source index in dedicated branch
         run: |
           set -eu
