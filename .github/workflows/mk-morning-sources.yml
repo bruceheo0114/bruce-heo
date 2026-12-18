@@ -1,6 +1,7 @@
 name: MK morning source collection
 
-# 조간 브리핑 후보 URL만 수집. 개인 요약은 별도 비공개 사이트에서 작성.
+# 매일경제 공식 '오늘의 매경'에 올라온 당일 지면 목차만 수집한다.
+# 네이버 신문보기는 자동 수집을 허용하지 않으므로 동일한 실제 지면의 공식 목차를 사용한다.
 on:
   schedule:
     - cron: "43 20 * * *"  # 05:43 KST
@@ -22,59 +23,70 @@ jobs:
     timeout-minutes: 10
     env:
       TZ: Asia/Seoul
-      NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
-      NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            src/naver/openapi.js
-            src/lib/http.js
-            package.json
+          sparse-checkout: .github/workflows/mk-morning-sources.yml
           sparse-checkout-cone-mode: false
           filter: blob:none
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 22
-      - name: Collect via Naver News Search
+          python-version: "3.12"
+      - name: Collect exact paper edition
         run: |
-          node --input-type=module <<'JS'
-          import { naverClient } from './src/naver/openapi.js';
-          import { writeFileSync } from 'node:fs';
-          const naver = naverClient();
-          const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
-          const now = new Date();
-          const dayMs = 86400000;
-          const queries = ['매일경제','매일경제 경제','매일경제 증권','매일경제 기업','매일경제 국제','매일경제 정치','매일경제 유통','매일경제 소비','매일경제 마케팅','매일경제 브랜드','매일경제 뷰티','매일경제 식품','매일경제 광고','매일경제 플랫폼','매일경제 패션','매일경제 트렌드','경제','기업','유통','소비 트렌드','광고 마케팅','화장품','패션','금리','글로벌 산업','브랜드'];
-          const results = new Map();
-          let totalItems=0, mkItems=0;
-          let successful=0;
-          for (const query of queries) {
-            try {
-              const items = await naver.search('news',query,{sort:'date',display:100});
-              successful++; totalItems+=items.length;
-              for (const item of items) {
-                const stamp = Date.parse(item.pubDate);
-                if(!Number.isFinite(stamp) || stamp<now.valueOf()-2*dayMs || stamp>now.valueOf()+300000) continue;
-                let u;
-                try { u=new URL(item.originallink); } catch { continue; }
-                if(!['www.mk.co.kr','mk.co.kr','m.mk.co.kr'].includes(u.hostname)) continue;
-                mkItems++;
-                if(!/^\/(?:news\/[^/]+\/|article\/)\d+/.test(u.pathname)) continue;
-                u.protocol='https:';u.hostname='www.mk.co.kr';u.search='';u.hash='';
-                const article=results.get(u.href)??{url:u.href,publishedAt:new Date(stamp).toISOString(),queries:[]};
-                if(!article.queries.includes(query))article.queries.push(query);
-                results.set(u.href,article);
-              }
-            } catch(error) { console.warn('Naver search failed for query '+query+' ('+(error.status||'request error')+')'); }
-          }
-          if(!successful)throw new Error('No successful Naver API requests');
-          if(!results.size)throw new Error('No verified MK article URLs; prior source index preserved');
-          const editionUrls=['A','B'].map(section=>'https://www.mk.co.kr/today-paper?date='+today.replaceAll('-','')+'&section='+section);
-          const result={date:today,collectedAt:now.toISOString(),provider:naver.provider,successfulQueries:successful,totalItems,mkItems,editionUrls,articles:[...results.values()].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt))};
-          writeFileSync('mk-morning-source.json',JSON.stringify(result,null,2)+'\n');
-          console.log('Collected '+result.articles.length+' Maeil Business News links; '+successful+' successful queries.');
-          JS
+          python - <<'PY'
+          import datetime as dt
+          import json, re, urllib.request
+          from html.parser import HTMLParser
+          from zoneinfo import ZoneInfo
+          from urllib.parse import urlsplit
+          today=dt.datetime.now(ZoneInfo('Asia/Seoul')).date().isoformat()
+          date_label=today.replace('-', '.')
+          class Edition(HTMLParser):
+              def __init__(self, section):
+                  super().__init__()
+                  self.section=section
+                  self.page=None
+                  self.in_article=False
+                  self.rows=[]
+              def handle_starttag(self, tag, attrs):
+                  attrs=dict(attrs)
+                  css=attrs.get('class','').split()
+                  if tag=='div' and 'today_list_news' in css:
+                      self.page=attrs.get('data-page_no')
+                  if tag=='li' and 'today_list_wrap' in css:
+                      self.in_article=True
+                  if tag=='a' and self.in_article and self.page:
+                      url=attrs.get('href','')
+                      parts=urlsplit(url)
+                      if parts.hostname in ('m.mk.co.kr','mk.co.kr','www.mk.co.kr') and re.fullmatch(r'/news/[^/]+/\d+',parts.path):
+                          self.rows.append({'section':self.section,'page':self.page,'url':'https://www.mk.co.kr'+parts.path})
+              def handle_endtag(self, tag):
+                  if tag=='li':
+                      self.in_article=False
+          rows=[]
+          sections=[]
+          for section in ('A','B'):
+              url='https://m.mk.co.kr/today-paper?date='+today.replace('-','')+'&section='+section
+              with urllib.request.urlopen(url,timeout=30) as response:
+                  html=response.read().decode('utf-8')
+              if not re.search(r'class="dropbtn_right">\s*'+re.escape(date_label),html):
+                  raise RuntimeError('Requested edition date not confirmed: '+section)
+              parser=Edition(section)
+              parser.feed(html)
+              no_edition='지면이 발행되지 않은 날짜입니다' in html
+              if not parser.rows and not no_edition:
+                  raise RuntimeError('No verified articles or no-edition marker: '+section)
+              rows.extend(parser.rows)
+              sections.append({'section':section,'url':url,'count':len(parser.rows),'noEdition':no_edition})
+          dedup=list({row['url']:row for row in rows}.values())
+          status='edition' if dedup else 'no-edition'
+          result={'date':today,'collectedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'status':status,'source':'매일경제 오늘의 매경 공식 지면목차','sections':sections,'articles':dedup}
+          with open('mk-morning-source.json','w',encoding='utf-8') as f:
+              json.dump(result,f,ensure_ascii=False,indent=2)
+              f.write('\n')
+          print('Verified edition:', today, status, len(dedup),'article links')
+          PY
       - name: Save source index in dedicated branch
         run: |
           set -eu
@@ -84,8 +96,8 @@ jobs:
           tree="$(printf '100644 blob %s\tlatest.json\n' "$blob" | git mktree)"
           if git fetch -q origin refs/heads/mk-morning-sources; then
             parent="$(git rev-parse FETCH_HEAD)"
-            commit="$(git commit-tree "$tree" -p "$parent" -m 'Collect MK candidate links')"
+            commit="$(git commit-tree "$tree" -p "$parent" -m 'Collect official MK paper links')"
           else
-            commit="$(git commit-tree "$tree" -m 'Collect MK candidate links')"
+            commit="$(git commit-tree "$tree" -m 'Collect official MK paper links')"
           fi
           git push origin "$commit":refs/heads/mk-morning-sources
