@@ -1,11 +1,369 @@
 {
   "date": "2026-12-18",
-  "collectedAt": "2026-12-18T04:18:16.972Z",
+  "collectedAt": "2026-12-18T04:20:26.695Z",
   "provider": "API HUB",
-  "successfulQueries": 16,
+  "successfulQueries": 26,
+  "totalItems": 2592,
+  "mkItems": 109,
   "editionUrls": [
     "https://www.mk.co.kr/today-paper?date=20261218&section=A",
     "https://www.mk.co.kr/today-paper?date=20261218&section=B"
   ],
-  "articles": []
+  "articles": [
+    {
+      "url": "https://www.mk.co.kr/article/12237685",
+      "publishedAt": "2026-12-18T04:13:00.000Z",
+      "queries": [
+        "기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237674",
+      "publishedAt": "2026-12-18T03:19:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 정치"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237654",
+      "publishedAt": "2026-12-18T02:26:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237652",
+      "publishedAt": "2026-12-18T02:23:00.000Z",
+      "queries": [
+        "패션"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237649",
+      "publishedAt": "2026-12-18T02:21:00.000Z",
+      "queries": [
+        "소비 트렌드"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237462",
+      "publishedAt": "2026-12-18T00:09:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237430",
+      "publishedAt": "2026-12-17T23:18:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237349",
+      "publishedAt": "2026-12-17T21:17:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 증권",
+        "매일경제 기업",
+        "매일경제 유통"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237070",
+      "publishedAt": "2026-12-17T10:29:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237043",
+      "publishedAt": "2026-12-17T09:12:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 증권",
+        "매일경제 기업",
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237045",
+      "publishedAt": "2026-12-17T09:12:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 증권",
+        "매일경제 기업",
+        "매일경제 광고",
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237044",
+      "publishedAt": "2026-12-17T09:12:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 기업",
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237000",
+      "publishedAt": "2026-12-17T08:39:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12237003",
+      "publishedAt": "2026-12-17T08:39:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 소비"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236997",
+      "publishedAt": "2026-12-17T08:37:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236995",
+      "publishedAt": "2026-12-17T08:37:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 정치"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236988",
+      "publishedAt": "2026-12-17T08:35:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236919",
+      "publishedAt": "2026-12-17T08:27:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 소비"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236923",
+      "publishedAt": "2026-12-17T08:27:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 증권",
+        "매일경제 기업",
+        "매일경제 유통"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236918",
+      "publishedAt": "2026-12-17T08:27:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236906",
+      "publishedAt": "2026-12-17T08:26:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 기업",
+        "매일경제 트렌드"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236880",
+      "publishedAt": "2026-12-17T08:16:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 국제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236730",
+      "publishedAt": "2026-12-17T07:05:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 증권",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236689",
+      "publishedAt": "2026-12-17T06:25:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236635",
+      "publishedAt": "2026-12-17T05:19:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 증권",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236580",
+      "publishedAt": "2026-12-17T04:22:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236560",
+      "publishedAt": "2026-12-17T02:36:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 기업",
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236467",
+      "publishedAt": "2026-12-17T01:22:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 정치"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12236146",
+      "publishedAt": "2026-12-16T21:01:00.000Z",
+      "queries": [
+        "매일경제",
+        "매일경제 경제",
+        "매일경제 소비",
+        "매일경제 식품",
+        "매일경제 광고"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235951",
+      "publishedAt": "2026-12-16T09:00:00.000Z",
+      "queries": [
+        "매일경제 기업",
+        "매일경제 유통",
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235948",
+      "publishedAt": "2026-12-16T08:58:00.000Z",
+      "queries": [
+        "매일경제 기업",
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235944",
+      "publishedAt": "2026-12-16T08:53:00.000Z",
+      "queries": [
+        "매일경제 기업",
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235893",
+      "publishedAt": "2026-12-16T08:37:00.000Z",
+      "queries": [
+        "매일경제 플랫폼"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235865",
+      "publishedAt": "2026-12-16T08:32:00.000Z",
+      "queries": [
+        "매일경제 증권",
+        "매일경제 기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235770",
+      "publishedAt": "2026-12-16T08:09:00.000Z",
+      "queries": [
+        "매일경제 정치"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235756",
+      "publishedAt": "2026-12-16T08:07:00.000Z",
+      "queries": [
+        "매일경제 소비"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235749",
+      "publishedAt": "2026-12-16T08:06:00.000Z",
+      "queries": [
+        "매일경제 기업"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235722",
+      "publishedAt": "2026-12-16T07:55:00.000Z",
+      "queries": [
+        "매일경제 국제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235707",
+      "publishedAt": "2026-12-16T07:28:00.000Z",
+      "queries": [
+        "매일경제 기업",
+        "매일경제 국제"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235686",
+      "publishedAt": "2026-12-16T07:12:00.000Z",
+      "queries": [
+        "매일경제 브랜드"
+      ]
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12235607",
+      "publishedAt": "2026-12-16T06:10:00.000Z",
+      "queries": [
+        "매일경제 증권",
+        "매일경제 기업"
+      ]
+    }
+  ]
 }
