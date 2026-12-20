@@ -1,102 +1,123 @@
 {
- "date": "2026-12-21",
- "type": "carousel",
- "series": "weekly_issues",
- "title": "이번 주 마케팅 이슈 10 (2026년 12월 3주)",
- "sources": [
-  "https://www.economytalk.kr/news/articleView.html?idxno=425877",
-  "https://adigitalboom.com/campaigns/christmas-ads-2026/",
-  "https://www.mirae-biz.com/news/articleView.html?idxno=114620",
-  "https://www.truthdaily.co.kr/news/articleView.html?idxno=7735",
-  "https://www.inc.com/nick-hobson/after-2-years-of-ai-holiday-ads-coca-cola-just-made-a-surprising-u-turn/91451537",
-  "https://www.nocutnews.co.kr/news/6624330",
-  "https://www.mk.co.kr/news/business/12237507",
-  "https://www.kansascity.com/living/article318552765.html",
-  "https://www.mk.co.kr/news/business/12236466",
-  "https://www.segye.com/newsView/20261218503662"
- ],
- "checks": [
-  {
-   "no": 1,
-   "published": "2026-12-15",
-   "executed": "2026-12-07",
-   "urls": [
-    "https://www.economytalk.kr/news/articleView.html?idxno=425877"
-   ]
-  },
-  {
-   "no": 2,
-   "published": "2026-12-14",
-   "executed": "2026-11-01",
-   "urls": [
-    "https://adigitalboom.com/campaigns/christmas-ads-2026/"
-   ]
-  },
-  {
-   "no": 3,
-   "published": "2026-12-20",
-   "executed": "2026-11-19",
-   "urls": [
-    "https://www.mirae-biz.com/news/articleView.html?idxno=114620"
-   ]
-  },
-  {
-   "no": 4,
-   "published": "2026-12-19",
-   "executed": "2026-12-18",
-   "urls": [
-    "https://www.truthdaily.co.kr/news/articleView.html?idxno=7735"
-   ]
-  },
-  {
-   "no": 5,
-   "published": "2026-12-15",
-   "executed": "2026-12",
-   "urls": [
-    "https://www.inc.com/nick-hobson/after-2-years-of-ai-holiday-ads-coca-cola-just-made-a-surprising-u-turn/91451537"
-   ]
-  },
-  {
-   "no": 6,
-   "published": "2026-12-20",
-   "executed": "2026-12",
-   "urls": [
-    "https://www.nocutnews.co.kr/news/6624330"
-   ]
-  },
-  {
-   "no": 7,
-   "published": "2026-12-18",
-   "executed": "2026-12-13",
-   "urls": [
-    "https://www.mk.co.kr/news/business/12237507"
-   ]
-  },
-  {
-   "no": 8,
-   "published": "2026-12-14",
-   "executed": "2026-12",
-   "urls": [
-    "https://www.kansascity.com/living/article318552765.html"
-   ]
-  },
-  {
-   "no": 9,
-   "published": "2026-12-17",
-   "executed": "2026-12-17",
-   "urls": [
-    "https://www.mk.co.kr/news/business/12236466"
-   ]
-  },
-  {
-   "no": 10,
-   "published": "2026-12-18",
-   "executed": "2026-11-26",
-   "urls": [
+  "date": "2026-12-21",
+  "type": "carousel",
+  "series": "weekly_issues",
+  "title": "이번 주 마케팅 이슈 10 (2026년 12월 3주)",
+  "sources": [
+    "https://www.economytalk.kr/news/articleView.html?idxno=425877",
+    "https://adigitalboom.com/campaigns/christmas-ads-2026/",
+    "https://www.mirae-biz.com/news/articleView.html?idxno=114620",
+    "https://www.truthdaily.co.kr/news/articleView.html?idxno=7735",
+    "https://www.inc.com/nick-hobson/after-2-years-of-ai-holiday-ads-coca-cola-just-made-a-surprising-u-turn/91451537",
+    "https://www.nocutnews.co.kr/news/6624330",
+    "https://www.mk.co.kr/news/business/12237507",
+    "https://www.kansascity.com/living/article318552765.html",
+    "https://www.mk.co.kr/news/business/12236466",
     "https://www.segye.com/newsView/20261218503662"
-   ]
-  }
- ],
- "status": "render",
- "caption": "🎂 60만 원짜리 호텔 케이크가 완판되는 사이, 편의점은 1만 원대 케이크로 맞불을 놨어요. 지난주 마케팅 이슈 10개, 넘겨서 보세요.\n\n1️⃣ HD현대중공업 산타 광고, 7일 만에 1000만 뷰\n산타가 울산조선소에 선박을 주문하는 영상이 공개 7일 만에 1000만 회를 넘겼어요. 임직원이 대거 출연했어요.\n\n2️⃣ 영국 아고스, 크리스마스 광고 조회 1위\n올해 크리스마스 광고 11편 가운데 유튜브 조회 1위(3240만 회)였어요. 유료 집행이 섞인 숫자라는 점은 감안해야 해요.\n\n3️⃣ 칸쵸 첫 팝업, 30일 만에 6만 명\n'악당 칸쵸 찾기' 세계관을 잠실 크리스마스 마켓에 옮겨, 개장 30일 만에 누적 방문객 6만 명을 넘겼어요(회사 발표).\n\n4️⃣ 치이카와 해피밀, 2차도 당일 품절\n맥도날드는 2차 판매부터 1인 4세트로 제한했는데도 대부분 매장에서 동났어요. GS25 굿즈는 일주일 만에 5만 개가 팔렸어요.\n\n5️⃣ 코카콜라, AI 크리스마스 광고 2년 만에 접어요\n2024·2025년 AI 광고가 혹평을 받은 뒤, 올해 미국 광고는 실제 배우와 카메라로 찍었어요.\n\n6️⃣ 크리스마스 케이크, 1만 원대와 60만 원\n호텔은 트러플을 넣은 60만 원 한정판까지 완판했고, 편의점·마트는 1만~2만 원대 실속형으로 맞섰어요.\n\n7️⃣ 파르나스 브랜드 필름, 5일 만에 1000만\n신세경 주연, 이재한 감독 연출의 첫 통합 브랜드 필름이 유튜브·인스타그램 합산 1000만 회를 넘겼어요.\n\n8️⃣ 2.99달러 트레이더조 가방, 리셀가는 수천 달러\n매장에서만 파는 토트백이 온라인에서 수천 달러에 거래되고, 이베이엔 5만 달러 매물까지 올라왔어요.\n\n9️⃣ BMW 온라인 한정판, 9종이 1분 만에 완판\n올해 온라인 한정판 48종 중 9종이 1분 만에 팔렸고, BMW 샵 온라인 누적 방문자는 1000만 명을 넘겼어요.\n\n🔟 샤브올데이 셰프 협업, 19일 만에 56만 명\n'나폴리 맛피아'와 만든 리조또·파스타를 추가금 없이 내놓자 19일 만에 56만 명이 찾았어요.\n\n📌 열 이슈를 꿰는 한 줄\n산타 광고 두 편이 1000만 뷰, 2.99달러 가방이 수천 달러. 연말에 팔린 건 가격이 아니라 '나도 거기 있었다'는 증거였어요.\n\n💬 우리 브랜드엔 줄 서서 살 물건이 있나요? 있다면 이름 하나, 없다면 '없음'으로 답해 주세요.\n\n출처: 이코노미톡뉴스(12/15), Digital Boom(12/14), 미래경제(12/20), 트루스데일리(12/19), Inc.(12/15), 노컷뉴스(12/20), 매일경제(12/18·12/17), Kansas City Star(12/14), 세계일보(12/18)\n\n내년 1월 한정판 기획 회의 전에, 1분 완판과 당일 품절이 나온 4번·9번을 다시 꺼내 보세요. 저장해 두면 바로 찾을 수 있어요.\n\n#브루스매거진 #치이카와 #크리스마스광고 #한정판마케팅 #케이크양극화"
+  ],
+  "checks": [
+    {
+      "no": 1,
+      "published": "2026-12-15",
+      "executed": "2026-12-07",
+      "urls": [
+        "https://www.economytalk.kr/news/articleView.html?idxno=425877"
+      ]
+    },
+    {
+      "no": 2,
+      "published": "2026-12-14",
+      "executed": "2026-11-01",
+      "urls": [
+        "https://adigitalboom.com/campaigns/christmas-ads-2026/"
+      ]
+    },
+    {
+      "no": 3,
+      "published": "2026-12-20",
+      "executed": "2026-11-19",
+      "urls": [
+        "https://www.mirae-biz.com/news/articleView.html?idxno=114620"
+      ]
+    },
+    {
+      "no": 4,
+      "published": "2026-12-19",
+      "executed": "2026-12-18",
+      "urls": [
+        "https://www.truthdaily.co.kr/news/articleView.html?idxno=7735"
+      ]
+    },
+    {
+      "no": 5,
+      "published": "2026-12-15",
+      "executed": "2026-12",
+      "urls": [
+        "https://www.inc.com/nick-hobson/after-2-years-of-ai-holiday-ads-coca-cola-just-made-a-surprising-u-turn/91451537"
+      ]
+    },
+    {
+      "no": 6,
+      "published": "2026-12-20",
+      "executed": "2026-12",
+      "urls": [
+        "https://www.nocutnews.co.kr/news/6624330"
+      ]
+    },
+    {
+      "no": 7,
+      "published": "2026-12-18",
+      "executed": "2026-12-13",
+      "urls": [
+        "https://www.mk.co.kr/news/business/12237507"
+      ]
+    },
+    {
+      "no": 8,
+      "published": "2026-12-14",
+      "executed": "2026-12",
+      "urls": [
+        "https://www.kansascity.com/living/article318552765.html"
+      ]
+    },
+    {
+      "no": 9,
+      "published": "2026-12-17",
+      "executed": "2026-12-17",
+      "urls": [
+        "https://www.mk.co.kr/news/business/12236466"
+      ]
+    },
+    {
+      "no": 10,
+      "published": "2026-12-18",
+      "executed": "2026-11-26",
+      "urls": [
+        "https://www.segye.com/newsView/20261218503662"
+      ]
+    }
+  ],
+  "status": "scheduled",
+  "caption": "🎂 60만 원짜리 호텔 케이크가 완판되는 사이, 편의점은 1만 원대 케이크로 맞불을 놨어요. 지난주 마케팅 이슈 10개, 넘겨서 보세요.\n\n1️⃣ HD현대중공업 산타 광고, 7일 만에 1000만 뷰\n산타가 울산조선소에 선박을 주문하는 영상이 공개 7일 만에 1000만 회를 넘겼어요. 임직원이 대거 출연했어요.\n\n2️⃣ 영국 아고스, 크리스마스 광고 조회 1위\n올해 크리스마스 광고 11편 가운데 유튜브 조회 1위(3240만 회)였어요. 유료 집행이 섞인 숫자라는 점은 감안해야 해요.\n\n3️⃣ 칸쵸 첫 팝업, 30일 만에 6만 명\n'악당 칸쵸 찾기' 세계관을 잠실 크리스마스 마켓에 옮겨, 개장 30일 만에 누적 방문객 6만 명을 넘겼어요(회사 발표).\n\n4️⃣ 치이카와 해피밀, 2차도 당일 품절\n맥도날드는 2차 판매부터 1인 4세트로 제한했는데도 대부분 매장에서 동났어요. GS25 굿즈는 일주일 만에 5만 개가 팔렸어요.\n\n5️⃣ 코카콜라, AI 크리스마스 광고 2년 만에 접어요\n2024·2025년 AI 광고가 혹평을 받은 뒤, 올해 미국 광고는 실제 배우와 카메라로 찍었어요.\n\n6️⃣ 크리스마스 케이크, 1만 원대와 60만 원\n호텔은 트러플을 넣은 60만 원 한정판까지 완판했고, 편의점·마트는 1만~2만 원대 실속형으로 맞섰어요.\n\n7️⃣ 파르나스 브랜드 필름, 5일 만에 1000만\n신세경 주연, 이재한 감독 연출의 첫 통합 브랜드 필름이 유튜브·인스타그램 합산 1000만 회를 넘겼어요.\n\n8️⃣ 2.99달러 트레이더조 가방, 리셀가는 수천 달러\n매장에서만 파는 토트백이 온라인에서 수천 달러에 거래되고, 이베이엔 5만 달러 매물까지 올라왔어요.\n\n9️⃣ BMW 온라인 한정판, 9종이 1분 만에 완판\n올해 온라인 한정판 48종 중 9종이 1분 만에 팔렸고, BMW 샵 온라인 누적 방문자는 1000만 명을 넘겼어요.\n\n🔟 샤브올데이 셰프 협업, 19일 만에 56만 명\n'나폴리 맛피아'와 만든 리조또·파스타를 추가금 없이 내놓자 19일 만에 56만 명이 찾았어요.\n\n📌 열 이슈를 꿰는 한 줄\n산타 광고 두 편이 1000만 뷰, 2.99달러 가방이 수천 달러. 연말에 팔린 건 가격이 아니라 '나도 거기 있었다'는 증거였어요.\n\n💬 우리 브랜드엔 줄 서서 살 물건이 있나요? 있다면 이름 하나, 없다면 '없음'으로 답해 주세요.\n\n출처: 이코노미톡뉴스(12/15), Digital Boom(12/14), 미래경제(12/20), 트루스데일리(12/19), Inc.(12/15), 노컷뉴스(12/20), 매일경제(12/18·12/17), Kansas City Star(12/14), 세계일보(12/18)\n\n내년 1월 한정판 기획 회의 전에, 1분 완판과 당일 품절이 나온 4번·9번을 다시 꺼내 보세요. 저장해 두면 바로 찾을 수 있어요.\n\n#브루스매거진 #치이카와 #크리스마스광고 #한정판마케팅 #케이크양극화",
+  "images": [
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_01.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_02.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_03.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_04.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_05.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_06.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_07.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-21/card_08.jpg"
+  ],
+  "images_backup": [
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_01.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_02.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_03.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_04.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_05.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_06.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_07.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-21/card_08.jpg"
+  ],
+  "qa_url": "https://bruceheo.com/insight-reels/media/2026-12-21/qa.jpg"
 }
