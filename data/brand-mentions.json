@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-14T00:45:49.886Z",
+  "generated_at": "2026-12-20T15:13:33.478Z",
   "window": {
-    "since": "2026-12-07",
-    "until": "2026-12-14"
+    "since": "2026-12-14",
+    "until": "2026-12-21"
   },
   "source": "네이버 검색 API(블로그·카페·뉴스) · API HUB",
   "counts": {
-    "blog": 0,
+    "blog": 1,
     "cafearticle": 0,
     "news": 0
   },
-  "mentions": []
+  "mentions": [
+    {
+      "type": "blog",
+      "query": "허보람 마케터",
+      "title": "AI가 답을 만드는 시대, 진짜 경쟁력은 무엇을 선택할지 아는 능력이....",
+      "description": "설계한다 저자: 허보람 AI는 답을 만들고 마케터는 맥락을 설계한다 허보람2026슬로디미디어 #AI활용 #AI마케팅 #마케팅기획 #UX기획 #서비스기획 #콘텐츠기획 #기획자의생각 #AI시대의경쟁력 #독서노트 #책리뷰",
+      "by": "PlanLuce's 플랜노트 (Plan Note)",
+      "date": "2026-12-19",
+      "url": "https://blog.naver.com/conwealth/224523012119"
+    }
+  ]
 }
