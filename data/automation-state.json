@@ -1,8 +1,8 @@
 {
   "version": 1,
   "initialized": true,
-  "lastCheckedAt": "2026-12-21T01:43:56.645Z",
-  "lastCheckedCanonicalUrl": "https://brunch.co.kr/@heoboram/234",
+  "lastCheckedAt": "2026-12-21T22:18:00.571Z",
+  "lastCheckedCanonicalUrl": "https://brunch.co.kr/@heoboram/235",
   "reviewSuccessCount": 1,
   "mode": "review",
   "articles": {
@@ -1430,6 +1430,38 @@
       },
       "approvedAt": "2026-12-07T04:50:02.425Z",
       "scheduledAt": "2026-12-28T22:30:00.000Z",
+      "completedAt": null
+    },
+    "235": {
+      "id": "235",
+      "canonicalUrl": "https://brunch.co.kr/@heoboram/235",
+      "title": "2027년 마케팅은 이렇게 흘러갈 것 같습니다.",
+      "publishedAt": "2026-12-21T12:00:19.000Z",
+      "bodyHash": "340f0df235db90d09e66b355675667a309c88326396ec4101254370ab7f3e187",
+      "batchId": "50912575713",
+      "homepage": {
+        "status": "published",
+        "updatedAt": "2026-12-21T22:18:00.571Z"
+      },
+      "package": {
+        "status": "awaiting_review",
+        "manifestPath": "content/235/manifest.json",
+        "generatedAt": null
+      },
+      "linkedin": {
+        "status": "manual_pending",
+        "id": null,
+        "lastAttemptAt": null,
+        "error": null
+      },
+      "instagram": {
+        "status": "manual_pending",
+        "id": null,
+        "lastAttemptAt": null,
+        "error": null
+      },
+      "approvedAt": null,
+      "scheduledAt": null,
       "completedAt": null
     }
   }
