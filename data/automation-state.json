@@ -1444,9 +1444,10 @@
         "updatedAt": "2026-12-21T22:18:00.571Z"
       },
       "package": {
-        "status": "awaiting_review",
+        "status": "generated",
         "manifestPath": "content/235/manifest.json",
-        "generatedAt": null
+        "generatedAt": "2026-12-22T04:54:40.145Z",
+        "approvedAt": "2026-12-22T04:54:53.682Z"
       },
       "linkedin": {
         "status": "manual_pending",
@@ -1455,13 +1456,13 @@
         "error": null
       },
       "instagram": {
-        "status": "manual_pending",
+        "status": "manual_source_ready",
         "id": null,
         "lastAttemptAt": null,
         "error": null
       },
-      "approvedAt": null,
-      "scheduledAt": null,
+      "approvedAt": "2026-12-22T04:54:53.682Z",
+      "scheduledAt": "2027-01-04T22:30:00.000Z",
       "completedAt": null
     }
   }
