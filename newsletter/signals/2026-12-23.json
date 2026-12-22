@@ -1,74 +1,18 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-22T10:53:44.014Z",
+  "generated_at": "2026-12-22T16:37:15.881Z",
   "window": {
-    "since": "2026-12-12",
-    "until": "2026-12-22"
+    "since": "2026-12-13",
+    "until": "2026-12-23"
   },
   "source": "네이버 검색 API(뉴스·블로그) + 데이터랩 검색어 트렌드 · API HUB",
   "note": "국내 사례 후보일 뿐이다. 채택 전에 원문을 열어 날짜·주체·숫자를 확인한다(content/routine_trend_newsletter_prompt.md).",
   "stats": {
     "api_calls": 68,
-    "articles": 1751,
+    "articles": 1757,
     "candidates": 40
   },
   "candidates": [
-    {
-      "keyword": "버드",
-      "title": "'버드' 키우는 네이버…외부 서비스 API 연결 본격 추진",
-      "description": "버드에는 쇼핑·예약·지도·캘린더·메일 등 네이버 주요 서비스가 자체 API로 연동됐다. 네이버는 API 연동을 통해 다른 AI 에이전트보다 최대 8배 빠른 실행 속도를 기록했다고 설명한 바 있다. 실제 API를 연동하면...",
-      "field": "AI 검색",
-      "published": "2026-12-22",
-      "within7": true,
-      "outlets": [
-        "etnews.com",
-        "webeconomy.co.kr",
-        "news.dealsitetv.com",
-        "worktoday.co.kr",
-        "khan.co.kr",
-        "cbci.co.kr",
-        "newsis.com",
-        "yna.co.kr",
-        "zdnet.co.kr",
-        "hankyung.com"
-      ],
-      "signals": [
-        "8배",
-        "60개",
-        "100개"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "etnews.com",
-          "date": "2026-12-22",
-          "url": "https://www.etnews.com/20261222000295"
-        },
-        {
-          "outlet": "webeconomy.co.kr",
-          "date": "2026-12-21",
-          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2424892"
-        },
-        {
-          "outlet": "news.dealsitetv.com",
-          "date": "2026-12-21",
-          "url": "https://news.dealsitetv.com/articles/180325"
-        },
-        {
-          "outlet": "worktoday.co.kr",
-          "date": "2026-12-21",
-          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94196"
-        },
-        {
-          "outlet": "khan.co.kr",
-          "date": "2026-12-21",
-          "url": "https://www.khan.co.kr/article/202612211301001"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 21.99,
-      "score": 25.5
-    },
     {
       "keyword": "한진그룹",
       "title": "한진그룹, 80주년 CI 캠페인 영상으로 공공브랜드 대상 'K-콘텐츠 부문 ...",
@@ -137,8 +81,8 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 3.08,
-      "score": 24.1
+      "searchRise": 2.74,
+      "score": 23.7
     },
     {
       "keyword": "피클",
@@ -154,8 +98,8 @@
         "fnnews.com",
         "newsworks.co.kr",
         "lawissue.co.kr",
-        "aitimes.com",
         "magazine.hankyung.com",
+        "aitimes.com",
         "newspim.com",
         "cnbizm.com",
         "e-science.co.kr",
@@ -207,17 +151,18 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.09,
+      "searchRise": 0.91,
       "score": 21.5
     },
     {
       "keyword": "CJ온스타일",
-      "title": "CJ온스타일, 폴더블폰 맞춤형 앱 구현…콘텐츠 커머스 경쟁력 강화",
-      "description": "크리에이터 커머스와 숏폼 취급고가 각각 172%, 129% 늘며 성장세를 이끌었다. 모바일 앱 월간 활성 이용자 수(MAU)도 11% 증가했다. 폴더블폰 시장의 성장세도 주목된다. 시장조사업체 카운터포인트리서치는 올해 말 글로벌...",
+      "title": "CJ온스타일, 폴더블폰 전용 듀얼 스크린 쇼핑 기능 도입",
+      "description": "화면을 좌우 두 영역으로 분할해 한쪽에서는 라이브커머스나 숏폼 영상을 감상하고, 반대쪽에서는 상품 상세 정보와 검색 결과를 끊김 없이 살펴볼 수 있도록 설계한 것이 핵심이다. 홈탭과 검색 등 주요 메뉴 역시 기존...",
       "field": "커머스",
       "published": "2026-12-22",
       "within7": true,
       "outlets": [
+        "s-journal.co.kr",
         "inews24.com",
         "thefirstmedia.net",
         "megaeconomy.co.kr",
@@ -249,6 +194,11 @@
       "exclude": [],
       "links": [
         {
+          "outlet": "s-journal.co.kr",
+          "date": "2026-12-22",
+          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46631"
+        },
+        {
           "outlet": "inews24.com",
           "date": "2026-12-22",
           "url": "http://www.inews24.com/view/9990963"
@@ -267,15 +217,10 @@
           "outlet": "daily.hankooki.com",
           "date": "2026-12-22",
           "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437893"
-        },
-        {
-          "outlet": "fntimes.com",
-          "date": "2026-12-22",
-          "url": "https://www.fntimes.com/html/view.php?ud=20261222141522236923defd0cc_18"
         }
       ],
       "blog7": 100,
-      "searchRise": 1.02,
+      "searchRise": 1,
       "score": 21.5
     },
     {
@@ -330,9 +275,63 @@
           "url": "https://www.slist.kr/news/articleView.html?idxno=791618"
         }
       ],
-      "blog7": 88,
+      "blog7": 75,
       "searchRise": 0,
       "score": 21.5
+    },
+    {
+      "keyword": "버드",
+      "title": "'버드' 키우는 네이버…외부 서비스 API 연결 본격 추진",
+      "description": "버드에는 쇼핑·예약·지도·캘린더·메일 등 네이버 주요 서비스가 자체 API로 연동됐다. 네이버는 API 연동을 통해 다른 AI 에이전트보다 최대 8배 빠른 실행 속도를 기록했다고 설명한 바 있다. 실제 API를 연동하면...",
+      "field": "AI 검색",
+      "published": "2026-12-22",
+      "within7": true,
+      "outlets": [
+        "etnews.com",
+        "webeconomy.co.kr",
+        "news.dealsitetv.com",
+        "khan.co.kr",
+        "cbci.co.kr",
+        "newsis.com",
+        "yna.co.kr",
+        "zdnet.co.kr",
+        "hankyung.com"
+      ],
+      "signals": [
+        "8배",
+        "100개"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "etnews.com",
+          "date": "2026-12-22",
+          "url": "https://www.etnews.com/20261222000295"
+        },
+        {
+          "outlet": "webeconomy.co.kr",
+          "date": "2026-12-21",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2424892"
+        },
+        {
+          "outlet": "news.dealsitetv.com",
+          "date": "2026-12-21",
+          "url": "https://news.dealsitetv.com/articles/180325"
+        },
+        {
+          "outlet": "khan.co.kr",
+          "date": "2026-12-21",
+          "url": "https://www.khan.co.kr/article/202612211301001"
+        },
+        {
+          "outlet": "cbci.co.kr",
+          "date": "2026-12-21",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637960"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 1.62,
+      "score": 20.4
     },
     {
       "keyword": "미래내일 일경험",
@@ -387,7 +386,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.85,
+      "searchRise": 0.81,
       "score": 20.3
     },
     {
@@ -502,7 +501,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.03,
+      "searchRise": 1.02,
       "score": 19.5
     },
     {
@@ -571,7 +570,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.17,
+      "searchRise": 1.21,
       "score": 19.5
     },
     {
@@ -625,7 +624,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.88,
+      "searchRise": 0.86,
       "score": 18.5
     },
     {
@@ -642,8 +641,8 @@
         "it-b.co.kr",
         "beyondpost.co.kr",
         "sisunnews.co.kr",
-        "thebigdata.co.kr",
         "globalepic.co.kr",
+        "thebigdata.co.kr",
         "delighti.co.kr",
         "thepowernews.co.kr",
         "stardailynews.co.kr",
@@ -681,7 +680,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.29,
+      "searchRise": 0.98,
       "score": 18.5
     },
     {
@@ -787,7 +786,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.88,
+      "searchRise": 0.87,
       "score": 17.9
     },
     {
@@ -840,7 +839,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.95,
+      "searchRise": 0.9,
       "score": 17.6
     },
     {
@@ -997,7 +996,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.94,
+      "searchRise": 0.95,
       "score": 16.7
     },
     {
@@ -1049,7 +1048,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.03,
+      "searchRise": 0.88,
       "score": 16.7
     },
     {
@@ -1097,7 +1096,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 1.43,
+      "searchRise": 1.28,
       "score": 16.3
     },
     {
@@ -1149,8 +1148,58 @@
         }
       ],
       "blog7": 3,
-      "searchRise": 1.82,
-      "score": 15.7
+      "searchRise": 0,
+      "score": 13.9
+    },
+    {
+      "keyword": "성신여대",
+      "title": "성신여대, '2026년 소상공인 디지털 특성화대학 성과공유회' 개최",
+      "description": "자동화 ▲라이브커머스·판로 확대 ▲소상공인 맞춤형 멘토링 등으로 구성됐다. 이론 중심에서 벗어나 실제... 수료생들은 온라인 매출 증대, 판매채널 다각화, AI 기반 홍보 콘텐츠 제작, 업무 효율화 등 실질적인 경영...",
+      "field": "커머스",
+      "published": "2026-12-22",
+      "within7": true,
+      "outlets": [
+        "kyosu.net",
+        "news.unn.net",
+        "etoday.co.kr",
+        "asiatime.co.kr",
+        "veritas-a.com",
+        "beyondpost.co.kr",
+        "news1.kr",
+        "dhnews.co.kr"
+      ],
+      "signals": [
+        "154명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "kyosu.net",
+          "date": "2026-12-22",
+          "url": "https://www.kyosu.net/news/articleView.html?idxno=214115"
+        },
+        {
+          "outlet": "news.unn.net",
+          "date": "2026-12-22",
+          "url": "https://news.unn.net/news/articleView.html?idxno=603107"
+        },
+        {
+          "outlet": "etoday.co.kr",
+          "date": "2026-12-22",
+          "url": "https://www.etoday.co.kr/news/view/2664084"
+        },
+        {
+          "outlet": "asiatime.co.kr",
+          "date": "2026-12-22",
+          "url": "https://www.asiatime.co.kr/article/20261222500389"
+        },
+        {
+          "outlet": "veritas-a.com",
+          "date": "2026-12-22",
+          "url": "https://www.veritas-a.com/news/articleView.html?idxno=644446"
+        }
+      ],
+      "score": 13.1
     },
     {
       "keyword": "파르나스호텔앤리조트",
@@ -1488,55 +1537,6 @@
       "score": 12.1
     },
     {
-      "keyword": "성신여대",
-      "title": "성신여대, 소상공인 디지털 특성화대학 성과공유회 개최…154명 수료",
-      "description": "자동화 △라이브커머스·판로 확대 △소상공인 맞춤형 멘토링 등으로 구성됐다. 교육은 AI와 디지털 기술에... 이번 사업의 수료생은 총 154명으로, 성신여대는 온라인 매출 증대와 판매채널 다각화, AI 기반 홍보 콘텐츠...",
-      "field": "커머스",
-      "published": "2026-12-22",
-      "within7": true,
-      "outlets": [
-        "news.unn.net",
-        "etoday.co.kr",
-        "asiatime.co.kr",
-        "veritas-a.com",
-        "beyondpost.co.kr",
-        "news1.kr",
-        "dhnews.co.kr"
-      ],
-      "signals": [
-        "154명"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "news.unn.net",
-          "date": "2026-12-22",
-          "url": "https://news.unn.net/news/articleView.html?idxno=603107"
-        },
-        {
-          "outlet": "etoday.co.kr",
-          "date": "2026-12-22",
-          "url": "https://www.etoday.co.kr/news/view/2664084"
-        },
-        {
-          "outlet": "asiatime.co.kr",
-          "date": "2026-12-22",
-          "url": "https://www.asiatime.co.kr/article/20261222500389"
-        },
-        {
-          "outlet": "veritas-a.com",
-          "date": "2026-12-22",
-          "url": "https://www.veritas-a.com/news/articleView.html?idxno=644446"
-        },
-        {
-          "outlet": "beyondpost.co.kr",
-          "date": "2026-12-22",
-          "url": "http://www.beyondpost.co.kr/view.php?ud=2026122212405688292e75d13a3_30"
-        }
-      ],
-      "score": 11.9
-    },
-    {
       "keyword": "팀리미티드",
       "title": "팀리미티드, 영수증 300만장으로 웰니스 소비 검증",
       "description": "리미티드는 마트·편의점·온라인몰의 구매 패턴을 AI로 분석하며 캠페인 실행과 성과 검증까지 지원한다.... 일시적인 화제와 시장에 안착한 트렌드를 가려낼 수 있다\"며 \"제조사와 유통 브랜드가 리포트에 담긴...",
@@ -1853,7 +1853,6 @@
         "smarttoday.co.kr",
         "sateconomy.co.kr",
         "ddaily.co.kr",
-        "newsis.com",
         "lkp.news",
         "businessplus.kr",
         "ttlnews.com",
