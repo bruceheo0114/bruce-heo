@@ -1,0 +1,275 @@
+{
+  "references_hash": "6b660273527eeca8",
+  "fetched_at": "2026-12-23T12:42:02.007Z",
+  "items": [
+    {
+      "file": "A001-screen.jpg",
+      "id": "A001",
+      "scenes": [
+        "S024"
+      ],
+      "kind": "screen",
+      "source": "브랜드브리프 (2026-03-24)",
+      "url": "https://www.brandbrief.co.kr/site/data/html/2026/03/24/2026032409717.html"
+    },
+    {
+      "file": "A001-scroll.jpg",
+      "id": "A001",
+      "scenes": [
+        "S024"
+      ],
+      "kind": "scroll",
+      "source": "브랜드브리프 (2026-03-24)",
+      "url": "https://www.brandbrief.co.kr/site/data/html/2026/03/24/2026032409717.html"
+    },
+    {
+      "file": "A001-img1.jpg",
+      "id": "A001",
+      "scenes": [
+        "S024"
+      ],
+      "kind": "image",
+      "source": "브랜드브리프 (2026-03-24)",
+      "url": "https://www.brandbrief.co.kr/site/data/html/2026/03/24/2026032409717.html"
+    },
+    {
+      "file": "A002-screen.jpg",
+      "id": "A002",
+      "scenes": [
+        "S025"
+      ],
+      "kind": "screen",
+      "source": "CBC뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=608439"
+    },
+    {
+      "file": "A002-scroll.jpg",
+      "id": "A002",
+      "scenes": [
+        "S025"
+      ],
+      "kind": "scroll",
+      "source": "CBC뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=608439"
+    },
+    {
+      "file": "A003-screen.jpg",
+      "id": "A003",
+      "scenes": [
+        "S039"
+      ],
+      "kind": "screen",
+      "source": "뉴스1 (2026-12-07)",
+      "url": "https://www.news1.kr/industry/distribution/6377853"
+    },
+    {
+      "file": "A003-scroll.jpg",
+      "id": "A003",
+      "scenes": [
+        "S039"
+      ],
+      "kind": "scroll",
+      "source": "뉴스1 (2026-12-07)",
+      "url": "https://www.news1.kr/industry/distribution/6377853"
+    },
+    {
+      "file": "A003-img1.jpg",
+      "id": "A003",
+      "scenes": [
+        "S039"
+      ],
+      "kind": "image",
+      "source": "뉴스1 (2026-12-07)",
+      "url": "https://www.news1.kr/industry/distribution/6377853"
+    },
+    {
+      "file": "A003-img2.jpg",
+      "id": "A003",
+      "scenes": [
+        "S039"
+      ],
+      "kind": "image",
+      "source": "뉴스1 (2026-12-07)",
+      "url": "https://www.news1.kr/industry/distribution/6377853"
+    },
+    {
+      "file": "A004-screen.jpg",
+      "id": "A004",
+      "scenes": [
+        "S040"
+      ],
+      "kind": "screen",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12169642"
+    },
+    {
+      "file": "A004-scroll.jpg",
+      "id": "A004",
+      "scenes": [
+        "S040"
+      ],
+      "kind": "scroll",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12169642"
+    },
+    {
+      "file": "A004-img1.jpg",
+      "id": "A004",
+      "scenes": [
+        "S040"
+      ],
+      "kind": "image",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12169642"
+    },
+    {
+      "file": "A004-img2.jpg",
+      "id": "A004",
+      "scenes": [
+        "S040"
+      ],
+      "kind": "image",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12169642"
+    },
+    {
+      "file": "A004-img3.jpg",
+      "id": "A004",
+      "scenes": [
+        "S040"
+      ],
+      "kind": "image",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/realestate/12169642"
+    },
+    {
+      "file": "A005-screen.jpg",
+      "id": "A005",
+      "scenes": [
+        "S041"
+      ],
+      "kind": "screen",
+      "source": "동아일보 (2026-08-25)",
+      "url": "https://www.donga.com/news/Economy/article/all/20260825/134537392/1"
+    },
+    {
+      "file": "A005-scroll.jpg",
+      "id": "A005",
+      "scenes": [
+        "S041"
+      ],
+      "kind": "scroll",
+      "source": "동아일보 (2026-08-25)",
+      "url": "https://www.donga.com/news/Economy/article/all/20260825/134537392/1"
+    },
+    {
+      "file": "A005-img1.jpg",
+      "id": "A005",
+      "scenes": [
+        "S041"
+      ],
+      "kind": "image",
+      "source": "동아일보 (2026-08-25)",
+      "url": "https://www.donga.com/news/Economy/article/all/20260825/134537392/1"
+    },
+    {
+      "file": "A005-img2.jpg",
+      "id": "A005",
+      "scenes": [
+        "S041"
+      ],
+      "kind": "image",
+      "source": "동아일보 (2026-08-25)",
+      "url": "https://www.donga.com/news/Economy/article/all/20260825/134537392/1"
+    },
+    {
+      "file": "G01.jpg",
+      "id": "G01",
+      "scenes": [
+        "S002"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121954_3c69eb69-e3cd-4c48-aed3-695d5d7adbc8.png"
+    },
+    {
+      "file": "G02.jpg",
+      "id": "G02",
+      "scenes": [
+        "S008"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121926_08216e7e-bd1a-4c33-854e-4c1ba8bc2db1.png"
+    },
+    {
+      "file": "G03.jpg",
+      "id": "G03",
+      "scenes": [
+        "S014"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121931_a132a4e9-f91c-4e90-8c00-aa200409e731.png"
+    },
+    {
+      "file": "G04.jpg",
+      "id": "G04",
+      "scenes": [
+        "S028"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121955_08025888-0a24-415f-badb-9c308abc37fd.png"
+    },
+    {
+      "file": "G05.jpg",
+      "id": "G05",
+      "scenes": [
+        "S031"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121954_ed3267b6-8da7-4082-b156-e4a6dc7c86bf.png"
+    },
+    {
+      "file": "G06.jpg",
+      "id": "G06",
+      "scenes": [
+        "S044"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121925_eb943253-512f-468b-ab87-bb339aa14ac1.png"
+    },
+    {
+      "file": "G07.jpg",
+      "id": "G07",
+      "scenes": [
+        "S049"
+      ],
+      "kind": "ai",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121925_edb047a4-af9d-4f79-a32f-eccbd2732f3a.png"
+    },
+    {
+      "file": "V01.mp4",
+      "id": "V01",
+      "scenes": [
+        "S003"
+      ],
+      "kind": "video",
+      "source": "AI 생성 영상 (Higgsfield)",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_122023_85155afb-cd79-47d0-98c6-f62793b4ba3c.mp4"
+    },
+    {
+      "file": "brunch-01.jpg",
+      "id": "brunch",
+      "scenes": [],
+      "kind": "image",
+      "source": "브런치 @heoboram 원문",
+      "url": "https://brunch.co.kr/@heoboram/235"
+    }
+  ],
+  "failures": []
+}
