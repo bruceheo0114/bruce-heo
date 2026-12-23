@@ -1,0 +1,89 @@
+{
+  "episode": "EP034",
+  "folder": "EP034_brunch-235",
+  "article": {
+    "id": "235",
+    "url": "https://brunch.co.kr/@heoboram/235",
+    "title": "2027년 마케팅은 이렇게 흘러갈 것 같습니다.",
+    "published_at": "2026-12-22T03:00:00.000Z",
+    "source_file": "source/brunch/235.md",
+    "body_hash": "3ff18e103c01f07cb47790910bc74080476ab1e5cfb5958b6e99fde0b0057871"
+  },
+  "status": "WAITING_APPROVAL",
+  "format": "v2",
+  "higgsfield_generation": false,
+  "recommendation": "MAKE_VIDEO",
+  "video_potential": {
+    "NARRATIVE": 7,
+    "CASE STUDY": 8,
+    "VISUAL MATERIAL": 7,
+    "TIMELINESS": 10,
+    "ORIGINAL POV": 8,
+    "30MIN POTENTIAL": 8,
+    "TOTAL": 48,
+    "MAX": 60
+  },
+  "approved_scenes": [],
+  "generated": {},
+  "plan": {
+    "runtime_seconds": 318,
+    "runtime": "5:18",
+    "total_scenes": 55,
+    "scenes_by_type": {
+      "REAL": 5,
+      "TYPE": 32,
+      "GRAPHIC": 10,
+      "AI": 8
+    },
+    "seconds_by_type": {
+      "REAL": 30,
+      "TYPE": 173,
+      "GRAPHIC": 74,
+      "AI": 41
+    },
+    "ai_share": 0.129,
+    "ai_scenes": [
+      "S002",
+      "S003",
+      "S008",
+      "S014",
+      "S028",
+      "S031",
+      "S044",
+      "S049"
+    ],
+    "estimated_generations": 8,
+    "estimated_credits": 7.5,
+    "reusable_assets": [
+      {
+        "reference": "REF01",
+        "scenes": [
+          "S002",
+          "S003"
+        ]
+      }
+    ],
+    "cost_saving": [
+      "영상은 1개만(S003), 나머지는 정지 이미지를 편집에서 천천히 움직인다.",
+      "REF01을 S002·S003·S054에 재사용, REF04/05·REF06/07은 같은 장소로 짝을 맞춰 분위기를 잇는다.",
+      "사례 장면은 기사 캡처(REAL)로 채워 AI를 쓰지 않는다."
+    ]
+  },
+  "update": null,
+  "created_at": "2026-12-23T12:14:06.826Z",
+  "updated_at": "2026-12-23T12:17:42.217Z",
+  "history": [
+    {
+      "at": "2026-12-23T12:14:06.826Z",
+      "from": null,
+      "to": "PACKAGE_PENDING",
+      "note": "새 브런치 글"
+    },
+    {
+      "at": "2026-12-23T12:17:42.217Z",
+      "from": "PACKAGE_PENDING",
+      "to": "WAITING_APPROVAL",
+      "note": "영상화 평가 48/60 · MAKE_VIDEO"
+    }
+  ]
+}

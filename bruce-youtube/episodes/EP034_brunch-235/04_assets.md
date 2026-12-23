@@ -1,0 +1,46 @@
+# Assets — EP034
+
+ASSET ID: A001
+SCENE: S024
+NEEDED MATERIAL: G락페 캠페인 수상 기사
+BRAND: G마켓
+SOURCE TYPE: REAL
+SEARCH KEYWORD: G락페 애드페스트 2026 은상
+EXPECTED SOURCE: https://www.brandbrief.co.kr/site/data/html/2026/03/24/2026032409717.html
+PRIORITY: HIGH
+
+ASSET ID: A002
+SCENE: S025
+NEEDED MATERIAL: 리센느 사진 기사
+BRAND: 리센느
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 리센느 RESCENE
+EXPECTED SOURCE: https://www.cbci.co.kr/news/articleView.html?idxno=608439
+PRIORITY: MEDIUM
+
+ASSET ID: A003
+SCENE: S039
+NEEDED MATERIAL: 배민영수증 프로젝트 기사
+BRAND: 배달의민족
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 배민 영수증 프로젝트 530만
+EXPECTED SOURCE: https://www.news1.kr/industry/distribution/6377853
+PRIORITY: HIGH
+
+ASSET ID: A004
+SCENE: S040
+NEEDED MATERIAL: 위대한 집안일 7,000만 뷰 기사
+BRAND: KCC건설 스위첸
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 위대한 집안일 7000만뷰
+EXPECTED SOURCE: https://www.mk.co.kr/news/realestate/12169642
+PRIORITY: HIGH
+
+ASSET ID: A005
+SCENE: S041
+NEEDED MATERIAL: 위대한 집안일 기사(동아일보)
+BRAND: KCC건설 스위첸
+SOURCE TYPE: REAL
+SEARCH KEYWORD: 위대한 집안일 3000만 뷰
+EXPECTED SOURCE: https://www.donga.com/news/Economy/article/all/20260825/134537392/1
+PRIORITY: MEDIUM

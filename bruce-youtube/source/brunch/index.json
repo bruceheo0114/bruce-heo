@@ -540,7 +540,18 @@
       "firstSeenAt": "2026-12-07T12:15:20.154Z",
       "updatedAt": "2026-12-07T12:15:20.154Z",
       "episode": "EP028"
+    },
+    "235": {
+      "id": "235",
+      "url": "https://brunch.co.kr/@heoboram/235",
+      "title": "2027년 마케팅은 이렇게 흘러갈 것 같습니다.",
+      "publishedAt": "2026-12-22T03:00:00.000Z",
+      "bodyHash": "3ff18e103c01f07cb47790910bc74080476ab1e5cfb5958b6e99fde0b0057871",
+      "file": "235.md",
+      "firstSeenAt": "2026-12-23T12:13:51.855Z",
+      "updatedAt": "2026-12-23T12:13:51.855Z",
+      "episode": "EP034"
     }
   },
-  "lastSyncedAt": "2026-12-21T12:13:37.753Z"
+  "lastSyncedAt": "2026-12-23T12:13:51.855Z"
 }
