@@ -1,10 +1,130 @@
 {
   "brunch": true,
   "items": [
-    {"id": "A001", "kind": "article", "url": "https://www.brandbrief.co.kr/site/data/html/2026/03/24/2026032409717.html", "source": "브랜드브리프 (2026-03-24)", "scenes": ["S024"]},
-    {"id": "A002", "kind": "article", "url": "https://www.cbci.co.kr/news/articleView.html?idxno=608439", "source": "CBC뉴스", "scenes": ["S025"]},
-    {"id": "A003", "kind": "article", "url": "https://www.news1.kr/industry/distribution/6377853", "source": "뉴스1 (2026-12-07)", "scenes": ["S039"]},
-    {"id": "A004", "kind": "article", "url": "https://www.mk.co.kr/news/realestate/12169642", "source": "매일경제", "scenes": ["S040"]},
-    {"id": "A005", "kind": "article", "url": "https://www.donga.com/news/Economy/article/all/20260825/134537392/1", "source": "동아일보 (2026-08-25)", "scenes": ["S041"]}
+    {
+      "id": "A001",
+      "kind": "article",
+      "url": "https://www.brandbrief.co.kr/site/data/html/2026/03/24/2026032409717.html",
+      "source": "브랜드브리프 (2026-03-24)",
+      "scenes": [
+        "S024"
+      ]
+    },
+    {
+      "id": "A002",
+      "kind": "article",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=608439",
+      "source": "CBC뉴스",
+      "scenes": [
+        "S025"
+      ]
+    },
+    {
+      "id": "A003",
+      "kind": "article",
+      "url": "https://www.news1.kr/industry/distribution/6377853",
+      "source": "뉴스1 (2026-12-07)",
+      "scenes": [
+        "S039"
+      ]
+    },
+    {
+      "id": "A004",
+      "kind": "article",
+      "url": "https://www.mk.co.kr/news/realestate/12169642",
+      "source": "매일경제",
+      "scenes": [
+        "S040"
+      ]
+    },
+    {
+      "id": "A005",
+      "kind": "article",
+      "url": "https://www.donga.com/news/Economy/article/all/20260825/134537392/1",
+      "source": "동아일보 (2026-08-25)",
+      "scenes": [
+        "S041"
+      ]
+    },
+    {
+      "id": "G01",
+      "kind": "image",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121954_3c69eb69-e3cd-4c48-aed3-695d5d7adbc8.png",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "scenes": [
+        "S002"
+      ],
+      "ai": true
+    },
+    {
+      "id": "G02",
+      "kind": "image",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121926_08216e7e-bd1a-4c33-854e-4c1ba8bc2db1.png",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "scenes": [
+        "S008"
+      ],
+      "ai": true
+    },
+    {
+      "id": "G03",
+      "kind": "image",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121931_a132a4e9-f91c-4e90-8c00-aa200409e731.png",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "scenes": [
+        "S014"
+      ],
+      "ai": true
+    },
+    {
+      "id": "G04",
+      "kind": "image",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121955_08025888-0a24-415f-badb-9c308abc37fd.png",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "scenes": [
+        "S028"
+      ],
+      "ai": true
+    },
+    {
+      "id": "G05",
+      "kind": "image",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121954_ed3267b6-8da7-4082-b156-e4a6dc7c86bf.png",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "scenes": [
+        "S031"
+      ],
+      "ai": true
+    },
+    {
+      "id": "G06",
+      "kind": "image",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121925_eb943253-512f-468b-ab87-bb339aa14ac1.png",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "scenes": [
+        "S044"
+      ],
+      "ai": true
+    },
+    {
+      "id": "G07",
+      "kind": "image",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_121925_edb047a4-af9d-4f79-a32f-eccbd2732f3a.png",
+      "source": "AI 생성 이미지 (Higgsfield)",
+      "scenes": [
+        "S049"
+      ],
+      "ai": true
+    },
+    {
+      "id": "V01",
+      "kind": "video",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3ILWKVWCQQfGa1zPMQQKU19C6Wm/hf_20261223_122023_85155afb-cd79-47d0-98c6-f62793b4ba3c.mp4",
+      "source": "AI 생성 영상 (Higgsfield)",
+      "scenes": [
+        "S003"
+      ],
+      "ai": true
+    }
   ]
 }

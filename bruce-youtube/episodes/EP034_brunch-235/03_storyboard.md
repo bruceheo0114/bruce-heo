@@ -251,7 +251,7 @@ HIGGSFIELD_REQUIRED: NO
 SCENE ID: S020
 TIME: 01:38-01:43
 NARRATION:
-내년 한국 경제는 K자형(케이 자형) 성장으로, 양극화가 더 심해질 수 있어요.
+내년 한국 경제는 케이 자형 성장으로, 양극화가 더 심해질 수 있어요.
 VISUAL:
 오프화이트 배경 위 큰 문구, 포인트 컬러 한 단어
 SOURCE_TYPE: TYPE
@@ -303,7 +303,7 @@ HIGGSFIELD_REQUIRED: NO
 SCENE ID: S024
 TIME: 02:01-02:07
 NARRATION:
-올해 G마켓(지마켓)의 G락페(지락페) 광고는, 30대(삼십 대) 이상이 공감할 드라마와 노래를 소재로 썼어요.
+올해 지마켓의 지락페 광고는, 30대(삼십 대) 이상이 공감할 드라마와 노래를 소재로 썼어요.
 VISUAL:
 
 SOURCE_TYPE: REAL
