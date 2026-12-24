@@ -1,0 +1,35 @@
+{
+  "period": "2026-12-25~31 (12/28 월 카드뉴스 제외)",
+  "template": "cinematic-code-pilot-v2",
+  "approved": "2026-12-24 브루스(아스트라 전달)",
+  "reels": [
+    {
+      "date": "2026-12-25",
+      "brunch_no": 173,
+      "status": "scheduled",
+      "template": "cinematic-code-pilot-v2(V1 editorial에서 교체)",
+      "new_images": 0,
+      "reused_images": 10,
+      "moving_cuts": 1,
+      "credits": {
+        "higgsfield": 0,
+        "elevenlabs": 312,
+        "v2_rerender_elevenlabs": 0
+      },
+      "qa": "passed — 43.43s h264 1080x1920 30fps aac, 컷 12, 자막 19, 표지 확인",
+      "commit": "08c1791f"
+    }
+  ],
+  "used_frames": [
+    "10-25@0.6",
+    "11-15@11.3",
+    "11-15@26.35",
+    "12-23@6.5",
+    "11-07@5.5",
+    "12-24@17.2-18.95(clip)",
+    "10-08@6.5",
+    "12-24@0.1",
+    "12-19@10.5",
+    "11-04@1.0"
+  ]
+}
