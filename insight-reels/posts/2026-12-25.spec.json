@@ -1,145 +1,711 @@
 {
- "title": "오리지널은 분기에 한 편, 그런데 2위 싸움",
  "audio": "R.mp3 (ElevenLabs 테이크 A, 저장소 미보관)",
- "bgm": "bruce-youtube/channel/bgm/bgm.mp3",
+ "series": "브루스 인사이트  |  맥락을 설계하는 일",
+ "title": "오리지널은 분기에 한 편\n쿠팡플레이의 2위 싸움",
+ "card": {
+  "line1": "원문은 브런치 「브루스」",
+  "line2": "brunch.co.kr/@heoboram"
+ },
+ "bgm": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/bruce-youtube/channel/bgm/bgm.mp3",
  "bgm_start": 240,
- "scenes": [
+ "sfx_base": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/bruce-youtube/channel/sfx/",
+ "visuals": [
   {
+   "kind": "image",
+   "src": "B.png",
    "start": 0,
-   "end": 2.1,
-   "layout": "hook",
-   "headline": "오리지널은 분기에 한 편",
-   "detail": "그런데 OTT 2위 싸움을 한다"
+   "end": 2.16,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "slideleft",
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.62,
+     "y": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "오리지널 · 분기에 1편",
+     "x": 0.62,
+     "y": 0.5,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
   },
   {
-   "start": 2.1,
-   "end": 6.05,
-   "layout": "point",
-   "label": "쿠팡플레이",
-   "headline": "콘텐츠 후발주자의 2위 싸움",
-   "detail": "쿠팡플레이 이야기"
+   "kind": "image",
+   "src": "K.png",
+   "start": 2.16,
+   "end": 6.06,
+   "focus_y": 0.5,
+   "zoom": "out",
+   "xfade": "fade",
+   "labels": [
+    {
+     "at": 2.3,
+     "text": "쿠팡플레이",
+     "x": 0.3,
+     "y": 0.45,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
   },
   {
-   "start": 6.05,
+   "kind": "image",
+   "src": "H.png",
+   "start": 6.06,
+   "end": 10.36,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "slideup",
+   "labels": [
+    {
+     "at": 1.9,
+     "text": "넷플릭스 61.1%",
+     "x": 0.5,
+     "y": 0.35,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "F.png",
+   "start": 10.36,
    "end": 15.3,
-   "layout": "stat",
-   "headline": "OTT 사용시간 점유율",
-   "value": "10.2%",
-   "detail": "넷플릭스 61.1% · 티빙 16.5% · 쿠팡플레이 10.2%",
-   "source": "출처: 와이즈앱·리테일 OTT 사용시간 조사(2025년 2월), 원문 인용"
+   "focus_y": 0.4,
+   "zoom": "in",
+   "xfade": "fadeblack",
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "티빙 16.5%",
+     "x": 0.6,
+     "y": 0.3,
+     "dy": 0.25,
+     "hl": true
+    },
+    {
+     "at": 2.2,
+     "text": "쿠팡플레이 10.2%",
+     "x": 0.6,
+     "y": 0.3,
+     "dy": -0.25,
+     "hl": true
+    }
+   ]
   },
   {
+   "kind": "image",
+   "src": "E.png",
    "start": 15.3,
+   "end": 17.2,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "fade",
+   "labels": [
+    {
+     "at": 1.3,
+     "text": "경쟁사 오리지널 연 10편+",
+     "x": 0.45,
+     "y": 0.4,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "clip",
+   "src": "J.mp4",
+   "start": 17.2,
    "end": 18.92,
-   "layout": "compare",
-   "headline": "오리지널 제작 속도",
-   "items": [
-    {
-     "title": "경쟁 플랫폼",
-     "detail": "연간 10여 편 이상"
-    },
-    {
-     "title": "쿠팡플레이",
-     "detail": "분기별 1편 정도"
-    }
-   ]
+   "focus_y": 0.5,
+   "xfade": "slideleft"
   },
   {
+   "kind": "image",
+   "src": "B.png",
    "start": 18.92,
-   "end": 30.68,
-   "layout": "flow",
-   "headline": "대신 고른 세 가지",
-   "items": [
+   "end": 22.28,
+   "focus_y": 0.5,
+   "zoom": "out",
+   "xfade": "fade",
+   "labels": [
     {
-     "title": "가성비",
-     "detail": "와우 멤버십(월 7,890원)에 포함"
-    },
-    {
-     "title": "팬덤",
-     "detail": "K리그 중계 · 쿠팡플레이 시리즈 · 콘서트"
-    },
-    {
-     "title": "파트너십",
-     "detail": "HBO 오리지널 독점 제공"
+     "at": 1.4,
+     "text": "대신 고른 세 가지",
+     "x": 0.62,
+     "y": 0.5,
+     "dy": -0.3,
+     "hl": true
     }
    ]
   },
   {
+   "kind": "image",
+   "src": "C.png",
+   "start": 22.28,
+   "end": 24.6,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "slideup",
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "① 가성비 · 와우 멤버십",
+     "x": 0.6,
+     "y": 0.3,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "I.png",
+   "start": 24.6,
+   "end": 26.74,
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 0.1,
+     "text": "② 팬덤 · 축구·콘서트",
+     "x": 0.35,
+     "y": 0.45,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "G.png",
+   "start": 26.74,
+   "end": 30.68,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "fadeblack",
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "③ 파트너십 · HBO 독점",
+     "x": 0.5,
+     "y": 0.45,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "D.png",
    "start": 30.68,
    "end": 34.84,
-   "layout": "point",
-   "label": "한 줄 원칙",
-   "headline": "차별화의 기준",
-   "detail": "남의 문법 대신, 사람들이 열광하는 지점"
+   "focus_y": 0.45,
+   "zoom": "in",
+   "xfade": "fade",
+   "punch": [
+    {
+     "at": 1.9,
+     "x": 0.55,
+     "y": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.9,
+     "text": "열광하는 지점",
+     "x": 0.55,
+     "y": 0.4,
+     "dy": -0.3,
+     "hl": true
+    }
+   ]
   },
   {
+   "kind": "image",
+   "src": "F.png",
    "start": 34.84,
-   "end": 43.4,
-   "layout": "question",
-   "headline": "후발주자라면, 어떤 경험으로 달라 보일까요?",
-   "detail": "다음 경쟁사 분석 전에 저장 · 원문 브런치 「브루스」"
+   "end": 41.44,
+   "focus_y": 0.4,
+   "zoom": "out",
+   "xfade": "fade",
+   "spot": {
+    "at": 0.5,
+    "x": 0.62,
+    "y": 0.3,
+    "r": 0.22
+   },
+   "labels": [
+    {
+     "at": 0.6,
+     "text": "후발주자라면?",
+     "x": 0.6,
+     "y": 0.3,
+     "dy": -0.32,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "kind": "card",
+   "start": 41.44,
+   "end": 43.44
   }
  ],
  "captions": [
   {
    "start": 0,
-   "end": 2.1,
-   "text": "오리지널은 분기에 한 편."
+   "end": 1.92,
+   "text": "오리지널은 분기에 한 편"
   },
   {
-   "start": 2.1,
-   "end": 4.36,
+   "start": 1.92,
+   "end": 4.32,
    "text": "그런데 2위 싸움을 해요"
   },
   {
-   "start": 4.36,
-   "end": 6.05,
+   "start": 4.32,
+   "end": 6,
    "text": "쿠팡플레이 이야기예요"
   },
   {
-   "start": 6.05,
-   "end": 10.36,
-   "text": "OTT 사용시간 점유율은 넷플릭스 61.1%,"
+   "start": 6,
+   "end": 8.48,
+   "text": "OTT 사용시간 점유율은 넷플릭스"
   },
   {
-   "start": 10.36,
-   "end": 15.3,
-   "text": "티빙 16.5%, 쿠팡플레이 10.2%였어요"
+   "start": 8.48,
+   "end": 12.48,
+   "text": "61.1%, 티빙 16.5%,"
   },
   {
-   "start": 15.3,
-   "end": 18.92,
-   "text": "경쟁사는 오리지널을 1년에 10편 넘게 만들죠"
+   "start": 12.48,
+   "end": 15.2,
+   "text": "쿠팡플레이 10.2%였어요"
   },
   {
-   "start": 18.92,
-   "end": 22.28,
-   "text": "그래서 쿠팡플레이는 다른 세 가지를 골랐어요"
+   "start": 15.2,
+   "end": 17.84,
+   "text": "경쟁사는 오리지널을 1년에 10편 넘게"
   },
   {
-   "start": 22.28,
-   "end": 26.74,
-   "text": "와우 멤버십에 얹은 가성비, 축구와 콘서트로 모은 팬덤,"
+   "start": 17.84,
+   "end": 18.88,
+   "text": "만들죠"
   },
   {
-   "start": 26.74,
-   "end": 30.68,
-   "text": "그리고 HBO 같은 검증된 콘텐츠 파트너십이요"
+   "start": 18.88,
+   "end": 21.12,
+   "text": "그래서 쿠팡플레이는 다른 세 가지를"
   },
   {
-   "start": 30.68,
-   "end": 34.84,
-   "text": "남의 문법 대신, 사람들이 열광하는 지점을 공략한 거예요"
+   "start": 21.12,
+   "end": 22.24,
+   "text": "골랐어요"
   },
   {
-   "start": 34.84,
-   "end": 38.92,
-   "text": "여러분이 후발주자라면, 어떤 경험으로 달라 보일 수 있을까요?"
+   "start": 22.24,
+   "end": 24.56,
+   "text": "와우 멤버십에 얹은 가성비,"
   },
   {
-   "start": 38.92,
-   "end": 41.5,
+   "start": 24.56,
+   "end": 26.72,
+   "text": "축구와 콘서트로 모은 팬덤,"
+  },
+  {
+   "start": 26.72,
+   "end": 29.44,
+   "text": "그리고 HBO 같은 검증된 콘텐츠"
+  },
+  {
+   "start": 29.44,
+   "end": 30.64,
+   "text": "파트너십이요"
+  },
+  {
+   "start": 30.64,
+   "end": 32.96,
+   "text": "남의 문법 대신, 사람들이 열광하는"
+  },
+  {
+   "start": 32.96,
+   "end": 34.8,
+   "text": "지점을 공략한 거예요"
+  },
+  {
+   "start": 34.8,
+   "end": 37.28,
+   "text": "여러분이 후발주자라면, 어떤 경험으로"
+  },
+  {
+   "start": 37.28,
+   "end": 38.88,
+   "text": "달라 보일 수 있을까요?"
+  },
+  {
+   "start": 38.88,
+   "end": 41.44,
    "text": "다음 경쟁사 분석 전에 저장해 두세요"
   }
- ]
+ ],
+ "words": [
+  {
+   "word": "오리지널은",
+   "start": 0,
+   "end": 0.72
+  },
+  {
+   "word": "분기에",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "word": "한",
+   "start": 1.28,
+   "end": 1.44
+  },
+  {
+   "word": "편.",
+   "start": 1.56,
+   "end": 1.92
+  },
+  {
+   "word": "그런데",
+   "start": 2.16,
+   "end": 2.72
+  },
+  {
+   "word": "2위",
+   "start": 2.8,
+   "end": 3.12
+  },
+  {
+   "word": "싸움을",
+   "start": 3.2,
+   "end": 3.52
+  },
+  {
+   "word": "해요.",
+   "start": 3.6,
+   "end": 4.32
+  },
+  {
+   "word": "쿠팡플레이",
+   "start": 4.4,
+   "end": 4.96
+  },
+  {
+   "word": "이야기예요.",
+   "start": 5,
+   "end": 6
+  },
+  {
+   "word": "OTT",
+   "start": 6.08,
+   "end": 6.48
+  },
+  {
+   "word": "사용시간",
+   "start": 6.56,
+   "end": 7.04
+  },
+  {
+   "word": "점유율은",
+   "start": 7.12,
+   "end": 7.76
+  },
+  {
+   "word": "넷플릭스",
+   "start": 7.88,
+   "end": 8.48
+  },
+  {
+   "word": "61.1%,",
+   "start": 8.56,
+   "end": 10.32
+  },
+  {
+   "word": "티빙",
+   "start": 10.4,
+   "end": 10.72
+  },
+  {
+   "word": "16.5%,",
+   "start": 10.88,
+   "end": 12.48
+  },
+  {
+   "word": "쿠팡플레이",
+   "start": 12.56,
+   "end": 13.2
+  },
+  {
+   "word": "10.2%였어요.",
+   "start": 13.36,
+   "end": 15.2
+  },
+  {
+   "word": "경쟁사는",
+   "start": 15.36,
+   "end": 16
+  },
+  {
+   "word": "오리지널을",
+   "start": 16.04,
+   "end": 16.64
+  },
+  {
+   "word": "1년에",
+   "start": 16.72,
+   "end": 17.12
+  },
+  {
+   "word": "10편",
+   "start": 17.24,
+   "end": 17.52
+  },
+  {
+   "word": "넘게",
+   "start": 17.64,
+   "end": 17.84
+  },
+  {
+   "word": "만들죠.",
+   "start": 17.92,
+   "end": 18.88
+  },
+  {
+   "word": "그래서",
+   "start": 18.96,
+   "end": 19.44
+  },
+  {
+   "word": "쿠팡플레이는",
+   "start": 19.493,
+   "end": 20.32
+  },
+  {
+   "word": "다른",
+   "start": 20.4,
+   "end": 20.64
+  },
+  {
+   "word": "세",
+   "start": 20.72,
+   "end": 20.8
+  },
+  {
+   "word": "가지를",
+   "start": 20.88,
+   "end": 21.12
+  },
+  {
+   "word": "골랐어요.",
+   "start": 21.2,
+   "end": 22.24
+  },
+  {
+   "word": "와우",
+   "start": 22.32,
+   "end": 22.56
+  },
+  {
+   "word": "멤버십에",
+   "start": 22.68,
+   "end": 23.04
+  },
+  {
+   "word": "얹은",
+   "start": 23.2,
+   "end": 23.52
+  },
+  {
+   "word": "가성비,",
+   "start": 23.6,
+   "end": 24.56
+  },
+  {
+   "word": "축구와",
+   "start": 24.68,
+   "end": 25.04
+  },
+  {
+   "word": "콘서트로",
+   "start": 25.12,
+   "end": 25.52
+  },
+  {
+   "word": "모은",
+   "start": 25.6,
+   "end": 25.92
+  },
+  {
+   "word": "팬덤,",
+   "start": 26.04,
+   "end": 26.72
+  },
+  {
+   "word": "그리고",
+   "start": 26.76,
+   "end": 27.28
+  },
+  {
+   "word": "HBO",
+   "start": 27.36,
+   "end": 27.84
+  },
+  {
+   "word": "같은",
+   "start": 27.92,
+   "end": 28.4
+  },
+  {
+   "word": "검증된",
+   "start": 28.52,
+   "end": 28.96
+  },
+  {
+   "word": "콘텐츠",
+   "start": 29.04,
+   "end": 29.44
+  },
+  {
+   "word": "파트너십이요.",
+   "start": 29.56,
+   "end": 30.64
+  },
+  {
+   "word": "남의",
+   "start": 30.72,
+   "end": 30.96
+  },
+  {
+   "word": "문법",
+   "start": 31.04,
+   "end": 31.28
+  },
+  {
+   "word": "대신,",
+   "start": 31.4,
+   "end": 31.92
+  },
+  {
+   "word": "사람들이",
+   "start": 32,
+   "end": 32.4
+  },
+  {
+   "word": "열광하는",
+   "start": 32.56,
+   "end": 32.96
+  },
+  {
+   "word": "지점을",
+   "start": 33.04,
+   "end": 33.36
+  },
+  {
+   "word": "공략한",
+   "start": 33.44,
+   "end": 33.76
+  },
+  {
+   "word": "거예요.",
+   "start": 33.84,
+   "end": 34.8
+  },
+  {
+   "word": "여러분이",
+   "start": 34.88,
+   "end": 35.28
+  },
+  {
+   "word": "후발주자라면,",
+   "start": 35.36,
+   "end": 36.48
+  },
+  {
+   "word": "어떤",
+   "start": 36.56,
+   "end": 36.8
+  },
+  {
+   "word": "경험으로",
+   "start": 36.88,
+   "end": 37.28
+  },
+  {
+   "word": "달라",
+   "start": 37.36,
+   "end": 37.52
+  },
+  {
+   "word": "보일",
+   "start": 37.56,
+   "end": 37.68
+  },
+  {
+   "word": "수",
+   "start": 37.76,
+   "end": 37.813
+  },
+  {
+   "word": "있을까요?",
+   "start": 37.867,
+   "end": 38.88
+  },
+  {
+   "word": "다음",
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "word": "경쟁사",
+   "start": 39.36,
+   "end": 39.68
+  },
+  {
+   "word": "분석",
+   "start": 39.76,
+   "end": 40
+  },
+  {
+   "word": "전에",
+   "start": 40.08,
+   "end": 40.48
+  },
+  {
+   "word": "저장해",
+   "start": 40.56,
+   "end": 40.8
+  },
+  {
+   "word": "두세요.",
+   "start": 40.88,
+   "end": 41.44
+  }
+ ],
+ "sources_note": "패널(crop=1080:810:0:500) 프레임 추출. 모두 채널 기존 릴스 재사용, illustrative.",
+ "sources": {
+  "B.png": "media/2026-10-25.mp4 @0.6s",
+  "K.png": "media/2026-11-15.mp4 @11.3s",
+  "H.png": "media/2026-12-23.mp4 @6.5s",
+  "F.png": "media/2026-11-15.mp4 @26.35s",
+  "E.png": "media/2026-11-07.mp4 @5.5s",
+  "J.mp4": "media/2026-12-24.mp4 17.2–18.95s(생성 클립 구간)",
+  "C.png": "media/2026-10-08.mp4 @6.5s",
+  "I.png": "media/2026-12-24.mp4 @0.1s",
+  "G.png": "media/2026-12-19.mp4 @10.5s",
+  "D.png": "media/2026-11-04.mp4 @1.0s"
+ }
 }

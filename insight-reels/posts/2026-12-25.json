@@ -77,31 +77,59 @@
   "status": "scheduled",
   "credits": {
     "higgsfield": 0,
-    "elevenlabs": 312
+    "elevenlabs": 312,
+    "v2_rerender": {
+      "higgsfield": 0,
+      "elevenlabs": 0
+    }
   },
-  "production_template": "editorial-code-pilot-v1",
+  "production_template": "cinematic-code-pilot-v2",
   "qa_status": "passed",
   "qa": {
-    "duration_s": 43.4,
+    "duration_s": 43.43,
     "video": "h264 1080x1920 30fps",
-    "audio": "aac, mean -15.6 dB",
-    "checks": "0/1/3초 훅, 자막 12개 전부, 장면 7개, 엔드 2초, 표지 확인"
+    "audio": "aac, mean -18.2 dB(내레이션 -14 LUFS + 채널 BGM·효과음)",
+    "checks": "0/1/3초 실사 훅, 컷 12개(평균 3.4초), 자막 19개 패널 안, 라벨 잘림 없음, 엔드카드, 표지(어두운 실사+민트 라벨+흰 2줄 제목)"
   },
   "assistants": {
     "PICKLE": "미수신",
     "MUSE": "미수신",
     "DUET": "이 세션 작성(BRUCE-RESULT-005-DUET 초안)"
   },
-  "note": "12/25~31 코드 파일럿 1편. Higgsfield 호출 0. 원문 brunch_cache/173.txt 기준 검증.",
-  "video_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25.mp4",
+  "note": "12/25~31 코드 파일럿 1편 — cinematic V2(compose.py 로컬 실행). Higgsfield 호출 0. 원문 brunch_cache/173.txt 기준 검증. 실사는 채널 기존 릴스 프레임 재사용(illustrative).",
+  "video_url": "https://bruceheo.com/insight-reels/media/2026-12-25.mp4",
   "cover_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25.jpg",
   "qa_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25.qa.jpg",
-  "video_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-25.mp4",
+  "video_backup_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25.mp4",
   "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-25.jpg",
   "youtube_short": {
     "title": "오리지널은 분기에 한 편, 쿠팡플레이가 2위 싸움을 하는 법 #Shorts",
     "description": "후발주자는 1위의 문법을 따라 하지 않아요.\n가성비·팬덤·파트너십으로 만든 쿠팡플레이의 차별화.\n원문: https://bruceheo.com/writing/173/\n#브루스매거진 #쿠팡플레이 #OTT마케팅",
     "tags": "쿠팡플레이, OTT, 넷플릭스, 티빙, 와우 멤버십, 쿠팡플레이 시리즈, HBO, 후발주자 전략, 차별화, 브랜드 전략, 마케팅",
     "altered": false
+  },
+  "media_sources": {
+    "new": 0,
+    "reused": 10,
+    "reused_list": [
+      "media/2026-10-25.mp4 @0.6s",
+      "media/2026-11-15.mp4 @11.3s",
+      "media/2026-12-23.mp4 @6.5s",
+      "media/2026-11-15.mp4 @26.35s",
+      "media/2026-11-07.mp4 @5.5s",
+      "media/2026-12-24.mp4 17.2–18.95s(생성 클립 구간)",
+      "media/2026-10-08.mp4 @6.5s",
+      "media/2026-12-24.mp4 @0.1s",
+      "media/2026-12-19.mp4 @10.5s",
+      "media/2026-11-04.mp4 @1.0s"
+    ],
+    "motion": "실제 움직임은 J(1.75초)뿐, 나머지는 편집 줌·전환",
+    "illustrative": true
+  },
+  "replaced": {
+    "from": "editorial-code-pilot-v1",
+    "on": "2026-12-24",
+    "v1_commit": "b56848b5",
+    "reason": "사용자 승인(cinematic V2로 1주 테스트)"
   }
 }
