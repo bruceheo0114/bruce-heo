@@ -330,7 +330,7 @@
     },
     "2026-12": {
       "higgsfield_spent": 98.25,
-      "elevenlabs_spent": 5920,
+      "elevenlabs_spent": 6173,
       "entries": [
         {
           "date": "2026-12-03",
@@ -502,6 +502,12 @@
           "date": "2026-12-24",
           "what": "카드뉴스 12/25 레퍼런스 모음 — 표지는 채널 아카이브 프레임(생성 없음)",
           "higgsfield": 0
+        },
+        {
+          "date": "2026-12-24",
+          "what": "릴스 171(12/26) cinematic V2 — ElevenLabs 2테이크, 로컬 합성",
+          "higgsfield": 0,
+          "elevenlabs": 253
         }
       ]
     }

@@ -18,6 +18,21 @@
       },
       "qa": "passed — 43.43s h264 1080x1920 30fps aac, 컷 12, 자막 19, 표지 확인",
       "commit": "08c1791f"
+    },
+    {
+      "date": "2026-12-26",
+      "brunch_no": 171,
+      "status": "scheduled",
+      "template": "cinematic-code-pilot-v2",
+      "new_images": 0,
+      "reused_images": 9,
+      "moving_cuts": 0,
+      "credits": {
+        "higgsfield": 0,
+        "elevenlabs": 253
+      },
+      "qa": "passed — 34.6s h264 1080x1920 30fps aac, 컷 9, 자막 19, 표지 확인",
+      "commit": "(this)"
     }
   ],
   "used_frames": [
@@ -30,6 +45,16 @@
     "10-08@6.5",
     "12-24@0.1",
     "12-19@10.5",
-    "11-04@1.0"
-  ]
+    "11-04@1.0",
+    "10-25@13.5",
+    "11-01@0.3",
+    "10-17@10.6",
+    "12-13@19.35",
+    "10-27@0.3",
+    "10-17@0.35",
+    "12-13@3.1",
+    "10-28@0.12",
+    "11-29@13.08"
+  ],
+  "frame_catalog_note": "posts/<D>.spec.json 의 image/clip 시작+0.35초 ~ 첫 라벨 at 전이 라벨 없는 구간(2026-12-24 확인). 아카이브 클립은 라벨이 0.5초 안에 떠서 움직이는 컷으로 쓰기 어렵다."
 }

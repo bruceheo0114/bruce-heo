@@ -1,0 +1,678 @@
+{
+ "audio": "R.mp3 (ElevenLabs 테이크 A, 저장소 미보관)",
+ "series": "브루스 인사이트  |  맥락을 설계하는 일",
+ "title": "10여 년 전 모델을 다시\n삼성이 부른 이유",
+ "card": {
+  "line1": "원문은 브런치 「브루스」",
+  "line2": "brunch.co.kr/@heoboram"
+ },
+ "bgm": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/bruce-youtube/channel/bgm/bgm.mp3",
+ "bgm_start": 300,
+ "sfx_base": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/bruce-youtube/channel/sfx/",
+ "visuals": [
+  {
+   "kind": "image",
+   "src": "D.png",
+   "start": 0,
+   "end": 3.9,
+   "focus_y": 0.6,
+   "zoom": "in",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "10여 년 전 광고",
+     "x": 0.5,
+     "y": 0.4,
+     "dy": -0.25,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.5,
+     "y": 0.4
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "I.png",
+   "start": 3.9,
+   "end": 8.1,
+   "focus_y": 0.5,
+   "zoom": "out",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "광고 모델 3명, 다시",
+     "x": 0.55,
+     "y": 0.45,
+     "dy": -0.28,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.55,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "B.png",
+   "start": 8.1,
+   "end": 12.3,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "fade",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "에어컨 · 세탁기 · 냉장고",
+     "x": 0.45,
+     "y": 0.55,
+     "dy": -0.3,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.45,
+     "y": 0.55
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "C.png",
+   "start": 12.3,
+   "end": 17.8,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "티저 3편 · 옛 광고 감상",
+     "x": 0.5,
+     "y": 0.35,
+     "dy": 0.3,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.5,
+     "y": 0.35
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "A.png",
+   "start": 17.8,
+   "end": 20.8,
+   "focus_y": 0.45,
+   "zoom": "out",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "10여 년의 진화",
+     "x": 0.45,
+     "y": 0.55,
+     "dy": -0.3,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.45,
+     "y": 0.55
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "E.png",
+   "start": 20.8,
+   "end": 24.1,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "fade",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "2010년대 구매층",
+     "x": 0.55,
+     "y": 0.6,
+     "dy": -0.32,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.55,
+     "y": 0.6
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "F.png",
+   "start": 24.1,
+   "end": 26.0,
+   "focus_y": 0.5,
+   "zoom": "in",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "교체 수요",
+     "x": 0.45,
+     "y": 0.45,
+     "dy": -0.25,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.45,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "G.png",
+   "start": 26.0,
+   "end": 28.9,
+   "focus_y": 0.5,
+   "zoom": "out",
+   "xfade": "slideleft",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "헤리티지 + 모델 파워",
+     "x": 0.55,
+     "y": 0.5,
+     "dy": -0.3,
+     "hl": true
+    }
+   ],
+   "punch": [
+    {
+     "at": 0.3,
+     "x": 0.55,
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "kind": "image",
+   "src": "H.png",
+   "start": 28.9,
+   "end": 32.6,
+   "focus_y": 0.55,
+   "zoom": "in",
+   "xfade": "fade",
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "우리 브랜드의 옛 광고는?",
+     "x": 0.5,
+     "y": 0.45,
+     "dy": -0.3,
+     "hl": true
+    }
+   ],
+   "spot": {
+    "at": 0.5,
+    "x": 0.5,
+    "y": 0.5,
+    "r": 0.22
+   }
+  },
+  {
+   "kind": "card",
+   "start": 32.6,
+   "end": 34.6
+  }
+ ],
+ "captions": [
+  {
+   "start": 0,
+   "end": 2.16,
+   "text": "10여 년 전 광고 모델을,"
+  },
+  {
+   "start": 2.16,
+   "end": 3.92,
+   "text": "왜 다시 불렀을까요?"
+  },
+  {
+   "start": 3.92,
+   "end": 6.28,
+   "text": "삼성전자가 김연아, 한가인,"
+  },
+  {
+   "start": 6.28,
+   "end": 8.16,
+   "text": "전지현을 다시 세웠어요."
+  },
+  {
+   "start": 8.16,
+   "end": 10.6,
+   "text": "예전 에어컨, 세탁기, 냉장고"
+  },
+  {
+   "start": 10.6,
+   "end": 12.32,
+   "text": "광고의 그 얼굴들이에요."
+  },
+  {
+   "start": 12.32,
+   "end": 14.72,
+   "text": "본편 전에 티저 세 편을 냈는데,"
+  },
+  {
+   "start": 14.72,
+   "end": 16.4,
+   "text": "모델이 자기 옛 광고를 보며"
+  },
+  {
+   "start": 16.4,
+   "end": 17.84,
+   "text": "한마디씩 해요."
+  },
+  {
+   "start": 17.84,
+   "end": 19.56,
+   "text": "가전이 얼마나 달라졌는지"
+  },
+  {
+   "start": 19.56,
+   "end": 20.76,
+   "text": "저절로 보이죠."
+  },
+  {
+   "start": 20.76,
+   "end": 22.48,
+   "text": "노린 건 2010년대에"
+  },
+  {
+   "start": 22.48,
+   "end": 24.16,
+   "text": "가전을 산 사람들이에요."
+  },
+  {
+   "start": 24.16,
+   "end": 26.08,
+   "text": "이제 바꿀 때가 됐거든요."
+  },
+  {
+   "start": 26.08,
+   "end": 27.2,
+   "text": "그 시절 기억으로"
+  },
+  {
+   "start": 27.2,
+   "end": 28.88,
+   "text": "교체 수요를 부른 거예요."
+  },
+  {
+   "start": 28.88,
+   "end": 30.88,
+   "text": "우리 브랜드의 옛 광고는,"
+  },
+  {
+   "start": 30.88,
+   "end": 32.48,
+   "text": "지금 누구를 다시 부를까요?"
+  }
+ ],
+ "words": [
+  {
+   "text": "10여",
+   "start": 0,
+   "end": 0.32
+  },
+  {
+   "text": "년",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "text": "전",
+   "start": 0.72,
+   "end": 0.88
+  },
+  {
+   "text": "광고",
+   "start": 1,
+   "end": 1.2
+  },
+  {
+   "text": "모델을,",
+   "start": 1.28,
+   "end": 2.08
+  },
+  {
+   "text": "왜",
+   "start": 2.16,
+   "end": 2.32
+  },
+  {
+   "text": "다시",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "text": "불렀을까요?",
+   "start": 2.64,
+   "end": 3.76
+  },
+  {
+   "text": "삼성전자가",
+   "start": 3.92,
+   "end": 4.72
+  },
+  {
+   "text": "김연아,",
+   "start": 4.8,
+   "end": 5.44
+  },
+  {
+   "text": "한가인,",
+   "start": 5.52,
+   "end": 6.16
+  },
+  {
+   "text": "전지현을",
+   "start": 6.28,
+   "end": 6.8
+  },
+  {
+   "text": "다시",
+   "start": 6.88,
+   "end": 7.04
+  },
+  {
+   "text": "세웠어요.",
+   "start": 7.12,
+   "end": 8.08
+  },
+  {
+   "text": "예전",
+   "start": 8.16,
+   "end": 8.56
+  },
+  {
+   "text": "에어컨,",
+   "start": 8.64,
+   "end": 9.28
+  },
+  {
+   "text": "세탁기,",
+   "start": 9.44,
+   "end": 10
+  },
+  {
+   "text": "냉장고",
+   "start": 10.12,
+   "end": 10.48
+  },
+  {
+   "text": "광고의",
+   "start": 10.6,
+   "end": 10.88
+  },
+  {
+   "text": "그",
+   "start": 10.96,
+   "end": 11.04
+  },
+  {
+   "text": "얼굴들이에요.",
+   "start": 11.12,
+   "end": 12.24
+  },
+  {
+   "text": "본편",
+   "start": 12.32,
+   "end": 12.64
+  },
+  {
+   "text": "전에",
+   "start": 12.72,
+   "end": 12.96
+  },
+  {
+   "text": "티저",
+   "start": 13.04,
+   "end": 13.28
+  },
+  {
+   "text": "세",
+   "start": 13.36,
+   "end": 13.44
+  },
+  {
+   "text": "편을",
+   "start": 13.52,
+   "end": 13.72
+  },
+  {
+   "text": "냈는데,",
+   "start": 13.76,
+   "end": 14.64
+  },
+  {
+   "text": "모델이",
+   "start": 14.72,
+   "end": 15.2
+  },
+  {
+   "text": "자기",
+   "start": 15.28,
+   "end": 15.44
+  },
+  {
+   "text": "옛",
+   "start": 15.56,
+   "end": 15.68
+  },
+  {
+   "text": "광고를",
+   "start": 15.76,
+   "end": 16.08
+  },
+  {
+   "text": "보며",
+   "start": 16.16,
+   "end": 16.32
+  },
+  {
+   "text": "한마디씩",
+   "start": 16.4,
+   "end": 16.88
+  },
+  {
+   "text": "해요.",
+   "start": 16.96,
+   "end": 17.68
+  },
+  {
+   "text": "가전이",
+   "start": 17.84,
+   "end": 18.16
+  },
+  {
+   "text": "얼마나",
+   "start": 18.28,
+   "end": 18.56
+  },
+  {
+   "text": "달라졌는지",
+   "start": 18.68,
+   "end": 19.44
+  },
+  {
+   "text": "저절로",
+   "start": 19.56,
+   "end": 19.84
+  },
+  {
+   "text": "보이죠.",
+   "start": 19.88,
+   "end": 20.72
+  },
+  {
+   "text": "노린",
+   "start": 20.76,
+   "end": 20.96
+  },
+  {
+   "text": "건",
+   "start": 21.04,
+   "end": 21.36
+  },
+  {
+   "text": "2010년대에",
+   "start": 21.44,
+   "end": 22.4
+  },
+  {
+   "text": "가전을",
+   "start": 22.48,
+   "end": 22.8
+  },
+  {
+   "text": "산",
+   "start": 22.88,
+   "end": 22.96
+  },
+  {
+   "text": "사람들이에요.",
+   "start": 23,
+   "end": 24.08
+  },
+  {
+   "text": "이제",
+   "start": 24.16,
+   "end": 24.32
+  },
+  {
+   "text": "바꿀",
+   "start": 24.48,
+   "end": 24.64
+  },
+  {
+   "text": "때가",
+   "start": 24.68,
+   "end": 24.8
+  },
+  {
+   "text": "됐거든요.",
+   "start": 24.88,
+   "end": 26
+  },
+  {
+   "text": "그",
+   "start": 26.08,
+   "end": 26.16
+  },
+  {
+   "text": "시절",
+   "start": 26.24,
+   "end": 26.48
+  },
+  {
+   "text": "기억으로",
+   "start": 26.56,
+   "end": 27.12
+  },
+  {
+   "text": "교체",
+   "start": 27.2,
+   "end": 27.44
+  },
+  {
+   "text": "수요를",
+   "start": 27.48,
+   "end": 27.76
+  },
+  {
+   "text": "부른",
+   "start": 27.8,
+   "end": 28
+  },
+  {
+   "text": "거예요.",
+   "start": 28.04,
+   "end": 28.8
+  },
+  {
+   "text": "우리",
+   "start": 28.88,
+   "end": 29.04
+  },
+  {
+   "text": "브랜드의",
+   "start": 29.12,
+   "end": 29.6
+  },
+  {
+   "text": "옛",
+   "start": 29.72,
+   "end": 29.84
+  },
+  {
+   "text": "광고는,",
+   "start": 29.92,
+   "end": 30.8
+  },
+  {
+   "text": "지금",
+   "start": 30.88,
+   "end": 31.12
+  },
+  {
+   "text": "누구를",
+   "start": 31.2,
+   "end": 31.44
+  },
+  {
+   "text": "다시",
+   "start": 31.52,
+   "end": 31.68
+  },
+  {
+   "text": "부를까요?",
+   "start": 31.76,
+   "end": 32.48
+  }
+ ],
+ "sources_note": "패널(crop=1080:810:0:500) 프레임 추출. 모두 채널 기존 릴스 재사용, illustrative.",
+ "sources": {
+  "D.png": "media/2026-10-25.mp4 @13.5s 턴테이블",
+  "I.png": "media/2026-11-01.mp4 @0.3s 폰 영상",
+  "B.png": "media/2026-10-17.mp4 @10.6s 밝은 거실",
+  "C.png": "media/2026-12-13.mp4 @19.35s 인터뷰 세트(정지 프레임)",
+  "A.png": "media/2026-10-27.mp4 @0.3s 폰 속 레트로 영상",
+  "E.png": "media/2026-10-17.mp4 @0.35s 소파에서 폰",
+  "F.png": "media/2026-12-13.mp4 @3.1s 책장에서 꺼내는 손",
+  "G.png": "media/2026-10-28.mp4 @0.12s 낡은 노트 더미+노트북",
+  "H.png": "media/2026-11-29.mp4 @13.08s 밤 창가 노트북(정지 프레임)"
+ }
+}
