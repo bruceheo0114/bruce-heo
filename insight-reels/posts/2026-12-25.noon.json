@@ -5,7 +5,7 @@
   "series": "reference",
   "series_theme": "크리스마스·겨울 시즌에 장식 대신 놀이·기억·집·온기로 숫자를 만든 브랜드",
   "title": "과자 팝업 하나에 30일간 6만 명",
-  "status": "render",
+  "status": "scheduled",
   "caption": "🎄 과자 브랜드가 처음 연 팝업에 30일 동안 6만 명이 다녀갔어요. 크리스마스 장식 대신 '들어가 놀 거리'를 만든 덕분이에요. 이번 시즌을 숫자로 남긴 브랜드 넷을 모았어요 👉\n\n1️⃣ 칸쵸 탐정하우스 — 잠실 크리스마스 마켓 속 첫 팝업이 30일 만에 누적 6만 명(회사 발표). 과자 속 '악당 칸쵸 찾기'를 공간으로 옮겼어요.\n2️⃣ 롯데하이마트 — 2002년 '하이마트로 가요' 멜로디를 다시 쓴 연말 광고가 6일 만에 500만 회. 광고 속 갤럭시S26 행사 물량 1,000대는 8일 만에 완판됐어요.\n3️⃣ 지그재그 — 11/3~12/2 크리스마스 상품 거래액이 최대 10배. 트리 풀세트는 963% 늘었어요(회사 발표).\n4️⃣ 삼립호빵 '호빵유랑단' — 찜기째 거리로 나간 첫날 1,500여 명. 출시 3주 편의점 매출은 약 44% 늘었어요(회사 발표).\n\n📌 시즌을 이긴 건 장식이 아니라 연결이었어요. 놀이, 기억, 집, 온기.\n\n💬 내년 연말 캠페인에 하나만 가져간다면 몇 번이에요? 숫자로 답해 주세요.\n\n출처: 뉴시스(12/21) · 베타뉴스(12/17) · 데일리안(12/10) · 뉴스1(12/8) · 뉴스웍스(12/3)\n\"올해도 트리 하나 세우자\"는 말이 나오는 회의 전에, 이 네 장을 시즌 담당 동료에게 보내 주세요.\n\n#브루스매거진 #시즌마케팅 #크리스마스팝업 #칸쵸탐정하우스 #하이마트징글",
   "sources": [
     "https://www.newsis.com/view/NISX20261221_0003917737",
@@ -14,5 +14,28 @@
     "https://www.news1.kr/industry/distribution/6379423",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=905573"
   ],
-  "cover_source": "media/2026-11-27.mp4 @0.3s 실사 패널(채널 기존 릴스, 좌우 반전·1:1 크롭) — 12/25~31 Higgsfield 미호출 주간이라 새 생성 대신 사용"
+  "cover_source": "media/2026-11-27.mp4 @0.3s 실사 패널(채널 기존 릴스, 좌우 반전·1:1 크롭) — 12/25~31 Higgsfield 미호출 주간이라 새 생성 대신 사용",
+  "images": [
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/01.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/02.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/03.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/04.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/05.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/06.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/07.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/08.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-25-noon/cards/09.jpg"
+  ],
+  "images_backup": [
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/01.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/02.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/03.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/04.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/05.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/06.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/07.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/08.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-25-noon/cards/09.jpg"
+  ],
+  "qa_url": "https://bruceheo.com/insight-reels/media/2026-12-25-noon/preview.html"
 }
