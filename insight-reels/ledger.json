@@ -330,7 +330,7 @@
     },
     "2026-12": {
       "higgsfield_spent": 98.25,
-      "elevenlabs_spent": 6173,
+      "elevenlabs_spent": 6432,
       "entries": [
         {
           "date": "2026-12-03",
@@ -508,6 +508,12 @@
           "what": "릴스 171(12/26) cinematic V2 — ElevenLabs 2테이크, 로컬 합성",
           "higgsfield": 0,
           "elevenlabs": 253
+        },
+        {
+          "date": "2026-12-25",
+          "what": "릴스 157(12/27) cinematic V2 — ElevenLabs 2테이크, 로컬 합성",
+          "higgsfield": 0,
+          "elevenlabs": 259
         }
       ]
     }

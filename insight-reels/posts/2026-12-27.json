@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-27",
+  "time": "07:00",
+  "type": "reel",
+  "brunch_no": 157,
+  "title": "라이엇게임즈는 왜 한국 문화재 환수에 진심일까?",
+  "brunch_url": "https://brunch.co.kr/@heoboram/157",
+  "angle": "라이엇게임즈는 문화재 환수로 '게임은 문화'라는 메시지를 한국 대중 정서 위에 얹고, 가장 중요한 시장에서 신뢰를 쌓았다 — 사회 공헌에도 목적과 메시지가 필요하다",
+  "hook_candidates": [
+    {
+      "no": 1,
+      "screen": "게임 회사가 문화재를 14년째 찾아오는 이유",
+      "first_line": "게임 회사가 왜 문화재를 찾아올까요?",
+      "method": "질문"
+    },
+    {
+      "no": 2,
+      "screen": "7번째로 돌아온 문화재",
+      "first_line": "일곱 번째 문화재가 돌아왔어요.",
+      "method": "숫자"
+    },
+    {
+      "no": 3,
+      "screen": "게임은 오락일까, 문화일까?",
+      "first_line": "게임은 오락일까요, 문화일까요?",
+      "method": "비교"
+    },
+    {
+      "no": 4,
+      "screen": "성과 안 나는 일을 14년째",
+      "first_line": "성과가 금방 안 나는 일을 14년째 해요.",
+      "method": "반전"
+    },
+    {
+      "no": 5,
+      "screen": "좋은 일만으론 부족한 CSR",
+      "first_line": "좋은 일만으론 부족해요.",
+      "method": "흔한 실수"
+    },
+    {
+      "no": 6,
+      "screen": "경복궁 편액을 돌려받은 게임사",
+      "first_line": "경복궁 편액을 돌려받게 한 게임사가 있어요.",
+      "method": "장면"
+    },
+    {
+      "no": 7,
+      "screen": "사회 공헌에 필요한 한 가지",
+      "first_line": "사회 공헌에 꼭 필요한 건 메시지예요.",
+      "method": "원칙"
+    },
+    {
+      "no": 8,
+      "screen": "한국이 LoL에 중요한 이유",
+      "first_line": "한국은 LoL에 가장 중요한 시장이에요.",
+      "method": "비밀 공개"
+    },
+    {
+      "no": 9,
+      "screen": "CSR 기획 전 던질 질문 2개",
+      "first_line": "CSR 기획 전에 질문 두 개를 던져 보세요.",
+      "method": "리스트"
+    },
+    {
+      "no": 10,
+      "screen": "우리 회사 사회 공헌의 메시지는?",
+      "first_line": "우리 사회 공헌은 어떤 메시지를 남길까요?",
+      "method": "실무"
+    }
+  ],
+  "hook_pick": 1,
+  "script": "게임 회사가 왜 문화재를 찾아올까요? 라이엇게임즈는 한국에 들어온 뒤 14년째 국가유산청을 후원하며, 해외로 나간 문화재를 되찾고 있어요. 최근 돌아온 경복궁 선원전 편액이 일곱 번째예요. 문화재 환수는 설득도 길고 돈도 많이 들어서, 금방 성과가 나지 않아요. 그래도 계속하는 이유는 메시지예요. 게임은 시간 때우는 오락이 아니라 문화라는 것. 그리고 한국은 리그 오브 레전드에 가장 중요한 시장이거든요. 우리 회사의 사회 공헌은, 어떤 메시지를 남기고 있나요?",
+  "caption": "🎮 게임 회사가 14년째 해외 문화재를 되찾아 오고 있어요 👇\n\n라이엇게임즈는 한국 진출 이후 14년째 국가유산청을 후원하며 국외 소재 문화재 환수 프로젝트를 이어 오고 있어요. 최근 돌아온 '경복궁 선원전 편액'은 이 후원으로 돌아온 일곱 번째 문화유산이에요.\n\n문화재 환수는 소유자를 설득하고 큰 재원을 마련해야 해서, 단기간에 성과를 보여 주기 어려운 사업이에요. 그런데도 계속하는 이유는 두 가지예요.\n\n1️⃣ 메시지: '게임은 문화다'\n게임을 여전히 킬링타임용 오락으로 보는 시선이 있어요. 외세 침략으로 문화재를 잃은 아픔이 있는 한국에서, 문화재 환수는 대중 정서 위에서 '게임도 문화'라는 메시지를 전하기 좋은 활동이었어요.\n\n2️⃣ 시장: 한국은 LoL의 핵심 무대\nLCK는 전 세계 팬이 지켜보는 리그예요. 프로 팀 스폰서 유치를 위해서도 운영사의 대중 이미지가 중요하죠.\n\n내 브랜드에 옮기면 이런 원칙이에요. 사회 공헌은 \"좋은 일 해요\"로 끝나면 안 돼요. 이 활동으로 어떤 메시지를 내고, 무엇을 이루고 싶은지가 분명해야 해요.\n\n💬 여러분 회사의 사회 공헌은 어떤 메시지를 남기고 있나요?\n\n📌 CSR 기획 회의 전에 꺼내 보게 저장해 두세요.\n\n원문은 브런치 「브루스」에 정리해 뒀어요 (프로필 링크)\n\n#브루스매거진 #라이엇게임즈 #사회공헌 #CSR마케팅 #브랜드메시지",
+  "status": "scheduled",
+  "credits": {
+    "higgsfield": 0,
+    "elevenlabs": 259
+  },
+  "production_template": "cinematic-code-pilot-v2",
+  "qa_status": "passed",
+  "qa": {
+    "duration_s": 36.2,
+    "video": "h264 1080x1920 30fps",
+    "audio": "aac, mean -18.2 dB",
+    "checks": "0초 실사 훅, 컷 9개(평균 3.8초), 자막 16개 패널 안, 라벨 잘림 없음, 엔드카드, 표지(실사+민트 라벨+흰 2줄 제목)"
+  },
+  "assistants": {
+    "PICKLE": "미수신",
+    "MUSE": "미수신",
+    "DUET": "이 세션"
+  },
+  "note": "12/25~31 코드 파일럿 3편 — cinematic V2(compose.py 로컬 실행). Higgsfield 호출 0. 원문 brunch_cache/157.txt 기준. 실사는 채널 기존 릴스 프레임 재사용(illustrative), 실제 라이엇·문화재 화면 아님.",
+  "video_url": "https://bruceheo.com/insight-reels/media/2026-12-27.mp4",
+  "cover_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-27.jpg",
+  "qa_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-27.qa.jpg",
+  "video_backup_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-27.mp4",
+  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-27.jpg",
+  "youtube_short": {
+    "title": "게임 회사가 14년째 문화재를 찾아오는 이유 #Shorts",
+    "description": "라이엇게임즈의 국외 문화재 환수 후원 14년.\n사회 공헌에도 목적과 메시지가 필요해요.\n원문: https://bruceheo.com/writing/157/\n#브루스매거진 #라이엇게임즈 #사회공헌",
+    "tags": "라이엇게임즈, 리그 오브 레전드, 문화재 환수, 국가유산청, 사회 공헌, CSR, 브랜드 메시지, 마케팅",
+    "altered": false
+  },
+  "media_sources": {
+    "new": 0,
+    "reused": 8,
+    "reused_list": [
+      "media/2026-12-01.mp4 @6.1s 모니터 앞 뒷모습(시작·끝 2회)",
+      "media/2026-11-08.mp4 @23.45s 악수",
+      "media/2026-11-29.mp4 @0.65s 서류 위 손",
+      "media/2026-12-04.mp4 @20.4s 밤 골목 편의점",
+      "media/2026-11-29.mp4 @27.85s 흙길 부츠",
+      "media/2026-12-05.mp4 @17.9s 녹음실 콘솔",
+      "media/2026-10-15.mp4 @10.15s 도심 횡단보도",
+      "media/2026-12-15.mp4 @10.05s 창가 회의실"
+    ],
+    "motion": "실제 움직이는 컷 0, 편집 줌·전환",
+    "illustrative": true
+  }
+}
