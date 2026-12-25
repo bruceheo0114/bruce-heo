@@ -977,14 +977,20 @@
    "date": "2023-06-30",
    "title": "왜 일하는가",
    "magazine": "브루스의 서재",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2027-01-01"
+   ]
   },
   {
    "no": 169,
    "date": "2025-04-17",
    "title": "현대자동차는 왜 티니핑과 협업할까?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-29"
+   ]
   },
   {
    "no": 97,
@@ -1001,63 +1007,82 @@
    "date": "2025-04-09",
    "title": "'AI 시대의 인재'의 진짜 의미",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-27"
+   ]
   },
   {
    "no": 96,
    "date": "2023-05-04",
    "title": "2023년 두 번째 60일 회고",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "skip",
+   "reason": "순수 개인 회고(일기)"
   },
   {
    "no": 167,
    "date": "2025-04-01",
    "title": "'폭싹 속았수다'는 어떻게 대중의 마음을 훔쳤나?",
    "magazine": "맥락을 설계하는 일",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-31"
+   ]
   },
   {
    "no": 95,
    "date": "2023-03-31",
    "title": "짜치는 일, 잘해야 하는 이유",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-28"
+   ]
   },
   {
    "no": 166,
    "date": "2025-03-26",
    "title": "컴투스 프로야구 광고는 어떻게 야구 개막의 상징이 됐나",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-26"
+   ]
   },
   {
    "no": 94,
    "date": "2023-03-21",
    "title": "목사 아들이 본, '나는 신이다'",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "skip",
+   "reason": "사회적 논란 소재"
   },
   {
    "no": 165,
    "date": "2025-03-21",
    "title": "당신은 직업인인가요? 직장인인가요?",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "skip",
+   "reason": "특정 인물 발언 논란이 핵심"
   },
   {
    "no": 93,
    "date": "2023-03-15",
    "title": "좋은 아우라를 풍기는 사람이 되고 싶어요.",
    "magazine": "커리어 위드 브루스",
-   "status": "todo"
+   "status": "skip",
+   "reason": "순수 개인 일기·건강 고백"
   },
   {
    "no": 164,
    "date": "2025-03-19",
    "title": "배우 차주영의 팬 계정은 어떻게 실버버튼을 받았나?",
    "magazine": "브루스의 영감노트",
-   "status": "todo"
+   "status": "made",
+   "used": [
+    "2026-12-30"
+   ]
   },
   {
    "no": 92,
