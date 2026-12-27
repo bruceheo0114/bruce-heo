@@ -1,103 +1,124 @@
 {
- "date": "2026-12-28",
- "type": "carousel",
- "series": "weekly_issues",
- "title": "이번 주 마케팅 이슈 10 (2026년 12월 4주)",
- "sources": [
-  "https://www.hankyung.com/article/2026122387407",
-  "https://www.inc.com/temilola-agbede/nike-air-force-1-sellout-repeat-purchase-rate-lessons/91459513",
-  "https://www.newsis.com/view/NISX20261224_0003922502",
-  "https://m.newsen.com/news_view.php?uid=202612221725380410",
-  "https://www.wikitree.co.kr/articles/1186012",
-  "https://www.contentgrip.com/fetch-holiday-romcom-performance/",
-  "https://www.news1.kr/industry/distribution/6393913",
-  "https://www.seoulfn.com/news/articleView.html?idxno=646783",
-  "https://www.starnewskorea.com/en/star/2026/12/21/2026122107025294629",
-  "https://www.hankyung.com/article/202612238603g"
- ],
- "checks": [
-  {
-   "no": 1,
-   "published": "2026-12-23",
-   "executed": "2026-12",
-   "urls": [
+  "date": "2026-12-28",
+  "type": "carousel",
+  "series": "weekly_issues",
+  "title": "이번 주 마케팅 이슈 10 (2026년 12월 4주)",
+  "sources": [
     "https://www.hankyung.com/article/2026122387407",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747070"
-   ]
-  },
-  {
-   "no": 2,
-   "published": "2026-12-23",
-   "executed": "2026-12-17",
-   "urls": [
-    "https://www.inc.com/temilola-agbede/nike-air-force-1-sellout-repeat-purchase-rate-lessons/91459513"
-   ]
-  },
-  {
-   "no": 3,
-   "published": "2026-12-24",
-   "executed": "2026-12-03",
-   "urls": [
-    "https://www.newsis.com/view/NISX20261224_0003922502"
-   ]
-  },
-  {
-   "no": 4,
-   "published": "2026-12-22",
-   "executed": "2026-12-21",
-   "urls": [
-    "https://m.newsen.com/news_view.php?uid=202612221725380410"
-   ]
-  },
-  {
-   "no": 5,
-   "published": "2026-12-24",
-   "executed": "2026-12",
-   "urls": [
-    "https://www.wikitree.co.kr/articles/1186012"
-   ]
-  },
-  {
-   "no": 6,
-   "published": "2026-12-23",
-   "executed": "2026-12",
-   "urls": [
-    "https://www.contentgrip.com/fetch-holiday-romcom-performance/"
-   ]
-  },
-  {
-   "no": 7,
-   "published": "2026-12-21",
-   "executed": "2026-12-18",
-   "urls": [
-    "https://www.news1.kr/industry/distribution/6393913"
-   ]
-  },
-  {
-   "no": 8,
-   "published": "2026-12-26",
-   "executed": "2026-12",
-   "urls": [
-    "https://www.seoulfn.com/news/articleView.html?idxno=646783"
-   ]
-  },
-  {
-   "no": 9,
-   "published": "2026-12-21",
-   "executed": "2026-12-15",
-   "urls": [
-    "https://www.starnewskorea.com/en/star/2026/12/21/2026122107025294629"
-   ]
-  },
-  {
-   "no": 10,
-   "published": "2026-12-25",
-   "executed": "2026",
-   "urls": [
+    "https://www.inc.com/temilola-agbede/nike-air-force-1-sellout-repeat-purchase-rate-lessons/91459513",
+    "https://www.newsis.com/view/NISX20261224_0003922502",
+    "https://m.newsen.com/news_view.php?uid=202612221725380410",
+    "https://www.wikitree.co.kr/articles/1186012",
+    "https://www.contentgrip.com/fetch-holiday-romcom-performance/",
+    "https://www.news1.kr/industry/distribution/6393913",
+    "https://www.seoulfn.com/news/articleView.html?idxno=646783",
+    "https://www.starnewskorea.com/en/star/2026/12/21/2026122107025294629",
     "https://www.hankyung.com/article/202612238603g"
-   ]
-  }
- ],
- "status": "render",
- "caption": "🍢 커피 프랜차이즈에서 어묵탕이 3주 만에 65만 개 팔렸어요. 4만9천 원 케이크엔 웃돈 15만 원이 붙었고요. 지난주 마케팅 이슈 10개, 넘겨서 보세요.\n\n1️⃣ 성심당 딸기시루, 웃돈이 정가 3배\n4만9천 원짜리 겨울 한정 케이크에 구매대행 수수료가 최대 15만 원까지 붙었어요. 대만 방송도 이 열기를 다뤘어요.\n\n2️⃣ 나이키 GTA6 협업, 일주일에 10만 켤레\n트래비스 스콧·GTA6 협업 에어포스1이 일주일 새 약 10만 켤레 팔렸어요. 같은 날 발표한 분기 매출은 11% 줄었어요.\n\n3️⃣ 메가MGC커피 어묵탕, 21일 만에 65만 개\n컵어묵탕 65만 개, 호떡모찌 베이글 25만 개 등 겨울 간식 3종이 누적 96만 개를 넘겼어요(회사 발표).\n\n4️⃣ 핑클 '화이트' 챌린지, 15시간 만에 250만 뷰\n1999년 겨울 노래로 완전체 활동을 예고하자 15시간 만에 250만 뷰, 좋아요 7만 개가 모였어요.\n\n5️⃣ 세븐일레븐 헬로키티 다이어리, 일주일 만에 6만 개\n한 달 잡은 할인 예산이 20일 만에 바닥났어요. 구매자 절반이 40대 이상이었어요.\n\n6️⃣ 페치 연말 미니 드라마, 슈퍼볼 광고의 2배\n영수증 앱 페치의 6부작 로맨틱 코미디가 노출 21억5천만 회로 슈퍼볼 광고를 두 배 넘게 앞섰어요(회사 발표).\n\n7️⃣ 기온 8도 하락, 롱패딩 판매 39%↑\n영하권 추위가 오자 무신사 롱패딩 검색량이 2.4배로 뛰고 아우터 판매가 약 20% 늘었어요.\n\n8️⃣ 블루 아카이브 협업 빵, 47일 만에 200만 개\n넥슨 게임 5주년, 협업 라멘은 1주 만에 100만 개가 동났고 축제 8천 석은 3분 만에 매진됐어요.\n\n9️⃣ 낫싱 이어 노트, 몇 분 만에 품절\nBTS 뷔를 앰배서더로 세운 영국 낫싱의 신제품이 판매 시작 몇 분 만에 동났어요.\n\n🔟 당근 빈티지 명품, 거래량 248% 급증\n백화점에 없는 2000년대 가방을 찾는 수요가 몰리며 올해 거래가 248% 늘었어요.\n\n📌 열 이슈를 꿰는 한 줄\n5만 원 케이크에 웃돈 15만 원, 편의점 다이어리는 일주일 완판. 이번 주 지갑을 연 건 필요가 아니라 '지금 아니면 못 산다'는 감각이었어요.\n\n💬 우리 브랜드엔 '지금 아니면' 살 수 없는 게 있나요? 있다면 그 한정 하나, 없다면 만들고 싶은 걸 댓글로 알려 주세요.\n\n출처: 한국경제(12/23·12/25), Inc.(12/23), 뉴시스(12/24), 뉴스엔(12/22), 위키트리(12/24), ContentGrip(12/23), 뉴스1(12/21), 서울파이낸스(12/26), 스타뉴스(12/21)\n\n새해 첫 월요일에도 지난주 이슈 10개를 정리해 올려요. 놓치지 않으려면 팔로우해 두세요.\n\n#브루스매거진 #성심당 #메가커피 #핑클화이트 #빈티지명품"
+  ],
+  "checks": [
+    {
+      "no": 1,
+      "published": "2026-12-23",
+      "executed": "2026-12",
+      "urls": [
+        "https://www.hankyung.com/article/2026122387407",
+        "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747070"
+      ]
+    },
+    {
+      "no": 2,
+      "published": "2026-12-23",
+      "executed": "2026-12-17",
+      "urls": [
+        "https://www.inc.com/temilola-agbede/nike-air-force-1-sellout-repeat-purchase-rate-lessons/91459513"
+      ]
+    },
+    {
+      "no": 3,
+      "published": "2026-12-24",
+      "executed": "2026-12-03",
+      "urls": [
+        "https://www.newsis.com/view/NISX20261224_0003922502"
+      ]
+    },
+    {
+      "no": 4,
+      "published": "2026-12-22",
+      "executed": "2026-12-21",
+      "urls": [
+        "https://m.newsen.com/news_view.php?uid=202612221725380410"
+      ]
+    },
+    {
+      "no": 5,
+      "published": "2026-12-24",
+      "executed": "2026-12",
+      "urls": [
+        "https://www.wikitree.co.kr/articles/1186012"
+      ]
+    },
+    {
+      "no": 6,
+      "published": "2026-12-23",
+      "executed": "2026-12",
+      "urls": [
+        "https://www.contentgrip.com/fetch-holiday-romcom-performance/"
+      ]
+    },
+    {
+      "no": 7,
+      "published": "2026-12-21",
+      "executed": "2026-12-18",
+      "urls": [
+        "https://www.news1.kr/industry/distribution/6393913"
+      ]
+    },
+    {
+      "no": 8,
+      "published": "2026-12-26",
+      "executed": "2026-12",
+      "urls": [
+        "https://www.seoulfn.com/news/articleView.html?idxno=646783"
+      ]
+    },
+    {
+      "no": 9,
+      "published": "2026-12-21",
+      "executed": "2026-12-15",
+      "urls": [
+        "https://www.starnewskorea.com/en/star/2026/12/21/2026122107025294629"
+      ]
+    },
+    {
+      "no": 10,
+      "published": "2026-12-25",
+      "executed": "2026",
+      "urls": [
+        "https://www.hankyung.com/article/202612238603g"
+      ]
+    }
+  ],
+  "status": "scheduled",
+  "caption": "🍢 커피 프랜차이즈에서 어묵탕이 3주 만에 65만 개 팔렸어요. 4만9천 원 케이크엔 웃돈 15만 원이 붙었고요. 지난주 마케팅 이슈 10개, 넘겨서 보세요.\n\n1️⃣ 성심당 딸기시루, 웃돈이 정가 3배\n4만9천 원짜리 겨울 한정 케이크에 구매대행 수수료가 최대 15만 원까지 붙었어요. 대만 방송도 이 열기를 다뤘어요.\n\n2️⃣ 나이키 GTA6 협업, 일주일에 10만 켤레\n트래비스 스콧·GTA6 협업 에어포스1이 일주일 새 약 10만 켤레 팔렸어요. 같은 날 발표한 분기 매출은 11% 줄었어요.\n\n3️⃣ 메가MGC커피 어묵탕, 21일 만에 65만 개\n컵어묵탕 65만 개, 호떡모찌 베이글 25만 개 등 겨울 간식 3종이 누적 96만 개를 넘겼어요(회사 발표).\n\n4️⃣ 핑클 '화이트' 챌린지, 15시간 만에 250만 뷰\n1999년 겨울 노래로 완전체 활동을 예고하자 15시간 만에 250만 뷰, 좋아요 7만 개가 모였어요.\n\n5️⃣ 세븐일레븐 헬로키티 다이어리, 일주일 만에 6만 개\n한 달 잡은 할인 예산이 20일 만에 바닥났어요. 구매자 절반이 40대 이상이었어요.\n\n6️⃣ 페치 연말 미니 드라마, 슈퍼볼 광고의 2배\n영수증 앱 페치의 6부작 로맨틱 코미디가 노출 21억5천만 회로 슈퍼볼 광고를 두 배 넘게 앞섰어요(회사 발표).\n\n7️⃣ 기온 8도 하락, 롱패딩 판매 39%↑\n영하권 추위가 오자 무신사 롱패딩 검색량이 2.4배로 뛰고 아우터 판매가 약 20% 늘었어요.\n\n8️⃣ 블루 아카이브 협업 빵, 47일 만에 200만 개\n넥슨 게임 5주년, 협업 라멘은 1주 만에 100만 개가 동났고 축제 8천 석은 3분 만에 매진됐어요.\n\n9️⃣ 낫싱 이어 노트, 몇 분 만에 품절\nBTS 뷔를 앰배서더로 세운 영국 낫싱의 신제품이 판매 시작 몇 분 만에 동났어요.\n\n🔟 당근 빈티지 명품, 거래량 248% 급증\n백화점에 없는 2000년대 가방을 찾는 수요가 몰리며 올해 거래가 248% 늘었어요.\n\n📌 열 이슈를 꿰는 한 줄\n5만 원 케이크에 웃돈 15만 원, 편의점 다이어리는 일주일 완판. 이번 주 지갑을 연 건 필요가 아니라 '지금 아니면 못 산다'는 감각이었어요.\n\n💬 우리 브랜드엔 '지금 아니면' 살 수 없는 게 있나요? 있다면 그 한정 하나, 없다면 만들고 싶은 걸 댓글로 알려 주세요.\n\n출처: 한국경제(12/23·12/25), Inc.(12/23), 뉴시스(12/24), 뉴스엔(12/22), 위키트리(12/24), ContentGrip(12/23), 뉴스1(12/21), 서울파이낸스(12/26), 스타뉴스(12/21)\n\n새해 첫 월요일에도 지난주 이슈 10개를 정리해 올려요. 놓치지 않으려면 팔로우해 두세요.\n\n#브루스매거진 #성심당 #메가커피 #핑클화이트 #빈티지명품",
+  "images": [
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_01.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_02.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_03.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_04.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_05.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_06.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_07.jpg",
+    "https://bruceheo.com/insight-reels/media/2026-12-28/card_08.jpg"
+  ],
+  "images_backup": [
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_01.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_02.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_03.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_04.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_05.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_06.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_07.jpg",
+    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-28/card_08.jpg"
+  ],
+  "qa_url": "https://bruceheo.com/insight-reels/media/2026-12-28/qa.jpg"
 }
