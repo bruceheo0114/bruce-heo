@@ -329,7 +329,7 @@
       ]
     },
     "2026-12": {
-      "higgsfield_spent": 98.25,
+      "higgsfield_spent": 98.5,
       "elevenlabs_spent": 6432,
       "entries": [
         {
@@ -514,6 +514,11 @@
           "what": "릴스 157(12/27) cinematic V2 — ElevenLabs 2테이크, 로컬 합성",
           "higgsfield": 0,
           "elevenlabs": 259
+        },
+        {
+          "date": "2026-12-27",
+          "what": "월요일 이슈 카드뉴스 12/28 표지 이미지 1장(표지·마무리 재사용)",
+          "higgsfield": 0.25
         }
       ]
     }
