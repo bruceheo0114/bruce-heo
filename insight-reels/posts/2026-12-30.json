@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-30",
+  "time": "07:00",
+  "type": "reel",
+  "brunch_no": 160,
+  "title": "우리은행은 왜 아이유와 장원영을 모델로 같이 쓸까?",
+  "brunch_url": "https://brunch.co.kr/@heoboram/160",
+  "angle": "우리은행은 2022년부터 아이유를 쓰면서도 1020을 위해 장원영·라이즈를 추가로 기용했다 — 한번 고르면 잘 안 바꾸는 금융의 락인 효과 때문",
+  "hook_candidates": [
+    {
+      "no": 1,
+      "screen": "모델이 있는데 또? 우리은행이 뽑은 이유",
+      "first_line": "이미 아이유가 모델인데, 우리은행은 왜 또 모델을 뽑았을까요?",
+      "method": "질문"
+    },
+    {
+      "no": 2,
+      "screen": "은행이 1020을 먼저 잡는 이유",
+      "first_line": "은행은 왜 10대부터 잡을까요?",
+      "method": "질문"
+    },
+    {
+      "no": 3,
+      "screen": "남녀 아이돌 동시 기용, 처음",
+      "first_line": "남녀 아이돌을 동시에 쓴 건 처음이에요.",
+      "method": "숫자"
+    },
+    {
+      "no": 4,
+      "screen": "한번 쓰면 안 바꾸는 서비스",
+      "first_line": "한번 쓰면 잘 안 바꾸는 서비스가 있어요.",
+      "method": "공감"
+    },
+    {
+      "no": 5,
+      "screen": "아이유 vs 장원영·라이즈",
+      "first_line": "아이유와 장원영, 타깃이 달라요.",
+      "method": "비교"
+    },
+    {
+      "no": 6,
+      "screen": "금리가 같으면 뭘로 고를까?",
+      "first_line": "금리가 다 같으면 은행은 뭘로 고를까요?",
+      "method": "반전"
+    },
+    {
+      "no": 7,
+      "screen": "락인 효과를 광고로 만드는 법",
+      "first_line": "락인 효과는 광고에서 시작돼요.",
+      "method": "원칙"
+    },
+    {
+      "no": 8,
+      "screen": "첫 통장이 평생 은행이 된다",
+      "first_line": "첫 통장이 평생 은행이 되기도 해요.",
+      "method": "비밀 공개"
+    },
+    {
+      "no": 9,
+      "screen": "모델을 더 뽑는 게 낭비일까?",
+      "first_line": "모델을 더 뽑는 건 낭비일까요?",
+      "method": "흔한 실수"
+    },
+    {
+      "no": 10,
+      "screen": "우리 브랜드의 첫 고객은?",
+      "first_line": "우리 브랜드의 첫 고객은 언제 만나나요?",
+      "method": "실무"
+    }
+  ],
+  "hook_pick": 1,
+  "script": "이미 아이유가 모델인데, 우리은행은 왜 또 모델을 뽑았을까요? 우리은행은 2022년부터 아이유와 함께하고 있어요. 그런데 장원영과 보이그룹 라이즈를 추가로 발탁했어요. 1020세대를 위해 남녀 아이돌을 동시에 기용한 건 처음이에요. 이유는 락인 효과예요. 은행은 한번 쓰기 시작하면 잘 안 바꾸거든요. 금리도 대부분 비슷해서, 익숙한 은행이 주거래은행이 돼요. 그래서 첫 통장을 만드는 10대, 20대를 먼저 잡는 거예요. 디지털 브랜드 'Won'도 함께 알리면서요. 우리 브랜드의 첫 고객은, 언제 만나고 있나요?",
+  "caption": "🏦 이미 아이유가 모델인데, 우리은행은 왜 또 모델을 뽑았을까요? 👇\n\n우리은행은 2022년부터 아이유와 함께하고 있어요. 그런데 장원영과 보이그룹 라이즈(RIIZE)를 신규 모델로 추가 발탁했어요. 2019년 블랙핑크와 함께한 적은 있지만, 1020세대를 위해 남녀 아이돌을 동시에 기용한 건 처음이에요.\n\n여기서 볼 건 세 가지예요.\n\n1️⃣ 락인 효과: 은행은 한번 쓰면 잘 안 바꿔요\n대출·예적금 금리가 대부분 비슷해서, 소비자는 익숙한 은행을 주거래은행으로 고르는 경향이 있어요.\n\n2️⃣ 타깃: 첫 통장을 만드는 10대·20대\n그래서 금융업계는 꾸준히 아이돌을 모델로 써 왔어요. 처음 만난 은행이 오래 가는 은행이 되기 쉬우니까요.\n\n3️⃣ 브랜드: 디지털 브랜드 'Won'\n새 캠페인은 장원영과 라이즈 원빈으로 우리은행의 디지털 브랜드 'Won'을 다시 알리고 있어요.\n\n내 브랜드에 옮기면 이런 질문이에요. 우리 고객이 처음 우리를 만나는 순간은 언제이고, 그때 누구의 얼굴로 인사하고 있나요?\n\n💬 여러분의 첫 주거래은행은 지금도 그대로인가요? 예/아니오로 남겨 주세요.\n\n📌 신규 고객 확보 전략을 짤 때 꺼내 보게 저장해 두세요.\n\n원문은 브런치 「브루스」에 다른 2월 캠페인 사례와 함께 정리해 뒀어요 (프로필 링크)\n\n#브루스매거진 #우리은행 #금융마케팅 #광고모델 #락인효과",
+  "status": "scheduled",
+  "credits": {
+    "higgsfield": 0,
+    "elevenlabs": 286
+  },
+  "production_template": "cinematic-code-pilot-v2",
+  "qa_status": "passed",
+  "qa": {
+    "duration_s": 40.2,
+    "video": "h264 1080x1920 30fps",
+    "audio": "aac, mean -17.9 dB",
+    "checks": "0초 실사 훅, 컷 10개(평균 3.8초), 자막 19개 패널 안, 라벨 잘림 없음, 엔드카드, 표지(지하철 폰 실사+민트 라벨+흰 2줄 제목)"
+  },
+  "assistants": {
+    "PICKLE": "미수신",
+    "MUSE": "미수신",
+    "DUET": "이 세션"
+  },
+  "note": "12/25~31 코드 파일럿 5편 — cinematic V2(compose.py 로컬 실행). Higgsfield 호출 0. 원문 brunch_cache/160.txt(4. 우리은행) 기준. 실사는 채널 기존 릴스 프레임 재사용(illustrative), 실제 우리은행 광고·모델 화면 아님.",
+  "video_url": "https://bruceheo.com/insight-reels/media/2026-12-30.mp4",
+  "cover_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-30.jpg",
+  "qa_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-30.qa.jpg",
+  "video_backup_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-30.mp4",
+  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2026-12-30.jpg",
+  "youtube_short": {
+    "title": "아이유가 있는데 또? 우리은행이 모델을 더 뽑은 이유 #Shorts",
+    "description": "1020을 위해 장원영·라이즈를 추가 기용한 우리은행.\n한번 고르면 잘 안 바꾸는 금융의 락인 효과.\n원문: https://bruceheo.com/writing/160/\n#브루스매거진 #우리은행 #금융마케팅",
+    "tags": "우리은행, 아이유, 장원영, 라이즈, 광고 모델, 1020, 락인 효과, 주거래은행, 금융 마케팅, 마케팅",
+    "altered": false
+  },
+  "media_sources": {
+    "new": 0,
+    "reused": 10,
+    "reused_list": [
+      "media/2026-10-31.mp4 @22.57s 지하철 폰 군중",
+      "media/2026-11-27.mp4 @13.55s 밤 폰 화면",
+      "media/2026-12-09.mp4 @14.45s 빈 흰 현수막 건물",
+      "media/2026-11-08.mp4 @8.95s 광고 촬영 현장",
+      "media/2026-12-06.mp4 @26.68s 서류에 펜",
+      "media/2026-10-31.mp4 @28.28s 식탁 위 폰",
+      "media/2026-10-06.mp4 @21.13s 노트 원그래프",
+      "media/2026-11-19.mp4 @6.25s 폰 앱 화면",
+      "media/2026-11-13.mp4 @3.43s 키오스크 앞 폰",
+      "media/2026-12-12.mp4 @3.66s 포스트잇 회의"
+    ],
+    "motion": "실제 움직이는 컷 0, 편집 줌·전환",
+    "illustrative": true
+  }
+}
