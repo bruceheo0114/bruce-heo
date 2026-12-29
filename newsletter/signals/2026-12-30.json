@@ -1,15 +1,15 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-29T10:53:58.395Z",
+  "generated_at": "2026-12-29T17:04:15.643Z",
   "window": {
-    "since": "2026-12-19",
-    "until": "2026-12-29"
+    "since": "2026-12-20",
+    "until": "2026-12-30"
   },
   "source": "네이버 검색 API(뉴스·블로그) + 데이터랩 검색어 트렌드 · API HUB",
   "note": "국내 사례 후보일 뿐이다. 채택 전에 원문을 열어 날짜·주체·숫자를 확인한다(content/routine_trend_newsletter_prompt.md).",
   "stats": {
     "api_calls": 67,
-    "articles": 1644,
+    "articles": 1647,
     "candidates": 40
   },
   "candidates": [
@@ -108,18 +108,19 @@
           "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318715"
         }
       ],
-      "blog7": 92,
-      "searchRise": 0.98,
+      "blog7": 94,
+      "searchRise": 0.74,
       "score": 24.5
     },
     {
       "keyword": "CJ온스타일",
-      "title": "CJ온스타일, 서울콘 참가... 글로벌몰 함께할 해외 크리에이터 모집",
-      "description": "CJ온스타일 관계자는 \"K-라이프스타일에 대한 글로벌 관심이 높아지는 가운데 크리에이터는 이를 각국의 고객에게 전달하는 핵심 매개체\"라며 \"글로벌 크리에이터들이 K-라이프스타일을 콘텐츠와 커머스로...",
+      "title": "CJ온스타일, 서울콘서 하지원과 글로벌 크리에이터 소통",
+      "description": "CJ온스타일은 서울콘에서 글로벌몰 부스를 운영하며 K라이프스타일 상품을 소개하고 해외 크리에이터와의 커머스 협업 기회를 모색했다. 하지원은 \"글로벌 크리에이터들과 직접 만나 파우치24를 알리고 K뷰티에 대한...",
       "field": "커머스",
       "published": "2026-12-29",
       "within7": true,
       "outlets": [
+        "cnbnews.com",
         "woman.chosun.com",
         "thefirstmedia.net",
         "thepublic.kr",
@@ -144,6 +145,11 @@
       "exclude": [],
       "links": [
         {
+          "outlet": "cnbnews.com",
+          "date": "2026-12-29",
+          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030726"
+        },
+        {
           "outlet": "woman.chosun.com",
           "date": "2026-12-29",
           "url": "http://woman.chosun.com/news/articleView.html?idxno=127078"
@@ -162,15 +168,10 @@
           "outlet": "pinpointnews.co.kr",
           "date": "2026-12-29",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518793"
-        },
-        {
-          "outlet": "e-science.co.kr",
-          "date": "2026-12-29",
-          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143375"
         }
       ],
       "blog7": 100,
-      "searchRise": 1.02,
+      "searchRise": 1.06,
       "score": 22.5
     },
     {
@@ -236,7 +237,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.8,
+      "searchRise": 0.77,
       "score": 22.5
     },
     {
@@ -293,17 +294,20 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.81,
+      "searchRise": 0.76,
       "score": 21.5
     },
     {
       "keyword": "오딘Q",
-      "title": "카카오게임즈, '오딘Q' 한·대만·일본 사전예약 돌입",
-      "description": "카카오게임즈는 유럽 현지 촬영과 고품질 컴퓨터그래픽(CG)을 결합한 브랜드 필름도 공개했다. 북유럽 신화의 라그나로크를 배경으로 인간들의 이야기를 담은 3부작 영상으로, 정식 출시 전까지 순차적으로 선보일...",
+      "title": "카카오게임즈, 신작 ‘오딘Q’ 한국·대만·일본 사전예약 시작…내년 ...",
+      "description": "사전예약과 함께 브랜드 필름도 공개됐다. 유럽 현지 로케이션 촬영과 CG를 결합해 북유럽 신화 배경의 '라그나로크'를 맞이하는 인간들의 이야기를 독립적인 서사의 단편 영화 형식으로 담아냈다. 총 3부작으로...",
       "field": "브랜드 캠페인",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "within7": true,
       "outlets": [
+        "xportsnews.com",
+        "gametoc.co.kr",
+        "thepowernews.co.kr",
         "getnews.co.kr",
         "byline.network",
         "ajunews.com",
@@ -336,6 +340,21 @@
       "exclude": [],
       "links": [
         {
+          "outlet": "xportsnews.com",
+          "date": "2026-12-30",
+          "url": "https://www.xportsnews.com/article/2233232"
+        },
+        {
+          "outlet": "gametoc.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114389"
+        },
+        {
+          "outlet": "thepowernews.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.thepowernews.co.kr/view.php?ud=2026122912340295409817d053b9_7"
+        },
+        {
           "outlet": "getnews.co.kr",
           "date": "2026-12-29",
           "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892406"
@@ -344,26 +363,11 @@
           "outlet": "byline.network",
           "date": "2026-12-29",
           "url": "https://byline.network/?p=9004111222633794"
-        },
-        {
-          "outlet": "ajunews.com",
-          "date": "2026-12-29",
-          "url": "https://www.ajunews.com/view/20261229164314607"
-        },
-        {
-          "outlet": "sportschosun.com",
-          "date": "2026-12-29",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-29/202612290100168310012518"
-        },
-        {
-          "outlet": "smedaily.co.kr",
-          "date": "2026-12-29",
-          "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=368221"
         }
       ],
       "blog7": 100,
-      "searchRise": 1.63,
-      "score": 21.1
+      "searchRise": 1.67,
+      "score": 21.2
     },
     {
       "keyword": "피클",
@@ -420,7 +424,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.77,
+      "searchRise": 0.76,
       "score": 21
     },
     {
@@ -476,7 +480,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.79,
+      "searchRise": 0.76,
       "score": 20.3
     },
     {
@@ -538,6 +542,59 @@
       "score": 20
     },
     {
+      "keyword": "동장군",
+      "title": "비발디파크, 이수지 ‘동장군’ 겨울 브랜드 필름 공개",
+      "description": "31일 새해 카운트다운쇼 인더뉴스 장승윤 기자ㅣ소노트리니티그룹 소노인터내셔널이 운영하는 강원도 홍천 비발디파크는 2026/27 동계 시즌을 맞아 홍보 모델인 개그우먼 이수지와 함께한 겨울 브랜드 필름을 공개했다고...",
+      "field": "브랜드 캠페인",
+      "published": "2026-12-29",
+      "within7": true,
+      "outlets": [
+        "inthenews.co.kr",
+        "gukjenews.com",
+        "thefirstmedia.net",
+        "smartbizn.com",
+        "ttlnews.com",
+        "cstimes.com",
+        "biz.heraldcorp.com",
+        "megaeconomy.co.kr",
+        "digitalchosun.dizzo.com"
+      ],
+      "signals": [
+        "화제"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "inthenews.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.inthenews.co.kr/news/article.html?no=96521"
+        },
+        {
+          "outlet": "gukjenews.com",
+          "date": "2026-12-29",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3795732"
+        },
+        {
+          "outlet": "thefirstmedia.net",
+          "date": "2026-12-29",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217538"
+        },
+        {
+          "outlet": "smartbizn.com",
+          "date": "2026-12-29",
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=163748"
+        },
+        {
+          "outlet": "ttlnews.com",
+          "date": "2026-12-29",
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3176338"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 2.1,
+      "score": 18.9
+    },
+    {
       "keyword": "2026 대한민국 디지털 광고대상",
       "title": "티엠씨케이, ‘2026 대한민국 디지털 광고대상’ 2개 부문 수상… 4년 연...",
       "description": "두 팝업스토어는 총 237일간 운영됐으며, 누적 방문객 1만 4952명과 현장 구매 194건을 기록했다. 임성윤 티엠씨케이 대표는 “브랜드마다 소비자를 만나야 할 지점은 다르다. 정관장은 가족의 식사 시간, 레노버는 PC...",
@@ -590,59 +647,6 @@
       ],
       "blog7": 100,
       "searchRise": 0,
-      "score": 18.7
-    },
-    {
-      "keyword": "동장군",
-      "title": "비발디파크, 이수지 ‘동장군’ 겨울 브랜드 필름 공개",
-      "description": "31일 새해 카운트다운쇼 인더뉴스 장승윤 기자ㅣ소노트리니티그룹 소노인터내셔널이 운영하는 강원도 홍천 비발디파크는 2026/27 동계 시즌을 맞아 홍보 모델인 개그우먼 이수지와 함께한 겨울 브랜드 필름을 공개했다고...",
-      "field": "브랜드 캠페인",
-      "published": "2026-12-29",
-      "within7": true,
-      "outlets": [
-        "inthenews.co.kr",
-        "gukjenews.com",
-        "thefirstmedia.net",
-        "smartbizn.com",
-        "ttlnews.com",
-        "cstimes.com",
-        "biz.heraldcorp.com",
-        "megaeconomy.co.kr",
-        "digitalchosun.dizzo.com"
-      ],
-      "signals": [
-        "화제"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "inthenews.co.kr",
-          "date": "2026-12-29",
-          "url": "https://www.inthenews.co.kr/news/article.html?no=96521"
-        },
-        {
-          "outlet": "gukjenews.com",
-          "date": "2026-12-29",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3795732"
-        },
-        {
-          "outlet": "thefirstmedia.net",
-          "date": "2026-12-29",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217538"
-        },
-        {
-          "outlet": "smartbizn.com",
-          "date": "2026-12-29",
-          "url": "https://www.smartbizn.com/news/articleView.html?idxno=163748"
-        },
-        {
-          "outlet": "ttlnews.com",
-          "date": "2026-12-29",
-          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3176338"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 1.93,
       "score": 18.7
     },
     {
@@ -699,7 +703,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.74,
+      "searchRise": 0.66,
       "score": 18.5
     },
     {
@@ -755,8 +759,8 @@
           "url": "https://theviewers.co.kr/View.aspx?No=4378690"
         }
       ],
-      "blog7": 81,
-      "searchRise": 0.56,
+      "blog7": 87,
+      "searchRise": 1,
       "score": 18.5
     },
     {
@@ -814,7 +818,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.94,
+      "searchRise": 0.64,
       "score": 18.5
     },
     {
@@ -871,7 +875,7 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.63,
+      "searchRise": 0.56,
       "score": 18.5
     },
     {
@@ -925,112 +929,8 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.91,
+      "searchRise": 0.87,
       "score": 18.2
-    },
-    {
-      "keyword": "스타트뷰",
-      "title": "뉴패러다임인베스트먼트, ‘스타트뷰’에 프리A 투자…“데이터 기반 숏...",
-      "description": "사업 영역도 통합 마케팅 대행과 제휴 판매, 크리에이터 협업 PB 커머스로 확장해 여성 패션 PB ‘루즐리’를 쿠팡, 지그재그, 에이블리 등 9개 유통채널에 입점시켰다. 박제현 뉴패러다임인베스트먼트 공동대표는...",
-      "field": "커머스",
-      "published": "2026-12-29",
-      "within7": true,
-      "outlets": [
-        "thetracker.co.kr",
-        "koit.co.kr",
-        "getnews.co.kr",
-        "hellot.net",
-        "view.asiae.co.kr",
-        "businesskorea.co.kr",
-        "public25.com"
-      ],
-      "signals": [
-        "9개",
-        "2건"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "thetracker.co.kr",
-          "date": "2026-12-29",
-          "url": "https://thetracker.co.kr/View.aspx?No=4378776"
-        },
-        {
-          "outlet": "koit.co.kr",
-          "date": "2026-12-29",
-          "url": "https://www.koit.co.kr/news/articleView.html?idxno=210694"
-        },
-        {
-          "outlet": "getnews.co.kr",
-          "date": "2026-12-29",
-          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892385"
-        },
-        {
-          "outlet": "hellot.net",
-          "date": "2026-12-29",
-          "url": "https://www.hellot.net/news/article.html?no=117449"
-        },
-        {
-          "outlet": "view.asiae.co.kr",
-          "date": "2026-12-29",
-          "url": "https://view.asiae.co.kr/article/2026122909171336910"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 1.59,
-      "score": 18
-    },
-    {
-      "keyword": "무신사",
-      "title": "무신사, AI 활용 역량 갖춘 신입 개발자 채용…내년 1월 4일부터",
-      "description": "PE는 입점 브랜드와 고객 데이터를 분석해 서비스 개선 과제를 발굴하고, 특정 개발 영역에 국한되지 않고... 지난 6월 'AI 트렌드 큐레이션'을 선보인 데 이어 10월에는 자체 개발 AI 모델을 기반으로 한 이미지 검색...",
-      "field": "AI 검색",
-      "published": "2026-12-29",
-      "within7": true,
-      "outlets": [
-        "kdfnews.com",
-        "finomy.com",
-        "fnnews.com",
-        "theviewers.co.kr",
-        "ziksir.com",
-        "apparelnews.co.kr"
-      ],
-      "signals": [
-        "183만 명",
-        "63%",
-        "69%"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "kdfnews.com",
-          "date": "2026-12-29",
-          "url": "http://www.kdfnews.com/news/articleView.html?idxno=192846"
-        },
-        {
-          "outlet": "finomy.com",
-          "date": "2026-12-28",
-          "url": "http://www.finomy.com/news/articleView.html?idxno=271140"
-        },
-        {
-          "outlet": "fnnews.com",
-          "date": "2026-12-28",
-          "url": "https://www.fnnews.com/news/202612280950388397"
-        },
-        {
-          "outlet": "theviewers.co.kr",
-          "date": "2026-12-28",
-          "url": "https://theviewers.co.kr/View.aspx?No=4375958"
-        },
-        {
-          "outlet": "ziksir.com",
-          "date": "2026-12-24",
-          "url": "https://www.ziksir.com/news/articleView.html?idxno=158435"
-        }
-      ],
-      "blog7": 100,
-      "searchRise": 0.82,
-      "score": 16.7
     },
     {
       "keyword": "한화생명",
@@ -1082,8 +982,112 @@
         }
       ],
       "blog7": 100,
-      "searchRise": 0.78,
+      "searchRise": 0.71,
       "score": 16.7
+    },
+    {
+      "keyword": "스타트뷰",
+      "title": "뉴패러다임인베스트먼트, ‘스타트뷰’에 프리A 투자…“데이터 기반 숏...",
+      "description": "사업 영역도 통합 마케팅 대행과 제휴 판매, 크리에이터 협업 PB 커머스로 확장해 여성 패션 PB ‘루즐리’를 쿠팡, 지그재그, 에이블리 등 9개 유통채널에 입점시켰다. 박제현 뉴패러다임인베스트먼트 공동대표는...",
+      "field": "커머스",
+      "published": "2026-12-29",
+      "within7": true,
+      "outlets": [
+        "thetracker.co.kr",
+        "koit.co.kr",
+        "getnews.co.kr",
+        "hellot.net",
+        "view.asiae.co.kr",
+        "businesskorea.co.kr",
+        "public25.com"
+      ],
+      "signals": [
+        "9개",
+        "2건"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "thetracker.co.kr",
+          "date": "2026-12-29",
+          "url": "https://thetracker.co.kr/View.aspx?No=4378776"
+        },
+        {
+          "outlet": "koit.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.koit.co.kr/news/articleView.html?idxno=210694"
+        },
+        {
+          "outlet": "getnews.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892385"
+        },
+        {
+          "outlet": "hellot.net",
+          "date": "2026-12-29",
+          "url": "https://www.hellot.net/news/article.html?no=117449"
+        },
+        {
+          "outlet": "view.asiae.co.kr",
+          "date": "2026-12-29",
+          "url": "https://view.asiae.co.kr/article/2026122909171336910"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.64,
+      "score": 16.4
+    },
+    {
+      "keyword": "매운실비김치",
+      "title": "대상 종가, 美서 실비김치 출시...K푸드 매운맛 열풍 공략",
+      "description": "한국의 지역별 식문화와 현지 소비 트렌드를 반영한 프리미엄 김치, 마일드 물김치 등도 지속적으로 선보일 계획이다. 대상 정찬기 K마케팅기획2팀장은 \"미국에서 MZ세대를 중심으로 매운맛에 대한 관심이 높아지는...",
+      "field": "소비자",
+      "published": "2026-12-28",
+      "within7": true,
+      "outlets": [
+        "wolyo.co.kr",
+        "cnbizm.com",
+        "dailysmart.co.kr",
+        "seoultimes.news",
+        "news.tvchosun.com",
+        "m-i.kr",
+        "popcornnews.net",
+        "thefairnews.co.kr"
+      ],
+      "signals": [
+        "열풍"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "wolyo.co.kr",
+          "date": "2026-12-28",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322824"
+        },
+        {
+          "outlet": "cnbizm.com",
+          "date": "2026-12-28",
+          "url": "https://www.cnbizm.com/news/articleView.html?idxno=326162"
+        },
+        {
+          "outlet": "dailysmart.co.kr",
+          "date": "2026-12-28",
+          "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134652"
+        },
+        {
+          "outlet": "seoultimes.news",
+          "date": "2026-12-28",
+          "url": "https://www.seoultimes.news/news/article.html?no=2000104066"
+        },
+        {
+          "outlet": "news.tvchosun.com",
+          "date": "2026-12-28",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890111.html"
+        }
+      ],
+      "blog7": 100,
+      "searchRise": 0.75,
+      "score": 15.6
     },
     {
       "keyword": "뉴패러다임인베스트먼트",
@@ -1189,56 +1193,6 @@
       "score": 13.1
     },
     {
-      "keyword": "매운실비김치",
-      "title": "대상 종가, 美서 실비김치 출시...K푸드 매운맛 열풍 공략",
-      "description": "한국의 지역별 식문화와 현지 소비 트렌드를 반영한 프리미엄 김치, 마일드 물김치 등도 지속적으로 선보일 계획이다. 대상 정찬기 K마케팅기획2팀장은 \"미국에서 MZ세대를 중심으로 매운맛에 대한 관심이 높아지는...",
-      "field": "소비자",
-      "published": "2026-12-28",
-      "within7": true,
-      "outlets": [
-        "wolyo.co.kr",
-        "cnbizm.com",
-        "dailysmart.co.kr",
-        "seoultimes.news",
-        "news.tvchosun.com",
-        "m-i.kr",
-        "popcornnews.net",
-        "thefairnews.co.kr"
-      ],
-      "signals": [
-        "열풍"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "wolyo.co.kr",
-          "date": "2026-12-28",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322824"
-        },
-        {
-          "outlet": "cnbizm.com",
-          "date": "2026-12-28",
-          "url": "https://www.cnbizm.com/news/articleView.html?idxno=326162"
-        },
-        {
-          "outlet": "dailysmart.co.kr",
-          "date": "2026-12-28",
-          "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134652"
-        },
-        {
-          "outlet": "seoultimes.news",
-          "date": "2026-12-28",
-          "url": "https://www.seoultimes.news/news/article.html?no=2000104066"
-        },
-        {
-          "outlet": "news.tvchosun.com",
-          "date": "2026-12-28",
-          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890111.html"
-        }
-      ],
-      "score": 12.6
-    },
-    {
       "keyword": "언박싱데이",
       "title": "한진, '언박싱데이' 첫 이틀 운영...AI 웨비나로 해외 진출 전략 공유",
       "description": "첫 세션에서는 주민건 체인시프트 대표가 브랜드가 AI의 추천에 노출되기 위한 생성형 엔진 최적화(GEO) 전략을 설명했다. 주 대표는 올해 5월 기준 전체 웹 검색 트래픽에서 AI 검색 비중이 인간을 넘어섰다고 진단하고...",
@@ -1333,6 +1287,55 @@
           "outlet": "mt.co.kr",
           "date": "2026-12-29",
           "url": "https://www.mt.co.kr/policy/2026/12/29/2026122909483393524"
+        }
+      ],
+      "score": 12.5
+    },
+    {
+      "keyword": "무신사",
+      "title": "무신사, AI 활용 역량 갖춘 신입 개발자 채용…내년 1월 4일부터",
+      "description": "PE는 입점 브랜드와 고객 데이터를 분석해 서비스 개선 과제를 발굴하고, 특정 개발 영역에 국한되지 않고... 지난 6월 'AI 트렌드 큐레이션'을 선보인 데 이어 10월에는 자체 개발 AI 모델을 기반으로 한 이미지 검색...",
+      "field": "AI 검색",
+      "published": "2026-12-29",
+      "within7": true,
+      "outlets": [
+        "kdfnews.com",
+        "finomy.com",
+        "fnnews.com",
+        "ziksir.com",
+        "apparelnews.co.kr"
+      ],
+      "signals": [
+        "183만 명",
+        "63%",
+        "69%"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "kdfnews.com",
+          "date": "2026-12-29",
+          "url": "http://www.kdfnews.com/news/articleView.html?idxno=192846"
+        },
+        {
+          "outlet": "finomy.com",
+          "date": "2026-12-28",
+          "url": "http://www.finomy.com/news/articleView.html?idxno=271140"
+        },
+        {
+          "outlet": "fnnews.com",
+          "date": "2026-12-28",
+          "url": "https://www.fnnews.com/news/202612280950388397"
+        },
+        {
+          "outlet": "ziksir.com",
+          "date": "2026-12-24",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=158435"
+        },
+        {
+          "outlet": "apparelnews.co.kr",
+          "date": "2026-12-24",
+          "url": "http://www.apparelnews.co.kr/news/news_view/?idx=229869"
         }
       ],
       "score": 12.5
@@ -1511,6 +1514,99 @@
       "score": 11.6
     },
     {
+      "keyword": "구글",
+      "title": "구글·오오티비, ‘제미나이 캠퍼스’ 팝업 수익금 1억 원 기부…대학생...",
+      "description": "구글이 인공지능(AI) 서비스 제미나이와 유튜브 웹예능 ‘전과자’의 협업으로 마련한 팝업스토어 수익금을... ‘도심 속 가상 캠퍼스’를 콘셉트로 대학 생활과 AI 기술을 결합한 체험 프로그램을 구성해 방문객들이...",
+      "field": "소비자",
+      "published": "2026-12-29",
+      "within7": true,
+      "outlets": [
+        "venturesquare.net",
+        "thebigdata.co.kr",
+        "metroseoul.co.kr",
+        "edaily.co.kr"
+      ],
+      "signals": [
+        "1억 원",
+        "1억원",
+        "50명"
+      ],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "venturesquare.net",
+          "date": "2026-12-29",
+          "url": "https://www.venturesquare.net/1140848/"
+        },
+        {
+          "outlet": "thebigdata.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612291729094398d0a8833aad_23"
+        },
+        {
+          "outlet": "metroseoul.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.metroseoul.co.kr/article/20261229500692"
+        },
+        {
+          "outlet": "edaily.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03821206645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        }
+      ],
+      "score": 11.3
+    },
+    {
+      "keyword": "하츠",
+      "title": "카카오, AI 비서 '하츠' 시범 서비스 개시...카톡 답장·송금까지 말 한...",
+      "description": "하츠는 카카오가 새롭게 선보인 AI 브랜드다. 카카오는 올해 10월 연례 개발자 컨퍼런스 '이프 카카오 26'에서... 음성이나 문자로 읽지 않은 메시지 요약과 메시지 작성·전송, 대화방 검색, 일정 관리 등도 맡길 수 있다....",
+      "field": "AI 검색",
+      "published": "2026-12-29",
+      "within7": true,
+      "outlets": [
+        "livebiz.today",
+        "inews24.com",
+        "kizmom.com",
+        "yna.co.kr",
+        "newsis.com",
+        "m-i.kr",
+        "pinpointnews.co.kr",
+        "news.kbs.co.kr",
+        "view.asiae.co.kr",
+        "epnc.co.kr"
+      ],
+      "signals": [],
+      "exclude": [],
+      "links": [
+        {
+          "outlet": "livebiz.today",
+          "date": "2026-12-29",
+          "url": "https://www.livebiz.today/news/articleView.html?idxno=208192"
+        },
+        {
+          "outlet": "inews24.com",
+          "date": "2026-12-29",
+          "url": "http://www.inews24.com/view/9993194"
+        },
+        {
+          "outlet": "kizmom.com",
+          "date": "2026-12-29",
+          "url": "https://www.kizmom.com/news/articleView.html?idxno=114977"
+        },
+        {
+          "outlet": "yna.co.kr",
+          "date": "2026-12-29",
+          "url": "https://www.yna.co.kr/view/AKR20261229089551017?input=1195m"
+        },
+        {
+          "outlet": "newsis.com",
+          "date": "2026-12-29",
+          "url": "https://www.newsis.com/view/NISX20261229_0003927595"
+        }
+      ],
+      "score": 11
+    },
+    {
       "keyword": "AIMs 2.0",
       "title": "KB국민카드, 'AIMs 2.0' 고객군 추천부터 캠페인 기획까지 지원",
       "description": "기존 1.0은 마케터가 대상 고객을 정하면 머신러닝 예측 정보를 활용해 고객 별 선호에 따라 마케팅 콘텐츠와 혜택을 자동으로 개인화했다. 이번 2.0에서는 한 단계 더 나아가 생성형 AI가 '어떤 고객에게 마케팅하면...",
@@ -1626,20 +1722,19 @@
     },
     {
       "keyword": "서울콘",
-      "title": "CJ온스타일 글로벌몰 방문한 하지원...'서울콘'서 K뷰티 알렸다",
-      "description": "넓은 해외 시장에 브랜드 색깔을 전달하고 싶다\"고 소감을 밝혔다. 한편 CJ온스타일은 서울콘 기간 글로벌몰 부스를 통해 K-라이프스타일 라인업을 선보이고, 해외 크리에이터와의 공동 커머스 모델 발굴에 주력했다.",
+      "title": "CJ온스타일, 글로벌 크리에이터 페스티벌 '서울콘' 참가",
+      "description": "이번 참가는 지난 10월 문을 연 글로벌몰을 알리고 커머스 파트너가 될 크리에이터를 발굴하기 위한 것이다. 방문객은 부스에서 QR코드로 회원가입과 크리에이터 등록을 한 번에 할 수 있다. 등록한...",
       "field": "커머스",
       "published": "2026-12-29",
       "within7": true,
       "outlets": [
+        "biztribune.co.kr",
         "handmk.com",
-        "100ssd.co.kr",
         "businesspost.co.kr",
         "updownnews.co.kr",
         "cnbnews.com",
         "wsobi.com",
         "kpenews.com",
-        "newsdream.kr",
         "asiaa.co.kr",
         "newsclaim.co.kr",
         "ftoday.co.kr",
@@ -1652,14 +1747,14 @@
       "exclude": [],
       "links": [
         {
+          "outlet": "biztribune.co.kr",
+          "date": "2026-12-29",
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365282"
+        },
+        {
           "outlet": "handmk.com",
           "date": "2026-12-29",
           "url": "https://www.handmk.com/news/articleView.html?idxno=46426"
-        },
-        {
-          "outlet": "100ssd.co.kr",
-          "date": "2026-12-29",
-          "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215747"
         },
         {
           "outlet": "businesspost.co.kr",
@@ -1832,54 +1927,6 @@
       "score": 10.3
     },
     {
-      "keyword": "CU",
-      "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
-      "description": "CU는 향후 AI 에이전트 '피클'(Pickle)과도 연동하는 등 서비스 제공 플랫폼을 확대하고 소비 상황에 따른... 박준용 BGF리테일 디지털혁신본부장은 \"앞으로도 CU는 다양한 AI 기술을 접목해 고객의 일상 속 쇼핑 편의를...",
-      "field": "AI 검색",
-      "published": "2026-12-27",
-      "within7": true,
-      "outlets": [
-        "yna.co.kr",
-        "byline.network",
-        "thefirstmedia.net",
-        "e-science.co.kr",
-        "ziksir.com",
-        "socialvalue.kr"
-      ],
-      "signals": [
-        "돌파"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "yna.co.kr",
-          "date": "2026-12-27",
-          "url": "https://www.yna.co.kr/view/AKR20261227012000030?input=1195m"
-        },
-        {
-          "outlet": "byline.network",
-          "date": "2026-12-22",
-          "url": "https://byline.network/?p=9004111222632991"
-        },
-        {
-          "outlet": "thefirstmedia.net",
-          "date": "2026-12-22",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217073"
-        },
-        {
-          "outlet": "e-science.co.kr",
-          "date": "2026-12-22",
-          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142807"
-        },
-        {
-          "outlet": "ziksir.com",
-          "date": "2026-12-22",
-          "url": "https://www.ziksir.com/news/articleView.html?idxno=157940"
-        }
-      ],
-      "score": 10.2
-    },
-    {
       "keyword": "오프라인 2.0 전략",
       "title": "무신사, 1월 무신사 스토어 강남·명동 철수…\"오프라인 2.0 전략\"",
       "description": "앞으로 무신사 스토어는 입점 브랜드가 처음 오프라인에서 고객을 만나는 무대이자 IP 팝업이 열리고 단독... 홍대와 성수 매장은 누적 방문객 183만 명을 기록했고, 외국인 거래액 비중은 각각 63%, 69%에 달했다. 9월 홍대...",
@@ -1988,43 +2035,6 @@
           "outlet": "newsis.com",
           "date": "2026-12-29",
           "url": "https://www.newsis.com/view/NISX20261229_0003927614"
-        }
-      ],
-      "score": 10.1
-    },
-    {
-      "keyword": "AI",
-      "title": "검색창 대신 'AI'에 묻는다…이커머스 유입 경로 재편",
-      "description": "세일즈포스가 최근 발표한 올해 사이버위크(11월 24~30일) 쇼핑 동향에 따르면 소비자 5명 중 1명은 AI를 활용해 쇼핑을 시작했다. 개인용 AI 에이전트로 선물을 찾거나 가격을 비교한 소비자 비중은 31%에 달했다. AI를...",
-      "field": "AI 검색",
-      "published": "2026-12-29",
-      "within7": true,
-      "outlets": [
-        "etnews.com",
-        "itdaily.kr",
-        "wikileaks-kr.org"
-      ],
-      "signals": [
-        "5명",
-        "1명",
-        "31%"
-      ],
-      "exclude": [],
-      "links": [
-        {
-          "outlet": "etnews.com",
-          "date": "2026-12-29",
-          "url": "https://www.etnews.com/20261229000299"
-        },
-        {
-          "outlet": "itdaily.kr",
-          "date": "2026-12-29",
-          "url": "https://www.itdaily.kr/news/articleView.html?idxno=243927"
-        },
-        {
-          "outlet": "wikileaks-kr.org",
-          "date": "2026-12-23",
-          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196837"
         }
       ],
       "score": 10.1
