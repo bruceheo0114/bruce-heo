@@ -525,6 +525,11 @@
           "what": "릴스 166(12/29) cinematic V2 — ElevenLabs 2테이크, 로컬 합성",
           "higgsfield": 0,
           "elevenlabs": 331
+        },
+        {
+          "date": "2026-12-29",
+          "what": "12/30 검색량 리포트 — 표지는 아카이브 프레임(Higgsfield 미호출 주간)",
+          "higgsfield": 0
         }
       ]
     }
