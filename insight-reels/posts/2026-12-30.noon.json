@@ -4,7 +4,7 @@
   "type": "carousel",
   "series": "search_report",
   "title": "크리스마스 예약, 3년 새 2배",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "크리스마스 당일 식당 예약이 3년 새 두 배가 됐어요. 이번 주 검색창은 날씨와 날짜가 움직였어요 👉\n\n1️⃣ 롱패딩 1.4배 — 영하권 추위에 무신사 아우터 판매량이 사흘간 전년보다 약 20% 늘었어요(회사 발표)\n2️⃣ 캐치테이블 1.3배 — 크리스마스 당일 예약이 2023년 같은 시점의 약 2배였어요(회사 발표)\n3️⃣ 블루 아카이브 1.1배 — 5년째 서비스 중인 넥슨 게임이 헌혈 캠페인을 2년째 이어 갔어요\n4️⃣ 판콜 1.1배 — 소지섭과 새 광고를 내고 '연 8500만 병'(회사 발표)을 카피로 썼어요\n5️⃣ CU 'BOUNCE' 1.0배 — 6가지 전략 앞 글자로 2027년 키워드를 만들었어요\n\n📌 이번 주 검색을 움직인 건 날씨·날짜·숫자예요. 사람들은 '지금' 필요한 이유가 있을 때 찾아봤어요.\n\n💬 새해 첫 달, 우리 브랜드가 고객에게 줄 '지금 찾을 이유'는 1~5번 중 어느 쪽에 가까운가요? 번호 하나만 남겨 주세요.\n\n검색량은 네이버 데이터랩 최근 7일 ÷ 그 전 기간(12/14~12/28) 기준이고, 사실은 각 기사(12/21~12/25)에서 가져왔어요.\n새해 첫 기획 회의 전에 다시 볼 수 있게 저장해 두세요.\n\n#브루스매거진 #캐치테이블 #롱패딩 #시즌마케팅 #검색트렌드",
   "sources": [
     "https://biz.heraldcorp.com/article/10976369",
@@ -38,5 +38,7 @@
     "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-30-noon/cards/09.jpg",
     "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2026-12-30-noon/cards/10.jpg"
   ],
-  "qa_url": "https://bruceheo.com/insight-reels/media/2026-12-30-noon/preview.html"
+  "qa_url": "https://bruceheo.com/insight-reels/media/2026-12-30-noon/preview.html",
+  "claimed_by": "52671403730",
+  "claimed_at": "2026-12-30T03:30:54.697115Z"
 }
