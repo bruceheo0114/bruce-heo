@@ -65,7 +65,7 @@
     {
       "date": "2026-12-30",
       "brunch_no": 160,
-      "status": "scheduled",
+      "status": "posted",
       "template": "cinematic-code-pilot-v2",
       "new_images": 0,
       "reused_images": 10,
@@ -75,6 +75,20 @@
         "elevenlabs": 286
       },
       "qa": "passed — 40.2s h264 1080x1920 30fps aac, 컷 10, 자막 19, 표지 확인"
+    },
+    {
+      "date": "2026-12-31",
+      "brunch_no": 167,
+      "status": "scheduled",
+      "template": "cinematic-code-pilot-v2",
+      "new_images": 0,
+      "reused_images": 9,
+      "moving_cuts": 0,
+      "credits": {
+        "higgsfield": 0,
+        "elevenlabs": 290
+      },
+      "qa": "passed — 41.9s h264 1080x1920 30fps aac, 컷 9, 자막 19, 표지 확인"
     }
   ],
   "used_frames": [
@@ -126,7 +140,16 @@
     "11-19@6.25",
     "11-13@3.43",
     "12-12@3.66",
-    "11-24@14.85(noon 표지)"
+    "11-24@14.85(noon 표지)",
+    "11-14@10.8",
+    "12-01@9.95",
+    "12-04@6.67",
+    "12-13@8.2",
+    "10-23@0.3",
+    "10-06@7.43",
+    "12-12@13.91",
+    "11-04@21.85",
+    "11-17@27.8"
   ],
   "frame_catalog_note": "posts/<D>.spec.json 의 image/clip 시작+0.35초 ~ 첫 라벨 at 전이 라벨 없는 구간(2026-12-24 확인). 아카이브 클립은 라벨이 0.5초 안에 떠서 움직이는 컷으로 쓰기 어렵다."
 }
