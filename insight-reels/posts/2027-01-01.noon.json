@@ -4,8 +4,8 @@
   "type": "carousel",
   "series": "reference",
   "series_theme": "광고 문법 대신 다른 장르(결혼식 영상·영화·자연 다큐·셀프 출연)를 빌려 조회수로 증명한 브랜드 영상",
-  "title": "광고처럼 안 보여서\n1억 번 재생됐다",
-  "status": "scheduled",
+  "title": "광고 같지 않은 영상,\n1억 번 재생됐다",
+  "status": "render",
   "caption": "굴착기 두 대가 결혼식을 올렸더니 한 달 만에 1억 번 재생됐어요 👉\n\n최근 한 달, 조회수가 기사로 확인된 브랜드 영상 4편을 묶었어요. 넷 다 '광고처럼' 만들지 않았다는 게 공통점이에요.\n\n1️⃣ HD건설기계 · 합병을 굴착기 결혼식 식전 영상으로, 한 달 만에 인스타 1억 회(회사 발표)\n2️⃣ 파르나스호텔앤리조트 · 영화감독이 연출한 첫 브랜드 필름, 본편 공개 닷새 만에 합산 1,000만 회\n3️⃣ 롯데건설 · 가족의 하루를 자연 다큐로 푼 '가족의 왕국' 4부작, 누적 652만 회\n4️⃣ 일룸 · 내 사진 한 장으로 변우석과 함께 나오는 광고, 공개 1시간 만에 영상 100여 편\n\n📌 조회수를 만든 건 광고 문법이 아니라 빌려 온 장르였어요. 결혼식, 영화, 다큐, 셀프 출연.\n\n💬 내 브랜드 영상에 하나만 빌린다면 몇 번 장르예요? 번호로 답해 주세요.\n\n출처: 문화일보(12/24) · 매일경제(12/18) · 헤럴드경제(12/22) · 인사이트(12/22)\n새해 첫 영상 회의에서 \"그냥 광고 하나 찍자\"는 말이 나오기 전에, 이 네 장을 기획 동료와 나눠 보세요.\n\n#브루스매거진 #브랜드필름 #영상기획 #조회수 #광고레퍼런스",
   "sources": [
     "https://www.munhwa.com/article/11641100",
@@ -13,28 +13,5 @@
     "https://biz.heraldcorp.com/article/10977236",
     "https://www.insight.co.kr/news/587129"
   ],
-  "cover_source": "채널 기존 릴스 media/2026-10-21.mp4 @0.3s 프레임(야간 극장 스크린 속 차) — 12/25~31 파일럿 규칙으로 Higgsfield 미사용",
-  "images": [
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/01.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/02.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/03.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/04.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/05.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/06.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/07.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/08.jpg",
-    "https://bruceheo.com/insight-reels/media/2027-01-01-noon/cards/09.jpg"
-  ],
-  "images_backup": [
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/01.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/02.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/03.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/04.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/05.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/06.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/07.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/08.jpg",
-    "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-01-noon/cards/09.jpg"
-  ],
-  "qa_url": "https://bruceheo.com/insight-reels/media/2027-01-01-noon/preview.html"
+  "cover_source": "채널 기존 릴스 media/2026-10-21.mp4 @0.3s 프레임(야간 극장 스크린 속 차) — 12/25~31 파일럿 규칙으로 Higgsfield 미사용"
 }
