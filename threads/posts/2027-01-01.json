@@ -28,5 +28,15 @@
     "reason": "금요일 질문형. 더하기/곱하기 중 어느 쪽인지 궁금하게 함. 정답(곱하기)은 첫 댓글에서 답함"
   },
   "reply_text": "책 정리는 홈페이지에 더 써 뒀어 👉 https://bruceheo.com/writing/",
-  "status": "scheduled"
+  "status": "posted",
+  "media_id": "17963994426017698",
+  "permalink": "https://www.threads.com/@heo.boram/post/Dho16I8G7sz",
+  "reply_ids": [
+    "18357903556271504",
+    "18667621144033427",
+    "18147569755620180",
+    "18083831741421561",
+    "17922780732259806"
+  ],
+  "posted_at": "2027-01-01T03:34:55.934828Z"
 }
