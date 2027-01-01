@@ -1,786 +1,672 @@
 {
-  "date": "2026-12-31",
-  "collectedAt": "2026-12-31T01:24:28.372219+00:00",
+  "date": "2027-01-01",
+  "collectedAt": "2027-01-01T01:40:58.602379+00:00",
   "status": "edition",
   "source": "매일경제 오늘의 매경 공식 지면목차",
   "sections": [
     {
       "section": "A",
-      "url": "https://www.mk.co.kr/today-paper?date=20261231&section=A",
-      "count": 110,
+      "url": "https://www.mk.co.kr/today-paper?date=20270101&section=A",
+      "count": 99,
       "noEdition": false
     },
     {
       "section": "B",
-      "url": "https://www.mk.co.kr/today-paper?date=20261231&section=B",
-      "count": 11,
-      "noEdition": false
+      "url": "https://www.mk.co.kr/today-paper?date=20270101&section=B",
+      "count": 0,
+      "noEdition": true
     }
   ],
   "articles": [
     {
       "section": "A",
       "page": "1",
-      "url": "https://www.mk.co.kr/news/society/12246326",
-      "title": "[포토] 굽이굽이 격변의 한 해 넘어, 희망의 새해로",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784933"
+      "url": "https://www.mk.co.kr/news/business/12247232",
+      "title": "[초기술강국 α 알파코리아] 반도체 신화 넘어 …'초기술' 향한 담대한 여정",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785470"
     },
     {
       "section": "A",
       "page": "1",
-      "url": "https://www.mk.co.kr/news/economy/12246329",
-      "title": "[2027 신년기획] 차이나 기술 쇼크…5년뒤 반도체도 추월",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784936"
+      "url": "https://www.mk.co.kr/news/politics/12247528",
+      "title": "李 \"K자형 성장 극복…민생 역전의 시간\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785638"
     },
     {
       "section": "A",
       "page": "1",
-      "url": "https://www.mk.co.kr/news/economy/12246325",
-      "title": "네이버·두나무 끝내 합병 무산",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784932"
+      "url": "https://www.mk.co.kr/news/business/12247230",
+      "title": "휘발유 최고가격제 10개월만에 푼다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785503"
     },
     {
       "section": "A",
-      "page": "1",
-      "url": "https://www.mk.co.kr/news/world/12246327",
-      "title": "'화염과 분노' 다시 꺼낸 트럼프 … \"자유 쿠바 만들것\""
+      "page": "2",
+      "url": "https://www.mk.co.kr/news/business/12247214",
+      "title": "[초기술강국 α 알파코리아] 데이터센터 지키는 괴물 엔진 … 선박 넘어 AI 심장까지 뛰게한다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785458"
     },
     {
       "section": "A",
-      "page": "1",
-      "url": "https://www.mk.co.kr/news/world/12246323",
-      "title": "金 \"트럼프에 좋은 감정 … 韓은 무조건 배척\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784931"
-    },
-    {
-      "section": "A",
-      "page": "1",
-      "url": "https://www.mk.co.kr/news/society/12246328",
-      "title": "신임 검찰총장 후보에 이정현 직무대행 지명"
-    },
-    {
-      "section": "B",
-      "page": "7",
-      "url": "https://www.mk.co.kr/news/it/12246223",
-      "title": "제미나이 코드 빼낸 해커…'AI 두뇌'까지 탈취땐 재앙",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784851"
-    },
-    {
-      "section": "B",
-      "page": "7",
-      "url": "https://www.mk.co.kr/news/world/12246222",
-      "title": "\"모든 AI에 비상정지 버튼 달아라\"… 美민주, 빅테크 수장 5인 소집"
+      "page": "2",
+      "url": "https://www.mk.co.kr/news/business/12247213",
+      "title": "[초기술강국 α 알파코리아] AI가 세포 관리, 로봇이 시료 운송 … 삼성바이오, 생산능력 28배 끌어올려",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785457"
     },
     {
       "section": "A",
       "page": "3",
-      "url": "https://www.mk.co.kr/news/it/12246309",
-      "title": "디지털 금융 미래전략 좌초 … 韓 핀테크 산업 '외딴섬' 될 우려",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784918"
+      "url": "https://www.mk.co.kr/news/society/12247217",
+      "title": "현장 데이터 풍부한 제조강국 …\"韓 피지컬AI, 세계1등 가능\""
     },
     {
       "section": "A",
       "page": "3",
-      "url": "https://www.mk.co.kr/news/stock/12246308",
-      "title": "\"1위 플랫폼 합치면 진입장벽 높아져\" … 공정위, 총 8개 시장서 경쟁제한 판단"
+      "url": "https://www.mk.co.kr/news/business/12247216",
+      "title": "[초기술강국 α 알파코리아] 반도체 꺾이면 단숨에 위기…새로운 '알파' 찾아야",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785459"
     },
     {
-      "section": "B",
-      "page": "7",
-      "url": "https://www.mk.co.kr/news/economy/12246346",
-      "title": "[2027 신년기획] 정부지원 업고 물량 공세 … 中 기술 쓰나미에 韓 제조업 '벼랑끝'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784951"
+      "section": "A",
+      "page": "27",
+      "url": "https://www.mk.co.kr/news/realestate/12247198",
+      "title": "수도권 매수 열기 식었다 … '경기 핵심지' 분당·광명·하남도 꺾여",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785448"
     },
     {
       "section": "A",
       "page": "4",
-      "url": "https://www.mk.co.kr/news/economy/12246345",
-      "title": "[2027 신년기획] 美日 앞다퉈 첨단산업 지원 … 韓 최우선 과제는 '세액공제'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784950"
-    },
-    {
-      "section": "A",
-      "page": "4",
-      "url": "https://www.mk.co.kr/news/business/12246344",
-      "title": "[2027 신년기획] R&D 투자 늘려도 모자랄 판에 기업 65% \"예산 줄이거나 유지\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784949"
+      "url": "https://www.mk.co.kr/news/economy/12247199",
+      "title": "'전세의 월세화' 가속 … 서울 오피스텔 가격은 나홀로 상승",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785449"
     },
     {
       "section": "A",
       "page": "5",
-      "url": "https://www.mk.co.kr/news/world/12246333",
-      "title": "중남미 우파 소집한 트럼프 … 쿠바에 \"인내심 한계있다\" 압박"
+      "url": "https://www.mk.co.kr/news/economy/12247195",
+      "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785502"
     },
     {
       "section": "A",
       "page": "5",
-      "url": "https://www.mk.co.kr/news/world/12246331",
-      "title": "중·러 이어 유럽까지 …\"미국, 국제법 위반 중단해야\""
-    },
-    {
-      "section": "A",
-      "page": "5",
-      "url": "https://www.mk.co.kr/news/world/12246332",
-      "title": "\"쿠바 정권이 협상 끌면 트럼프 재공습 나설 것\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784938"
+      "url": "https://www.mk.co.kr/news/world/12247194",
+      "title": "\"中, 서해에 두번째 핵잠기지 건설 중 … 美본토 타격 가능범위 늘어나\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785446"
     },
     {
       "section": "A",
       "page": "6",
-      "url": "https://www.mk.co.kr/news/world/12246229",
-      "title": "'버티기' 돌입한 쿠바 지도부 … 밖으론 항전, 안으론 주민 단속",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784856"
+      "url": "https://www.mk.co.kr/news/politics/12247527",
+      "title": "李 \"생각 다른 국민 목소리에 귀 기울일것\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785637"
     },
     {
       "section": "A",
       "page": "6",
-      "url": "https://www.mk.co.kr/news/business/12246232",
-      "title": "일본車, 인도서 올 260만대 판매…中 제치고 3대시장 부상",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784859"
+      "url": "https://www.mk.co.kr/news/politics/12247497",
+      "title": "폐기 5시간 앞두고 극적 합의 … 일몰법 5건 본회의 통과",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785608"
     },
     {
       "section": "A",
       "page": "6",
-      "url": "https://www.mk.co.kr/news/world/12246230",
-      "title": "中의 대미 보복 '히든카드'…의약품 원료·변압기 거론",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784857"
+      "url": "https://www.mk.co.kr/news/politics/12247209",
+      "title": "교복집회 불법 사찰 의혹…野 \"윗선 밝혀라\" 총공세",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785455"
     },
     {
       "section": "A",
       "page": "6",
-      "url": "https://www.mk.co.kr/news/world/12246231",
-      "title": "北 IT공작원, AI로 신분 속여 日기업 취업",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784858"
+      "url": "https://www.mk.co.kr/news/politics/12247208",
+      "title": "친청계에 경고장 날린 김민석…\"윤리심판원 비난에 용납 못해\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785454"
+    },
+    {
+      "section": "A",
+      "page": "6",
+      "url": "https://www.mk.co.kr/news/politics/12247207",
+      "title": "합참 작전본부장에 첫 해군출신 곽광섭 중장 발탁",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785453"
     },
     {
       "section": "A",
       "page": "8",
-      "url": "https://www.mk.co.kr/news/politics/12246246",
-      "title": "金, ICBM 과시하며 트럼프에 대화 손짓",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784870"
+      "url": "https://www.mk.co.kr/news/world/12247111",
+      "title": "트럼프의 확전 본능 … 수일 내 이란에 대규모 공격 '저울질'",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785389"
     },
     {
       "section": "A",
       "page": "8",
-      "url": "https://www.mk.co.kr/news/politics/12246248",
-      "title": "#행동하는 양심 … 해시태그 단 李, 연일 지지층에 '헬프콜'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784872"
+      "url": "https://www.mk.co.kr/news/world/12247110",
+      "title": "쿠바 공습, 다음 수가 없다 … 출구 못 찾는 트럼프",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785388"
     },
     {
       "section": "A",
       "page": "8",
-      "url": "https://www.mk.co.kr/news/politics/12246247",
-      "title": "\"曺 탄핵 이견은 당론 위배… 지금부터 적정한 조치할것\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784871"
+      "url": "https://www.mk.co.kr/news/world/12247360",
+      "title": "美, 정제구리도 15% 관세 … 구리값 18% 폭등",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785543"
     },
     {
       "section": "A",
       "page": "8",
-      "url": "https://www.mk.co.kr/news/politics/12246250",
-      "title": "국힘 만난 시국선언 대학생들 \"巨與, 전체주의 길 위에 있어\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784874"
-    },
-    {
-      "section": "A",
-      "page": "8",
-      "url": "https://www.mk.co.kr/news/politics/12246249",
-      "title": "일몰법 해 넘길 판인데 … 여야 '극한대치'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784873"
+      "url": "https://www.mk.co.kr/news/world/12247490",
+      "title": "‘AI 인프라' 강조한 시진핑 신년사",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785604"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246342",
-      "title": "AI비서가 같은 민원전화 3번 걸면 끊는다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784948"
+      "url": "https://www.mk.co.kr/news/economy/12247183",
+      "title": "\"은행 중심 벗어나 SHIFT로 판 바꾼다\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785437"
+    },
+    {
+      "section": "A",
+      "page": "27",
+      "url": "https://www.mk.co.kr/news/economy/12247187",
+      "title": "50대 이상 부부 \"한달 생활비, 310만원이 적당\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785440"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246340",
-      "title": "코로나급 내수 절벽 … 소매판매 6년4개월 만에 최저",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784946"
+      "url": "https://www.mk.co.kr/news/economy/12247184",
+      "title": "작년 물가상승률 2.7% … 3년 만에 최대폭 상승",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785443"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246341",
-      "title": "中서 번 돈 해외이동 쉬워져 韓기업 자금운용 숨통 기대",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784947"
+      "url": "https://www.mk.co.kr/news/society/12247188",
+      "title": "골프장 캐디피, 현금 말고 카드로도 낸다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785441"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246338",
-      "title": "'3대 메가프로젝트' 힘싣는 산은 … 전용대출 신설",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784944"
+      "url": "https://www.mk.co.kr/news/realestate/12247189",
+      "title": "LH \"6조 이익\"이라더니 , 감사원 \"4조 손실\""
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246339",
-      "title": "계약직만 늘리는 기업들 … 청년들 한숨",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784945"
+      "url": "https://www.mk.co.kr/news/economy/12247190",
+      "title": "[포토] 산은·기은, 서금원에 상록수 수익금 기부",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785436"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246337",
-      "title": "[포토] 현대해상·변협, 변호사 선택권 확대 협약",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784943"
+      "url": "https://www.mk.co.kr/news/economy/12247186",
+      "title": "김정남 신한은행장 취임 \"AI 네이티브 뱅크 전환\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785439"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246334",
-      "title": "네카오·구글 등 포털업체 '정보유출 면책' 약관 없애",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784925"
+      "url": "https://www.mk.co.kr/news/economy/12247185",
+      "title": "산업기술인력 채용 … 5년 만에 감소 전환",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785438"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246335",
+      "url": "https://www.mk.co.kr/news/economy/12247191",
       "title": "[표] 외국환율고시표",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784941"
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785444"
     },
     {
       "section": "A",
       "page": "10",
-      "url": "https://www.mk.co.kr/news/economy/12246336",
+      "url": "https://www.mk.co.kr/news/economy/12247192",
       "title": "[표] 당좌거래정지",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784942"
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785445"
     },
     {
       "section": "A",
-      "page": "11",
-      "url": "https://www.mk.co.kr/news/business/12246316",
-      "title": "트럼프 규제에 … 변압기 '특수' vs 배터리소재 '비상'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784926"
+      "page": "27",
+      "url": "https://www.mk.co.kr/news/economy/12247065",
+      "title": "이자·배당 전액 비과세 ISA 출시 … 혼인신고땐 100만원 축하금",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785364"
     },
     {
       "section": "A",
-      "page": "11",
-      "url": "https://www.mk.co.kr/news/business/12246319",
-      "title": "\"메모리 가격 너무 올라 안 산다\"…업계 '저사양' 선호에 낸드 역풍",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784928"
+      "page": "13",
+      "url": "https://www.mk.co.kr/news/business/12247153",
+      "title": "'빛반도체' 사활 건 대만·中…한국은 걸음마",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785412"
     },
     {
       "section": "A",
-      "page": "11",
-      "url": "https://www.mk.co.kr/news/business/12246317",
-      "title": "美스텔란티스와 합작 배터리공장… 삼성SDI, 나머지 지분 전량 인수",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784940"
+      "page": "13",
+      "url": "https://www.mk.co.kr/news/business/12247155",
+      "title": "\"완전자동 자주포\" … 한화에어로 'K9A2' 개발 마쳤다"
     },
     {
       "section": "A",
-      "page": "11",
-      "url": "https://www.mk.co.kr/news/business/12246320",
-      "title": "中서 고전하는 EV5…택시 시장서 돌파구",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784929"
+      "page": "13",
+      "url": "https://www.mk.co.kr/news/business/12247154",
+      "title": "\"AI 네이티브로 거듭나 시장의 판 재설계하자\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785413"
     },
     {
       "section": "A",
-      "page": "11",
-      "url": "https://www.mk.co.kr/news/economy/12246318",
-      "title": "결국 해넘긴 석화 구조조정 … 정부 \"내년 1분기 종합지원 발표\""
+      "page": "13",
+      "url": "https://www.mk.co.kr/news/business/12247156",
+      "title": "'말이 통하는 자동차' AI 전장기술 선보이는 LG",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785415"
     },
     {
       "section": "A",
-      "page": "11",
-      "url": "https://www.mk.co.kr/news/business/12246321",
-      "title": "\"AI·로봇 도입 공동 대응\"…HD현대重 첫 노사 합의",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784930"
+      "page": "13",
+      "url": "https://www.mk.co.kr/news/business/12247159",
+      "title": "트럼프 신년회에 가는 정용진",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785418"
     },
     {
       "section": "A",
-      "page": "12",
-      "url": "https://www.mk.co.kr/news/it/12246202",
-      "title": "암호전환 서두르는 韓…써먹을 특허가 없다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784836"
+      "page": "13",
+      "url": "https://www.mk.co.kr/news/business/12247158",
+      "title": "\"AI 사령관 돼라\" 조현준의 특명",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785417"
     },
     {
       "section": "A",
-      "page": "12",
-      "url": "https://www.mk.co.kr/news/it/12246199",
-      "title": "\"향후 1~2년 해킹 더 빈번 … 피해범위 최소화에 집중을\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784834"
-    },
-    {
-      "section": "A",
-      "page": "12",
-      "url": "https://www.mk.co.kr/news/world/12246201",
-      "title": "내년 AI GPU 3.3만장 공급 … 활용 못하면 회수후 재배분",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784835"
-    },
-    {
-      "section": "A",
-      "page": "12",
-      "url": "https://www.mk.co.kr/news/business/12246200",
-      "title": "네이버, 새벽배송 역량 강화한다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784839"
+      "page": "13",
+      "url": "https://www.mk.co.kr/news/business/12247157",
+      "title": "조현범號 '한국앤컴퍼니' … 회장실 신설·법무실 확대",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785416"
     },
     {
       "section": "A",
       "page": "14",
-      "url": "https://www.mk.co.kr/news/business/12246214",
-      "title": "스타트업 투자유치 양극화…폐업 4년새 2배",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784846"
+      "url": "https://www.mk.co.kr/news/it/12247071",
+      "title": "AI가 일하고 소비하고 해킹하는 시대 … 통제권, 최대 화두로",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785368"
     },
     {
       "section": "A",
       "page": "14",
-      "url": "https://www.mk.co.kr/news/business/12246215",
-      "title": "청년·기업, 프로젝트 협업으로 '윈윈'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784847"
+      "url": "https://www.mk.co.kr/news/world/12247069",
+      "title": "北, 작년 10조원어치 코인 탈취",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785366"
     },
     {
       "section": "A",
       "page": "14",
-      "url": "https://www.mk.co.kr/news/it/12246213",
-      "title": "2030여성 '조기정신증' 위험…10명중 1명 전문의 진단필요",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784845"
+      "url": "https://www.mk.co.kr/news/it/12247070",
+      "title": "\"인간 손 벗어난 AI 대형사고 우려\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785367"
     },
     {
       "section": "A",
-      "page": "14",
-      "url": "https://www.mk.co.kr/news/it/12246216",
-      "title": "2035년까지 스스로 연구하는 'AI 과학자' 만든다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784848"
+      "page": "15",
+      "url": "https://www.mk.co.kr/news/business/12247148",
+      "title": "막 오른 '중통령' 선거 …\"협동조합 혁신\" \"정부와 상시 협상\""
     },
     {
       "section": "A",
-      "page": "16",
-      "url": "https://www.mk.co.kr/news/stock/12246298",
-      "title": "한여름밤 꿈처럼 멀어진 9천피 … 외국인, 232조원 던지고 대탈출",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784910"
+      "page": "15",
+      "url": "https://www.mk.co.kr/news/it/12247147",
+      "title": "月 2500만원 혈액암 치료제, 새해 건보 적용",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785408"
     },
     {
       "section": "A",
-      "page": "16",
-      "url": "https://www.mk.co.kr/news/stock/12246301",
-      "title": "\"그런 이익 낼줄\" \"그게 고점이었네\" … 신영증권, 5년째 연말 반성문 냈다"
-    },
-    {
-      "section": "A",
-      "page": "16",
-      "url": "https://www.mk.co.kr/news/stock/12246299",
-      "title": "동학·서학개미 둘다 울린 '단종레'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784911"
+      "page": "15",
+      "url": "https://www.mk.co.kr/news/it/12247146",
+      "title": "종양 속 암세포만 정조준…췌장암 치료 새길",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785407"
     },
     {
       "section": "A",
       "page": "16",
-      "url": "https://www.mk.co.kr/news/economy/12246300",
-      "title": "6월말 수익률 27% 넘었는데 국민연금 10월말 8.25% 그쳐",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784912"
+      "url": "https://www.mk.co.kr/news/business/12247057",
+      "title": "\"외식업계, 학원가에서 활로 찾는다\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785357"
+    },
+    {
+      "section": "A",
+      "page": "16",
+      "url": "https://www.mk.co.kr/news/business/12247062",
+      "title": "먹기좋게 과일 숙성시켜 배송 … 쿠팡, 새 서비스 '더피크' 론칭",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785362"
+    },
+    {
+      "section": "A",
+      "page": "16",
+      "url": "https://www.mk.co.kr/news/business/12247058",
+      "title": "한섬, 해외패션 브랜드로 승부수",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785358"
+    },
+    {
+      "section": "A",
+      "page": "16",
+      "url": "https://www.mk.co.kr/news/photo/12247061",
+      "title": "[포토] 아울렛에 나타난 양 떼"
+    },
+    {
+      "section": "A",
+      "page": "16",
+      "url": "https://www.mk.co.kr/news/business/12247059",
+      "title": "\"누룽지맛 라떼 어때요\" … 스벅, 한달간 판매나서"
+    },
+    {
+      "section": "A",
+      "page": "16",
+      "url": "https://www.mk.co.kr/news/business/12247060",
+      "title": "롯데웰푸드 과자·햄값 평균 9% 인상",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785360"
     },
     {
       "section": "A",
       "page": "17",
-      "url": "https://www.mk.co.kr/news/stock/12246303",
-      "title": "JP모건, M&A 재무자문 '왕좌'… 회계 삼일, 법률 김앤장 1위",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784914"
+      "url": "https://www.mk.co.kr/news/stock/12247234",
+      "title": "'1조 클럽' ETF 작년 85개 … 19개 늘었다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785630"
     },
     {
       "section": "A",
       "page": "17",
-      "url": "https://www.mk.co.kr/news/stock/12246305",
-      "title": "한투證, 6년만에 주식발행 1위 탈환 … 채권은 KB證 14년째 수성",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784916"
+      "url": "https://www.mk.co.kr/news/stock/12247140",
+      "title": "'백상 주관' HLL중앙, 하이브가 품는다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785405"
     },
     {
       "section": "A",
       "page": "17",
-      "url": "https://www.mk.co.kr/news/stock/12246304",
-      "title": "1조넘는 빅딜 19건 … M&A 최대",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784915"
+      "url": "https://www.mk.co.kr/news/stock/12247139",
+      "title": "ETF 열풍에 올라탄 중소형사, 작지만 맵다 … 액티브로 승부",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785404"
     },
     {
       "section": "A",
-      "page": "18",
-      "url": "https://www.mk.co.kr/news/stock/12246292",
-      "title": "\"사모펀드 투자 성패, AX 역량이 가를 것\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784907"
+      "page": "17",
+      "url": "https://www.mk.co.kr/news/stock/12247141",
+      "title": "채굴기 제조·판매 막는 中 … 비트코인엔 이번에도 호재?",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785406"
     },
     {
       "section": "A",
-      "page": "18",
-      "url": "https://www.mk.co.kr/news/stock/12246293",
-      "title": "공모주 청약증거금에도 이자…내년 1분기부터 차례로 준다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784908"
+      "page": "27",
+      "url": "https://www.mk.co.kr/news/realestate/12247130",
+      "title": "현금부담 줄어든 잠실 입성…시장은 관망",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785402"
+    },
+    {
+      "section": "A",
+      "page": "27",
+      "url": "https://www.mk.co.kr/news/realestate/12247131",
+      "title": "한 지붕서 갈라졌는데 …'반포 대장주' 땅 소송전",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785398"
+    },
+    {
+      "section": "A",
+      "page": "19",
+      "url": "https://www.mk.co.kr/news/realestate/12247133",
+      "title": "서울 주택공급 살아나나…인허가·착공·분양 '쑥'",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785400"
+    },
+    {
+      "section": "A",
+      "page": "19",
+      "url": "https://www.mk.co.kr/news/economy/12247132",
+      "title": "공공기관 1차 지방이전 빚만 5천억 … 2차 땐 어쩌나",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785399"
+    },
+    {
+      "section": "A",
+      "page": "19",
+      "url": "https://www.mk.co.kr/news/realestate/12247134",
+      "title": "반포124에 '부정청약 전수조사' 경고",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785401"
+    },
+    {
+      "section": "A",
+      "page": "19",
+      "url": "https://www.mk.co.kr/news/realestate/12247135",
+      "title": "평택 힐스테이트 고덕엘리스트 분양",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785396"
     },
     {
       "section": "A",
       "page": "21",
-      "url": "https://www.mk.co.kr/news/realestate/12246237",
-      "title": "태릉CC부터 쪽방촌까지 … 서울 1.2만가구 닥공 속도",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784861"
+      "url": "https://www.mk.co.kr/news/society/12247219",
+      "title": "\"임신중 휴가눈치 안보는 나라 됐으면\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785462"
     },
     {
       "section": "A",
       "page": "21",
-      "url": "https://www.mk.co.kr/news/realestate/12246238",
-      "title": "국토부 \"아파트·상가 별개로 재건축 가능\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784862"
+      "url": "https://www.mk.co.kr/news/society/12247341",
+      "title": "[포토] 함께 모여 혹한 견디는 양처럼…화합하는 새해 되길",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785533"
     },
     {
       "section": "A",
       "page": "21",
-      "url": "https://www.mk.co.kr/news/realestate/12246239",
-      "title": "국내1호 영구임대 하계5단지 재건축",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784863"
+      "url": "https://www.mk.co.kr/news/society/12247224",
+      "title": "대학생들 \"탄핵 철회 안하면 8일 여의도에서 2차 총궐기\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785461"
     },
     {
       "section": "A",
       "page": "21",
-      "url": "https://www.mk.co.kr/news/realestate/12246236",
-      "title": "우리 동네 공공주택 공급…착공·청약까지 한눈에",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784860"
+      "url": "https://www.mk.co.kr/news/society/12247223",
+      "title": "대법 \"사법부 비상상황 하루빨리 해소를\"…헌재 \"오직 헌법에 근거해 소임 다할 것\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785465"
     },
     {
       "section": "A",
       "page": "21",
-      "url": "https://www.mk.co.kr/news/realestate/12246240",
-      "title": "중흥그룹 오너 3세 정정길",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784864"
-    },
-    {
-      "section": "A",
-      "page": "22",
-      "url": "https://www.mk.co.kr/news/society/12246313",
-      "title": "청주공항, 중부권 하늘길 허브 꿈꾼다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784921"
-    },
-    {
-      "section": "A",
-      "page": "22",
-      "url": "https://www.mk.co.kr/news/politics/12246312",
-      "title": "해상풍력발전 거점으로 … 전북의 진격",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784920"
-    },
-    {
-      "section": "A",
-      "page": "22",
-      "url": "https://www.mk.co.kr/news/society/12246283",
+      "url": "https://www.mk.co.kr/news/society/12247222",
       "title": "[표] 오늘의 날씨",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784924"
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785464"
+    },
+    {
+      "section": "A",
+      "page": "21",
+      "url": "https://www.mk.co.kr/news/cartoon/12247221",
+      "title": "아이디",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785463"
+    },
+    {
+      "section": "A",
+      "page": "21",
+      "url": "https://www.mk.co.kr/news/sports/12247220",
+      "title": "부산 북항·인천 문학에 돔구장"
+    },
+    {
+      "section": "A",
+      "page": "21",
+      "url": "https://www.mk.co.kr/news/society/12247225",
+      "title": "네팔 대홍수 넉달만에 한국인 2명 신원 확인"
     },
     {
       "section": "A",
       "page": "22",
-      "url": "https://www.mk.co.kr/news/cartoon/12246281",
-      "title": "아이디",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784923"
+      "url": "https://www.mk.co.kr/news/culture/12247036",
+      "title": "도쿄돔·닛산 스타디움 … 日서 K팝 대형 콘서트 러시",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785348"
+    },
+    {
+      "section": "A",
+      "page": "22",
+      "url": "https://www.mk.co.kr/news/culture/12247037",
+      "title": "미술시장 한파 … 화랑가에 부는 '다운사이징' 바람",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785349"
+    },
+    {
+      "section": "A",
+      "page": "22",
+      "url": "https://www.mk.co.kr/news/culture/12247038",
+      "title": "웹툰 속 '저승 법정' 무대서 다시 열린다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785350"
+    },
+    {
+      "section": "A",
+      "page": "22",
+      "url": "https://www.mk.co.kr/news/culture/12247039",
+      "title": "[MBN] 목포 다방에 울려 퍼진 '아모르 파티'"
+    },
+    {
+      "section": "A",
+      "page": "22",
+      "url": "https://www.mk.co.kr/news/culture/12247040",
+      "title": "[MBN] 고사리부터 참홍어까지, 새해 건강 한 끼"
     },
     {
       "section": "A",
       "page": "23",
-      "url": "https://www.mk.co.kr/news/politics/12246285",
-      "title": "李정권 첫 검찰총장에 '親與' 검사 … '李 공소취소' 중립성 시험대",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784900"
+      "url": "https://www.mk.co.kr/news/sports/12247078",
+      "title": "순한 양이라고요? 필드에선 무서운 양띠 골퍼죠"
     },
     {
       "section": "A",
       "page": "23",
-      "url": "https://www.mk.co.kr/news/culture/12246289",
-      "title": "\"내 유년기 추억이 공원 예술작품으로\"",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784904"
+      "url": "https://www.mk.co.kr/news/sports/12247080",
+      "title": "[매경주최 신한은행 세계 기선전] 또 우승하고 싶다"
     },
     {
       "section": "A",
       "page": "23",
-      "url": "https://www.mk.co.kr/news/society/12246286",
-      "title": "'경단녀' 207만→110만명… 10년만에 절반으로 '뚝'",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784902"
+      "url": "https://www.mk.co.kr/news/society/12247081",
+      "title": "오늘의 운세 2027년 1월 1일 金(음력 11월 24일)",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785375"
     },
     {
       "section": "A",
       "page": "23",
-      "url": "https://www.mk.co.kr/news/society/12246291",
-      "title": "'계엄때 대법관회의 미소집'…국회측 曺탄핵 추가사유로",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784906"
+      "url": "https://www.mk.co.kr/news/sports/12247079",
+      "title": "프로야구 FA 시장 사상 첫 1천억 돌파"
     },
     {
       "section": "A",
-      "page": "23",
-      "url": "https://www.mk.co.kr/news/society/12246290",
-      "title": "'규탄' 빠진 결의안 강행 … 제주대 총학생회장 결국 탄핵",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784905"
+      "page": "24",
+      "url": "https://www.mk.co.kr/news/society/12247074",
+      "title": "온화한 성품에 남다른 끈기로 … 새해 기량 '양껏' 펼친다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785370"
     },
     {
       "section": "A",
-      "page": "23",
-      "url": "https://www.mk.co.kr/news/it/12246288",
-      "title": "삼바 노사갈등 일단락 임금인상 1년만에 합의",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784903"
-    },
-    {
-      "section": "B",
-      "page": "7",
-      "url": "https://www.mk.co.kr/news/business/12246183",
-      "title": "\"명품백보다 호텔 에코백\"… 소유 대신 경험이 팔린다"
+      "page": "24",
+      "url": "https://www.mk.co.kr/news/culture/12247073",
+      "title": "순한 눈망울에 집단 생활 … 동서양 모두 온순함·평화·풍요 상징",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785369"
     },
     {
       "section": "A",
       "page": "25",
-      "url": "https://www.mk.co.kr/news/economy/12246182",
-      "title": "'절세 바구니' IRP·연금저축·ISA… 노후 수익률 1%P 더 높여주는 비법",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784823"
+      "url": "https://www.mk.co.kr/news/society/12247176",
+      "title": "\"양처럼 천천히, 꼼꼼하게 … 나만의 길 가는 해 되길\"",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785430"
+    },
+    {
+      "section": "A",
+      "page": "25",
+      "url": "https://www.mk.co.kr/news/society/12247171",
+      "title": "[인사] 국세청 / 국토교통부 / 중소벤처기업부 등",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785425"
+    },
+    {
+      "section": "A",
+      "page": "25",
+      "url": "https://www.mk.co.kr/news/contributors/12247177",
+      "title": "새해 아침 여는 매경춘추 1·2월 새 필진",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785431"
+    },
+    {
+      "section": "A",
+      "page": "25",
+      "url": "https://www.mk.co.kr/news/society/12247175",
+      "title": "한국전서 소련機 7대 홀로 맞서 … 101살 美노병, 서울 찾는다",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785429"
+    },
+    {
+      "section": "A",
+      "page": "25",
+      "url": "https://www.mk.co.kr/news/business/12247178",
+      "title": "청소년 디지털 인재 키운 SK하이닉스",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785432"
+    },
+    {
+      "section": "A",
+      "page": "25",
+      "url": "https://www.mk.co.kr/news/society/12247173",
+      "title": "한국소비자원 원장에 윤영미",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785427"
+    },
+    {
+      "section": "A",
+      "page": "25",
+      "url": "https://www.mk.co.kr/news/society/12247174",
+      "title": "서울경제진흥원 대표에 이수연",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785428"
+    },
+    {
+      "section": "A",
+      "page": "25",
+      "url": "https://www.mk.co.kr/news/society/12247172",
+      "title": "[부음] 최갑분씨 별세",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785426"
     },
     {
       "section": "A",
       "page": "26",
-      "url": "https://www.mk.co.kr/news/culture/12246203",
-      "title": "로봇의 사랑 볼까 세이렌의 유혹 빠질까",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784837"
+      "url": "https://www.mk.co.kr/news/contributors/12247024",
+      "title": "[매경의 창] 정미년에는 더 큰 꿈을 꾸자",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785341"
     },
     {
       "section": "A",
       "page": "26",
-      "url": "https://www.mk.co.kr/news/culture/12246204",
-      "title": "어르신 위한 무료 밥상 … 11년째 대접하는 스님",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784838"
+      "url": "https://www.mk.co.kr/news/contributors/12247025",
+      "title": "[기고] '기술 혁신 강국'의 필수 조건",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785342"
     },
     {
       "section": "A",
       "page": "26",
-      "url": "https://www.mk.co.kr/news/it/12246478",
-      "title": "방미통위, 유진그룹 'YTN 인수 승인' 취소",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785011"
+      "url": "https://www.mk.co.kr/news/journalist/12247021",
+      "title": "[기자24시] 강대국 전쟁에 무기력한 국제사회",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785339"
     },
     {
       "section": "A",
       "page": "26",
-      "url": "https://www.mk.co.kr/news/culture/12246207",
-      "title": "[MBN] 남편 떠나보낸 한혜진을 일으킨 엄마"
-    },
-    {
-      "section": "A",
-      "page": "26",
-      "url": "https://www.mk.co.kr/news/culture/12246206",
-      "title": "[매일경제TV] 반도체 회로 새기는 빛, 어떻게 만드나"
+      "url": "https://www.mk.co.kr/news/society/12247022",
+      "title": "[포토에세이] 별빛 속만 걷는 한 해 되길",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785340"
     },
     {
       "section": "A",
       "page": "27",
-      "url": "https://www.mk.co.kr/news/sports/12246244",
-      "title": "\"日골프장 살린 노하우로 … 이젠 M&A도 돕죠\""
+      "url": "https://www.mk.co.kr/news/editorial/12247033",
+      "title": "K반도체 성공 신화를 뛰어넘는 '알파 기술'에 한국의 미래 달렸다 [사설]",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785346"
     },
     {
       "section": "A",
       "page": "27",
-      "url": "https://www.mk.co.kr/news/sports/12246243",
-      "title": "새모자 쓰는 서교림·이동은 … 박민지·김효주는 재계약"
+      "url": "https://www.mk.co.kr/news/columnists/12247032",
+      "title": "[매경포럼] 생각을 멈췄더니 편안하다면",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785345"
     },
     {
       "section": "A",
       "page": "27",
-      "url": "https://www.mk.co.kr/news/sports/12246242",
-      "title": "[GS칼텍스배 프로기전] 바둑은 내 팔자"
-    },
-    {
-      "section": "B",
-      "page": "7",
-      "url": "https://www.mk.co.kr/news/society/12246241",
-      "title": "오늘의 운세 2026년 12월 31일 木(음력 11월 23일)",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784865"
-    },
-    {
-      "section": "A",
-      "page": "27",
-      "url": "https://www.mk.co.kr/news/sports/12246245",
-      "title": "엄지성 23m 발리슛 '쾅'…1골 1도움…경기 MOM"
-    },
-    {
-      "section": "A",
-      "page": "28",
-      "url": "https://www.mk.co.kr/news/world/12246210",
-      "title": "대미 투자는 비용이자 기회 … 美서 일자리 만들면 韓목소리 힘 실릴 것",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784843"
-    },
-    {
-      "section": "A",
-      "page": "28",
-      "url": "https://www.mk.co.kr/news/it/12246209",
-      "title": "초고령사회 노인 돌봄, 의료·요양·일상 통합 지원체계 만들어라",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784842"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/society/12246268",
-      "title": "소외아동 후원 외길 … 32년간 434억원 기부",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784888"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/contributors/12246267",
-      "title": "[매경춘추] 곁에서 자라는 사람",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784887"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/business/12246269",
-      "title": "휠라 인수 '샐러리맨 신화' 윤윤수 명예회장 별세"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/it/12246274",
-      "title": "\"인간은 너무 멍청해\"… 메타 AI 책임자 발언 '파문'"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/society/12246276",
-      "title": "[인사] 신한금융지주 / 신한은행 / iM금융지주 등",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784896"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/society/12246270",
-      "title": "[포토] HJ중공업 33년째 이어진 나눔",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784890"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/it/12246271",
-      "title": "임윤묵 원자력硏 박사, 방사선산업학회장 선출",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784891"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/society/12246272",
-      "title": "관훈클럽 70주년 심포지엄",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784892"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/business/12246273",
-      "title": "김재명 동서 명예회장 별세"
-    },
-    {
-      "section": "A",
-      "page": "29",
-      "url": "https://www.mk.co.kr/news/society/12246275",
-      "title": "[부음] 이용상씨 별세",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784895"
-    },
-    {
-      "section": "A",
-      "page": "30",
-      "url": "https://www.mk.co.kr/news/columnists/12246265",
-      "title": "[노원명칼럼] 私가 公을 잡아먹다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784885"
-    },
-    {
-      "section": "A",
-      "page": "30",
-      "url": "https://www.mk.co.kr/news/contributors/12246266",
-      "title": "[기고] 한국, 다국적 기업에 외면받는 이유",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784886"
-    },
-    {
-      "section": "A",
-      "page": "30",
-      "url": "https://www.mk.co.kr/news/journalist/12246262",
-      "title": "[기자24시] 금감원 불법무효확인서의 나비효과",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784883"
-    },
-    {
-      "section": "A",
-      "page": "30",
-      "url": "https://www.mk.co.kr/news/cartoon/12246263",
-      "title": "카툰포커스",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784884"
-    },
-    {
-      "section": "A",
-      "page": "31",
-      "url": "https://www.mk.co.kr/news/contributors/12246252",
-      "title": "[매경이코노미스트] '한은 이전'이 불러올 불신",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784875"
-    },
-    {
-      "section": "A",
-      "page": "31",
-      "url": "https://www.mk.co.kr/news/editorial/12246254",
-      "title": "김정은은 노골적 통미봉남, 與 토론회선 \"北과 대화 위한 개헌\" [사설]",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784877"
-    },
-    {
-      "section": "A",
-      "page": "31",
-      "url": "https://www.mk.co.kr/news/editorial/12246255",
-      "title": "충북 17.6% 성장에도 식당은 불황 … 온기 안 퍼지는 반도체 호황 [사설]",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784878"
-    },
-    {
-      "section": "A",
-      "page": "31",
-      "url": "https://www.mk.co.kr/news/editorial/12246256",
-      "title": "네이버·두나무 결합 불허, 독과점 막으려다 핀테크 혁신 막을라 [사설]",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784879"
-    },
-    {
-      "section": "A",
-      "page": "31",
-      "url": "https://www.mk.co.kr/news/columnists/12246253",
-      "title": "[필동정담] 무탈한 한 해",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784876"
-    },
-    {
-      "section": "B",
-      "page": "1",
-      "url": "https://www.mk.co.kr/news/culture/12246097",
-      "title": "읽을때마다 다른 책의 얼굴 … 오늘은 어떤 표정 읽었나요",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784775"
-    },
-    {
-      "section": "B",
-      "page": "2",
-      "url": "https://www.mk.co.kr/news/special-edition/12246102",
-      "title": "인간을 앞지르는 AI … 인류에게 던져진 운명의 주사위",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784779"
-    },
-    {
-      "section": "B",
-      "page": "3",
-      "url": "https://www.mk.co.kr/news/special-edition/12246105",
-      "title": "오묘한 진화의 연속 … 그렇게 살아남는 법을 배운다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784781"
-    },
-    {
-      "section": "B",
-      "page": "4",
-      "url": "https://www.mk.co.kr/news/special-edition/12246109",
-      "title": "한발 물러나 시장 읽기 … 버핏의 지혜가 필요한 요즘",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784783"
-    },
-    {
-      "section": "B",
-      "page": "5",
-      "url": "https://www.mk.co.kr/news/special-edition/12246111",
-      "title": "매번 다른 문장의 항해 … 인간은 통과한 세계만큼 성장한다",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784784"
-    },
-    {
-      "section": "B",
-      "page": "7",
-      "url": "https://www.mk.co.kr/news/special-edition/12246107",
-      "title": "우리가 믿는 것은 진실인가 … 사유를 넓히는 치열한 질문들",
-      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784782"
+      "url": "https://www.mk.co.kr/news/columnists/12247031",
+      "title": "[필동정담] 가짜 뉴스와 카더라 정치",
+      "naverUrl": "https://n.news.naver.com/mnews/article/009/0005785344"
     }
   ],
   "naverMatch": {
-    "matched": 93,
-    "successful": 111,
+    "matched": 81,
+    "successful": 94,
     "failed": 0
   }
 }
