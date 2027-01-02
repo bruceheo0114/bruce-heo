@@ -329,8 +329,8 @@
       ]
     },
     "2026-12": {
-      "higgsfield_spent": 98.5,
-      "elevenlabs_spent": 7339,
+      "higgsfield_spent": 104.5,
+      "elevenlabs_spent": 7627,
       "entries": [
         {
           "date": "2026-12-03",
@@ -547,8 +547,25 @@
           "date": "2026-12-31",
           "what": "금 카드뉴스(1/1) 레퍼런스 — 표지 아카이브 프레임, Firecrawl 4회",
           "higgsfield": 0
+        },
+        {
+          "date": "2026-12-31",
+          "what": "릴스 159 재료 — GPT Image 2.5 4장(1) + Grok Lite 클립(5), ElevenLabs 2테이크. 샌드박스 합성 중단으로 미사용",
+          "higgsfield": 6.0,
+          "elevenlabs": 288
         }
       ]
+    },
+    "2027-01": {
+      "entries": [
+        {
+          "date": "2027-01-02",
+          "what": "릴스 159(1/3) — 12/31 목소리 재사용, 아카이브 프레임 로컬 합성",
+          "higgsfield": 0,
+          "elevenlabs": 0
+        }
+      ],
+      "higgsfield_spent": 0
     }
   }
 }

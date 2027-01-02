@@ -1,0 +1,111 @@
+{
+  "date": "2027-01-03",
+  "time": "07:00",
+  "type": "reel",
+  "brunch_no": 159,
+  "title": "세계적 마케팅 거장이 말하는 AI에 대체되지 않는 법",
+  "brunch_url": "https://brunch.co.kr/@heoboram/159",
+  "angle": "남과 다른 선택을 막는 건 두려움을 감지하는 '도마뱀 뇌' — 세스 고딘은 톱니바퀴 대신 지도를 만드는 린치핀이 되라고 한다",
+  "hook_candidates": [
+    {
+      "no": 1,
+      "screen": "도마뱀 뇌.",
+      "first_line": "도마뱀 뇌. 새해 계획을 막는 범인이에요.",
+      "method": "낯선 말"
+    },
+    {
+      "no": 2,
+      "screen": "새해 계획, 3일 만에 무너지는 이유",
+      "first_line": "새해 계획이 3일 만에 무너지는 이유가 있어요.",
+      "method": "공감"
+    },
+    {
+      "no": 3,
+      "screen": "'나대는 것 같은데'",
+      "first_line": "'나대는 것 같은데' 이 말, 해 본 적 있죠?",
+      "method": "진짜 말"
+    },
+    {
+      "no": 4,
+      "screen": "톱니바퀴 vs 린치핀",
+      "first_line": "톱니바퀴와 린치핀, 당신은 어느 쪽이에요?",
+      "method": "비교"
+    },
+    {
+      "no": 5,
+      "screen": "중간만 가면 된다?",
+      "first_line": "중간만 가면 된다는 말, 이제는 위험해요.",
+      "method": "흔한 실수"
+    },
+    {
+      "no": 6,
+      "screen": "세스 고딘이 말한 대체 불가",
+      "first_line": "세스 고딘은 대체되지 않는 사람을 이렇게 불러요.",
+      "method": "비밀 공개"
+    },
+    {
+      "no": 7,
+      "screen": "예술은 예체능이 아니다",
+      "first_line": "세스 고딘이 말하는 예술은 그림이 아니에요.",
+      "method": "반전"
+    },
+    {
+      "no": 8,
+      "screen": "지도를 만드는 사람",
+      "first_line": "매뉴얼 말고 지도를 만드는 사람이 있어요.",
+      "method": "원칙"
+    },
+    {
+      "no": 9,
+      "screen": "모난 돌이 정 맞는다?",
+      "first_line": "모난 돌이 정 맞는다, 정말일까요?",
+      "method": "질문"
+    },
+    {
+      "no": 10,
+      "screen": "올해 '굳이' 해 볼 한 가지",
+      "first_line": "올해 '굳이' 해 볼 한 가지 있나요?",
+      "method": "실무"
+    }
+  ],
+  "hook_pick": {
+    "no": 1,
+    "reason": "낯선 말 하나로 '그게 뭔데?'를 먼저 남기고, 직전 3편(장면·질문·반전)과 방식이 겹치지 않는다"
+  },
+  "script": "도마뱀 뇌. 새해 계획을 막는 범인이에요. 마케팅 구루 세스 고딘은 책 '린치핀'에서 말해요. 우리가 남과 다른 선택을 못 하는 건 도마뱀 뇌 때문이라고요. 두려움을 감지하는 가장 원시적인 뇌가 '나대는 것 같은데', '비웃으면 어쩌지' 하며 안전한 선택을 시키는 거죠. 그런데 중간만 가는 사람은, 결국 중간만 가는 사람에게 대체돼요. AI 시대엔 더 그렇고요. 그래서 세스 고딘은 톱니바퀴 말고 린치핀이 되라고 해요. 매뉴얼을 따르는 대신 지도를 만드는 사람이요. 올해 당신이 '굳이' 해 볼 한 가지는 뭔가요?",
+  "caption": "🦎 새해 계획이 3일 만에 흐지부지된다면, 범인은 '도마뱀 뇌'일지도 몰라요 👇\n\n마케팅 구루 세스 고딘은 책 『린치핀』에서 포드의 대량생산으로 시작된 '톱니바퀴 시대'가 끝났다고 말해요. 이제는 톱니바퀴가 아니라, 톱니바퀴들을 연결하는 핀인 '린치핀' 같은 사람이 돼야 한다고요. 그런데 우리가 그렇게 못 하는 이유가 있어요. 바로 도마뱀 뇌예요.\n\n여기서 볼 건 세 가지예요.\n\n1️⃣ 도마뱀 뇌: 두려움이 안전한 선택을 시켜요\n두려움과 생존을 감지하는 가장 원시적인 뇌가 '나대는 것 같은데', '사람들이 비웃으면 어쩌지' 하며 남과 다른 선택을 막아요.\n\n2️⃣ 예술: 린치핀은 노동이 아니라 예술을 해요\n여기서 예술은 예체능이 아니라, 자기 일에 열정을 다해 자기 방식으로 가치를 만드는 일이에요.\n\n3️⃣ 지도: 매뉴얼 대신 길을 만들어요\n정해진 지도를 따라가는 게 아니라, 그 지도에 의문을 던지고 새 길을 제시하는 사람이에요.\n\n내 일에 옮기면 이런 원칙이에요. '중간만 가면 된다'는 말은 안전해 보이지만, AI 시대엔 가장 먼저 대체되는 자리일 수 있어요.\n\"중간만 가는 사람은 똑같이 중간만 가는 사람에게 대체당할 수밖에 없다.\"\n\n💬 올해 '굳이' 해 보고 싶은 일, 한 단어로 남겨 주세요.\n\n📌 새해 계획이 흔들릴 때 다시 꺼내 보게 저장해 두세요.\n\n원문은 브런치 「브루스」에 린치핀의 세 가지 특징까지 정리해 뒀어요 (프로필 링크)\n\n#브루스매거진 #린치핀 #세스고딘 #도마뱀뇌 #새해계획",
+  "status": "scheduled",
+  "credits": {
+    "higgsfield": 6.0,
+    "elevenlabs": 288
+  },
+  "production_template": "archive-frames-local-compose",
+  "qa_status": "passed",
+  "qa": {
+    "duration_s": 42.0,
+    "video": "h264 1080x1920 30fps",
+    "audio": "aac, mean -19.1 dB",
+    "checks": "0초 실사 훅(도끼), 컷 8개 + quote·compare 도식, 자막 21개 패널 안, 엔드카드, 표지 확인"
+  },
+  "note": "12/31 밤 Higgsfield 이미지 4장·클립 1개(6크레딧)와 ElevenLabs 2테이크를 만들었으나 샌드박스 합성이 승인 대기 중 중단돼 1/1·1/2 릴스가 빠졌다. 이 편은 같은 목소리(테이크 A)에 채널 기존 릴스 프레임을 붙여 로컬 compose.py 로 합성했다(Higgsfield 결과물은 이 컨테이너에서 받을 수 없음). 브랜드 사례 글이 남지 않아(208은 사용자 제외) 에세이 중 구체적인 말(도마뱀 뇌·린치핀)이 있는 159를 골랐다.",
+  "video_url": "https://bruceheo.com/insight-reels/media/2027-01-03.mp4",
+  "cover_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-03.jpg",
+  "qa_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-03.qa.jpg",
+  "video_backup_url": "https://raw.githubusercontent.com/bruceheo0114/bruce-heo/main/insight-reels/media/2027-01-03.mp4",
+  "cover_backup_url": "https://bruceheo.com/insight-reels/media/2027-01-03.jpg",
+  "youtube_short": {
+    "title": "도마뱀 뇌가 새해 계획을 막는다? 세스 고딘의 '린치핀' #Shorts",
+    "description": "남과 다른 선택을 막는 건 두려움을 감지하는 도마뱀 뇌예요.\n톱니바퀴 대신, 지도를 만드는 린치핀이 되라는 세스 고딘의 말.\n원문: https://brunch.co.kr/@heoboram/159\n#브루스매거진 #린치핀 #세스고딘",
+    "tags": "린치핀, 세스 고딘, 도마뱀 뇌, 새해 계획, 대체 불가, AI 시대, 커리어, 마케터, 일잘러, 자기계발",
+    "altered": true
+  },
+  "media_sources": {
+    "new": 0,
+    "reused": 6,
+    "diagrams": [
+      "quote",
+      "compare"
+    ],
+    "illustrative": true
+  }
+}
